@@ -1497,7 +1497,7 @@ Unnamed: 0,track_id,artists,album_name,track_name,popularity,duration_ms,explici
 32563,3GNCq0cqUr7kQ4lGaa0TVx,ATTLAS,The Night Air Was Cool,The Night Air Was Cool,55,286940,False,0.671,0.643,8,-9.137,1,0.126,0.428,0.968,0.0998,0.0384,123.022,4,electronic
 56749,29b2qMnWCeCtV2nKchMxRh,Hayley Kiyoko,Good Enough - Easy Pop,sugar at the bottom,0,185995,False,0.866,0.565,1,-6.983,0,0.0583,0.455,0.000226,0.246,0.549,101.985,4,indie-pop
 61833,221ZnMx1wtrmOt2tDp4jvJ,Sakurako Ohara,Passion,I am I,19,228253,False,0.693,0.832,10,-2.008,1,0.0333,0.145,0.0,0.106,0.523,119.95,4,j-idol
-41903,4wepJmBoou0gl6qtPeHKCl,Terra ,Underbara saker,Din spegel,21,160746,False,0.381,0.84,0,-9.695,1,0.054,0.0114,0.0,0.269,0.632,167.891,4,goth
+41903,4wepJmBoou0gl6qtPeHKCl,Terra,Underbara saker,Din spegel,21,160746,False,0.381,0.84,0,-9.695,1,0.054,0.0114,0.0,0.269,0.632,167.891,4,goth
 81010,29m79w9xPMH4YCD6r8JSmV,AP Dhillon;Gurinder Gill;Intense,Excuses,Excuses,82,176232,False,0.837,0.717,5,-7.749,0,0.0822,0.0842,0.0,0.149,0.494,94.984,4,pop
 43636,0BF0gUNYa2pY99xzi2HEYG,Alex Preston,Toolroom Amsterdam 2022,Hunching,2,188976,False,0.754,0.962,4,-5.544,0,0.201,0.228,0.0778,0.391,0.348,126.99,4,groove
 101409,5YqXPRA1ErLjJ9UZCJxJyG,Dream Flows,Ever So Slightly,If Only I Could Fly,64,107977,False,0.156,0.0883,7,-31.389,1,0.037,0.937,0.883,0.117,0.0732,137.199,5,sleep
@@ -1588,7 +1588,7 @@ Unnamed: 0,track_id,artists,album_name,track_name,popularity,duration_ms,explici
 2525,6ZkeNE5zlcl13PbnzXdw38,Charlie Brown Jr.,Acústico (Ao Vivo),Tudo Pro Alto - Ao Vivo,48,184093,False,0.474,0.983,10,-5.498,0,0.0598,0.0182,0.000128,0.691,0.725,92.68,4,alt-rock
 73174,2anaZDYYe3O3sEJjXYDVFb,NTO,The Hound,The Hound - Short Version,48,277000,False,0.737,0.551,6,-11.398,1,0.0401,0.0078,0.812,0.17,0.0437,120.007,4,minimal-techno
 10810,7yLSvkBAxjw6RH9hflGVGN,The Chemical Brothers,Nowhere,Life Is Sweet,11,515000,False,0.716,0.606,1,-12.568,1,0.0918,0.00042,0.855,0.129,0.483,124.9,4,breakbeat
-73884,7E2OhYK1TplN46jWzkV3u2,Sebastian Mullaert,Armada Electronic Elements - ADE 2022,Whispering Of Knives﻿,0,576414,False,0.541,0.307,5,-19.243,1,0.0809,0.0974,0.879,0.0909,0.0986,119.997,4,minimal-techno
+73884,7E2OhYK1TplN46jWzkV3u2,Sebastian Mullaert,Armada Electronic Elements - ADE 2022,Whispering Of Knives,0,576414,False,0.541,0.307,5,-19.243,1,0.0809,0.0974,0.879,0.0909,0.0986,119.997,4,minimal-techno
 17500,3jRl9iaoq6BmkkDbFmndpi,Gesaffelstein,Hyperion,Hyperion,30,173080,False,0.636,0.877,1,-12.505,1,0.0397,0.0812,0.9,0.0827,0.0764,129.214,4,club
 43748,0dUEZ1STS2mZHIWI4pehkM,Kemuel,Ensaio Kemuel (Acústico),Fome de Amor,26,260892,False,0.644,0.387,4,-10.537,0,0.0279,0.901,2.82e-05,0.128,0.52,100.175,4,groove
 27475,3W4NiqntZpGNHHgp9dqANW,BCee,Northpoint,Keep Moving On,18,306452,False,0.685,0.926,7,-4.482,1,0.064,0.000176,0.785,0.466,0.217,169.99,4,drum-and-bass
@@ -5138,7 +5138,7 @@ Unnamed: 0,track_id,artists,album_name,track_name,popularity,duration_ms,explici
 92022,5YtIkHosMnyhM3ZwcAnvtd,Chuck Berry,Best Christmas Playlist Ever 2022,Run Rudolph Run,0,162897,False,0.647,0.876,10,-5.662,1,0.185,0.881,3.59e-05,0.26,0.949,151.925,4,rockabilly
 106967,0pMVW4sanDrgkF3rggjX3F,Junior Brielle,Stor på jorden/Snäll med John,Snäll med John,34,194605,False,0.544,0.782,4,-7.075,0,0.0318,0.0324,0.0,0.559,0.849,118.039,4,swedish
 16966,6WyvH1TlKV3cShyHrB8rmF,Wolfgang Amadeus Mozart;Wiener Mozart Ensemble;Willi Boskovsky,Mozart - Inspiring Classics,"Minuet in E Flat Major, K.122",3,79306,False,0.556,0.143,3,-18.677,1,0.0424,0.975,0.852,0.189,0.708,119.065,3,classical
-41217,4mMTBIxuQtYcsILIfegicv,Terra ,Terrarism,Svarta Lådan,28,198000,False,0.427,0.87,11,-6.279,0,0.176,0.00933,0.0,0.285,0.486,125.943,4,goth
+41217,4mMTBIxuQtYcsILIfegicv,Terra,Terrarism,Svarta Lådan,28,198000,False,0.427,0.87,11,-6.279,0,0.176,0.00933,0.0,0.285,0.486,125.943,4,goth
 27397,0e7oJ8jq3JUKSMAHPfvV5l,Roni Size,"Retrospect, Vol. 3 (Compiled by Bryan Gee)",Fashion,19,300105,False,0.691,0.955,7,-6.174,1,0.0818,4.33e-05,0.787,0.1,0.499,164.844,4,drum-and-bass
 30298,0k30CIxipiw4Vx0NLG6qqk,Swedish House Mafia;John Martin,Electro sounds,Don't You Worry Child - Radio Edit,0,211360,False,0.609,0.83,11,-3.229,0,0.0552,0.117,0.0,0.18,0.478,128.986,4,edm
 97739,2HTIBbBf5DeKJxkq2EI5Kk,Lucas Lucco,O Destino (Bonus Track Version),Destino - Ao Vivo,45,251000,False,0.569,0.512,9,-8.052,0,0.0517,0.845,0.000564,0.682,0.344,145.12,4,sertanejo
@@ -5743,7 +5743,7 @@ Unnamed: 0,track_id,artists,album_name,track_name,popularity,duration_ms,explici
 43358,5b58AS0u6Xr4vaxWnY2C1n,CID,Carnaval de Paris,Carnaval de Paris,51,195118,False,0.76,0.558,0,-5.495,0,0.0563,0.00107,0.905,0.292,0.0717,127.026,4,groove
 31422,4LTOBcEV9JgJM7TGAkKmxx,Alessia Cara,Holiday Favorites 2022,Make It To Christmas,0,211013,False,0.535,0.522,2,-7.87,1,0.0363,0.131,0.0,0.438,0.305,77.054,4,electro
 27596,44YQx2SS7nFdjDY3MLCIAB,Artificial Intelligence,Liquicity Festival 2022,Even Though,18,297933,False,0.49,0.861,11,-6.2,0,0.0439,0.00949,0.107,0.197,0.117,86.986,4,drum-and-bass
-41568,2waLtrS0yyXvlQ7i4LkbFm,Terra ,Underbara saker,Kackerlacka,23,167746,False,0.456,0.674,9,-8.81,0,0.0287,0.0366,0.0,0.105,0.475,90.041,4,goth
+41568,2waLtrS0yyXvlQ7i4LkbFm,Terra,Underbara saker,Kackerlacka,23,167746,False,0.456,0.674,9,-8.81,0,0.0287,0.0366,0.0,0.105,0.475,90.041,4,goth
 36773,5uuFQR6tOujYUK5LteeV0Q,Amel Bent,Délit Mineur,Je reste,33,196853,False,0.589,0.715,0,-5.775,1,0.0344,0.286,0.0,0.205,0.628,144.012,4,french
 54993,7xHDfx5oK7fXUAhed7wGlA,Mouse On Mars,Iaora Tahiti,Gocard,11,239200,False,0.716,0.334,1,-18.087,1,0.145,0.915,0.745,0.179,0.725,163.996,4,idm
 44535,4YFcGTdgmEuw8xTO4XrxbB,The Smashing Pumpkins,Mellon Collie And The Infinite Sadness (Deluxe Edition),Zero - Remastered 2012,70,160173,True,0.438,0.728,8,-7.105,1,0.0458,3.49e-05,0.57,0.0509,0.701,128.04,4,grunge
