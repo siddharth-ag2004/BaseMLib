@@ -1,4 +1,3 @@
-import csv
 import pandas as pd
 import time
 import matplotlib.pyplot as plt
@@ -6,7 +5,16 @@ import mplcursors
 
 start = time.time()
 
-df = pd.read_csv("../../data/external/spotify-2/test.csv", engine="pyarrow")
+df = pd.read_csv("../../data/external/spotify.csv", engine="pyarrow")
+df = df.drop_duplicates(subset='track_name', keep='first')
+# print(len(df))
+
+df["duration_ms"] = (df["duration_ms"]-df["duration_ms"].min())/(df["duration_ms"].max() - df["duration_ms"].min())
+df["popularity"] = (df["popularity"]-df["popularity"].min())/(df["popularity"].max() - df["popularity"].min())
+df["tempo"] = (df["tempo"]-df["tempo"].min())/(df["tempo"].max() - df["tempo"].min())
+df["loudness"] = (df["loudness"]-df["loudness"].min())/(df["loudness"].max() - df["loudness"].min())
+df["key"] = (df["key"]-df["key"].min())/(df["key"].max() - df["key"].min())
+df["time_signature"] = (df["time_signature"]-df["time_signature"].min())/(df["time_signature"].max() - df["time_signature"].min())
 
 markers = {
     genre: marker
@@ -35,15 +43,19 @@ markers = {
 }
 df["marker"] = df["track_genre"].map(markers)
 
-# First scatter plot: Danceability vs Loudness
-plt.figure(figsize=(10, 8))
+# Convert artists to categorical data
+df['artist_id'] = df['artists'].astype('category').cat.codes*10
+
+# First scatter plot: Danceability vs Artist ID
+plt.figure(figsize=(10, 38))
+
 scatter_points = []
 
 for genre, marker in markers.items():
     subset = df[df["track_genre"] == genre]
     sc = plt.scatter(
         subset["danceability"],
-        subset["loudness"],
+        subset["artist_id"],
         marker=marker,
         label=genre,
         alpha=0.7,
@@ -53,43 +65,14 @@ for genre, marker in markers.items():
 plt.xticks(rotation=45)
 plt.yticks(rotation=45)
 plt.xlabel("Danceability")
-plt.ylabel("Loudness")
-plt.title("Scatter Plot of Danceability vs Loudness by Genre")
+plt.ylabel("Artist ID")
+plt.title("Scatter Plot of Danceability vs Artist ID by Genre")
 
 # Add mplcursors for hover functionality
 cursor = mplcursors.cursor(scatter_points, hover=True)
 cursor.connect("add", lambda sel: sel.annotation.set_text(f"Genre: {sel.artist.get_label()}"))
 
 plt.show()
-
-# # Second scatter plot: Acousticness vs Valence
-# plt.figure(figsize=(10, 8))
-# scatter_points = []
-
-# for genre, marker in markers.items():
-#     subset = df[df["track_genre"] == genre]
-#     sc = plt.scatter(
-#         # subset["tempo"],
-#         # subset["valence"],
-#         subset["popularity"],
-#         subset["speechiness"],
-#         marker=marker,
-#         label=genre,
-#         alpha=0.7,
-#     )
-#     scatter_points.append(sc)
-
-# plt.xticks(rotation=45)
-# plt.yticks(rotation=45)
-# plt.xlabel("Acousticness")
-# plt.ylabel("Valence")
-# plt.title("Scatter Plot of Acousticness vs Valence by Genre")
-
-# # Add mplcursors for hover functionality
-# cursor = mplcursors.cursor(scatter_points, hover=True)
-# cursor.connect("add", lambda sel: sel.annotation.set_text(f"Genre: {sel.artist.get_label()}"))
-
-# plt.show()
 
 end = time.time()
 print("Time taken: ", end - start)
