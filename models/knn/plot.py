@@ -47,7 +47,7 @@ df["marker"] = df["track_genre"].map(markers)
 df['artist_id'] = df['artists'].astype('category').cat.codes*10
 
 # First scatter plot: Danceability vs Artist ID
-plt.figure(figsize=(10, 38))
+plt.figure(figsize=(10, 8))
 
 scatter_points = []
 
@@ -55,7 +55,8 @@ for genre, marker in markers.items():
     subset = df[df["track_genre"] == genre]
     sc = plt.scatter(
         subset["danceability"],
-        subset["artist_id"],
+        # subset["artist_id"],
+        subset["key"],
         marker=marker,
         label=genre,
         alpha=0.7,

@@ -45,11 +45,13 @@ class kNN:
                 genre_distance.append((dist, self.y_train.iloc[j]))
             genre_distance.sort()
             genre_distance = genre_distance[:self.k]
-            print(genre_distance)
             labels = [label for _, label in genre_distance]
+            print(labels)
             prediction = max(set(labels), key=labels.count)
             predictions.append(prediction)
             print(f"Predicted: {prediction}, Actual: {self.y_test.iloc[i]}")
+            #count of actual genre in the k nearest neighbors
+            print(labels.count(self.y_test.iloc[i]))
         return predictions
     
     def accuracy(self, predictions):
@@ -78,6 +80,6 @@ df["loudness"] = (df["loudness"]-df["loudness"].min())/(df["loudness"].max() - d
 df["key"] = (df["key"]-df["key"].min())/(df["key"].max() - df["key"].min())
 df["time_signature"] = (df["time_signature"]-df["time_signature"].min())/(df["time_signature"].max() - df["time_signature"].min())
         
-knn = kNN(6, "manhattan", ["danceability", "popularity", "loudness", "energy", "instrumentalness", "liveness", "valence", "acousticness", "speechiness", ])
-acc = knn.fit(df, 0.9999)
+knn = kNN(20, "euclidean", ["danceability", "popularity", "loudness", "energy", "instrumentalness", "liveness", "valence", "acousticness", "speechiness"])
+acc = knn.fit(df, 0.9)
 print(acc)
