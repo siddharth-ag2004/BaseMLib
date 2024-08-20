@@ -37,8 +37,12 @@ class kNN:
 
     def predict(self):
         genre_predictions = []
+        k_accuracy = {}
+        # for k_test in range(80, 121):
+        # for k_test in range(1, 101):
         i = 0
         correct = 0
+        # self.k = k_test
         for test_point in self.x_test:
             distances = self.distance(self.x_train, test_point)
             k_smallest_idx = np.argpartition(distances, self.k)[:self.k]
@@ -54,9 +58,11 @@ class kNN:
             # print(f"Predicted: {genre_predicted}, Actual: {self.y_test[i]}")
             correct += genre_predicted == self.y_test[i]
             i += 1
+            # k_accuracy[k_test] = correct/len(self.y_test)
+        # print(k_accuracy)
         print(f"Accuracy: {correct/len(self.y_test)}")
-        
-        return genre_predictions
+        # print(k_accuracy)
+        # return genre_predictions
 
 start = time.time()
 
@@ -66,7 +72,7 @@ df = df.drop_duplicates(subset='track_name', keep='first')
 for col in ["duration_ms", "popularity", "tempo", "loudness", "key", "time_signature"]:
     df[col] = (df[col] - df[col].min()) / (df[col].max() - df[col].min())
 
-knn = kNN(k=10, distance_metric="manhattan", features=["popularity", "loudness", "speechiness", "acousticness", "instrumentalness", "liveness", "valence", "energy", "danceability", "duration_ms"])
+knn = kNN(k=41, distance_metric="manhattan", features=["popularity", "loudness", "speechiness", "acousticness","instrumentalness", "liveness", "valence", "energy", "danceability","duration_ms", "tempo", "time_signature"])
 knn.split_data(df, 0.8)
 predictions = knn.predict()
 
