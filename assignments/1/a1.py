@@ -71,13 +71,6 @@ for col in ["duration_ms", "popularity", "tempo", "loudness", "key", "time_signa
     df[col] = (df[col] - df[col].min()) / (df[col].max() - df[col].min())
     # df[col] = (df[col] - df[col].mean()) / df[col].std()
 
-knn = kNN(k=40, distance_metric="manhattan", features=["popularity", "loudness", "speechiness", "acousticness","instrumentalness", "liveness", "valence", 
-"energy", "danceability","duration_ms", "tempo", "time_signature"])
-knn.split_data(df, 0.8, 0.1)
-predictions, _ = knn.predict(1)
-# print(knn.y_test)   
-knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
-knn_metric.compute_metrics()
 
 # k_distance_accuracy = hyperparameter_tuning()
 
@@ -85,6 +78,14 @@ knn_metric.compute_metrics()
 # print(sorted_k_distance_accuracy[:10])
 
 # plot_k_distance_accuracy(sorted_k_distance_accuracy)
+
+knn = kNN(k=40, distance_metric="manhattan", features=["popularity", "loudness", "speechiness", "acousticness","instrumentalness", "liveness", "valence", 
+"energy", "danceability","duration_ms", "tempo", "time_signature"])
+knn.split_data(df, 0.8, 0.1)
+predictions, _ = knn.predict(1)
+# print(knn.y_test)   
+knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
+knn_metric.compute_metrics()
 
 
 print(f"Time taken: {time.time() - start} seconds")

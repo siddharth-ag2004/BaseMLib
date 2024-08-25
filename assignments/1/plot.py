@@ -31,7 +31,8 @@ axs[1].set_title("Normalised Violin Plot")
 plt.tight_layout()
 
 # plt.savefig("../../reports/figures/normalised_box_violin_plot.png")
-plt.show()
+# plt.show()
+plt.savefig("./figures/normalised_box_violin_plot.png")
 
 markers = {
     genre: marker
@@ -71,9 +72,9 @@ scatter_points = []
 for genre, marker in markers.items():
     subset = df[df["track_genre"] == genre]
     sc = plt.scatter(
-        subset["danceability"],
+        subset["mode"],
         # subset["artist_id"],
-        subset["key"],
+        subset["track_genre"],
         marker=marker,
         label=genre,
         alpha=0.7,
@@ -82,15 +83,18 @@ for genre, marker in markers.items():
 
 plt.xticks(rotation=45)
 plt.yticks(rotation=45)
-plt.xlabel("Danceability")
-plt.ylabel("Artist ID")
-plt.title("Scatter Plot of Danceability vs Artist ID by Genre")
+plt.xlabel("Mode")
+plt.ylabel("Genre")
+plt.title("Scatter Plot of Mode vs Genre")
 
 # Add mplcursors for hover functionality
 cursor = mplcursors.cursor(scatter_points, hover=True)
 cursor.connect("add", lambda sel: sel.annotation.set_text(f"Genre: {sel.artist.get_label()}"))
 
-plt.show()
+# plt.show()
+# plt.savefig("./figures/scatter_plot_danceability_loudness.png")
+# plt.savefig("./figures/scatter_plot_valence_tempo.png")
+plt.savefig("./figures/scatter_plot_mode_genre.png")    
 
 end = time.time()
 print("Time taken: ", end - start)
