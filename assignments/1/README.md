@@ -1,10 +1,38 @@
 # Assignment 1 Report
 
-# Observations
+# Task 1
+
+Suitable plots have been generated and stored in figures folder.
+
+Code can be run through plot.py as it will generate only 1 plot at a time.
+
+## Scatter plots
+All scattler plots have markers to indicate which genre the point belongs to. This helps in identifying outliers.
+
+The plots of "loudness" vs "danceability", "valence" vs "tempo" and "popularity" vs "duration_ms" have been generated. The plots show the relationship between the variables.
+![scatter_plots](./figures/scatter_plot_danceability_loudness.png)
+![scatter_plots](./figures/scatter_plot_valence_tempo.png)
+![scatter_plots](./figures/scatter_plot_popularity_duration.png)
+
+## Box plots and Violin plots
+Requirement of the assignment was for 3 different types of plots. 
+Box plots and Violin plots have been generated for each feature (non numberical) in the dataset. 
+
+The plots show the distribution of the features and helps in identifying skewed data.
+
+For example, looking at the violin plot of liveness we can see that the data is skewed towards 0, whereas the data for valence is more evenly distributed.
+
+![box_violin_plots](./figures/box_violin_plots.png)
+
+## Heirarchy
+
+While a complete heirarchy of importance between features is difficult to determine, the plots help us identify useless features like mode, which only has two values, or time_signature or key, which has few distinct values.
+
+## Observations
 
 There is no track with time_signature = 2.
 
-# Outliers
+## Outliers
 
 1. On the scatter plot of "loudness" vs "danceability", it is clearly visible that the outliers for loudness = 0 all have the same marker correspondnig to "sleep" genre. It can also be seen that the genre with least loudness is the "sleep"
 
@@ -12,9 +40,92 @@ There is no track with time_signature = 2.
 
 3. On the scatter plot of "popularity" cs "duration_ms", it is  visible that there exists outlier with very high duration. This track has the marker correspondnig to "guitar" genre.
 
-# Heirarchy
+
+# Task 2
+
+Class takes distance metric and features as input.
+
+# Task 3
+
+## 3.1
+
+### Best k = 40 , metric = manhattan which gave accuracy of 0.28654891304347824
+
+## 3.2
 
 
+## Top 10  k, metric pairs with corresponding accuracy
+
+| k  | Metric    | Accuracy      |
+|----|-----------|---------------|
+| 40 | manhattan | 0.2865        |
+| 70 | manhattan | 0.2864        |
+| 25 | manhattan | 0.2856        |
+| 50 | manhattan | 0.2855        |
+| 35 | manhattan | 0.2848        |
+| 30 | manhattan | 0.2817        |
+| 100| manhattan | 0.2815        |
+| 15 | manhattan | 0.2788        |
+| 20 | manhattan | 0.2760        |
+| 10 | manhattan | 0.2689        |
+
+## 3.3
+
+![k_distance_accuracy](./figures/k_distance_accuracy.png)
+
+
+## 3.4
+
+More data columns need not necessarily lead to better accuracy. 
+In this case, the features like "mode" and "time_signature" reduce the accuracy of the model upto 24% since they are not useful in determining the genre of the track.
+
+## 2.5.1
+
+All code is vectorised in current implementation.
+During early stages of the project , implementation was based on knn_naive.py which was not vectorised.
+Since i have not used it since after I wrote vectorisation, the code is redundant and will not work with current directory structure.
+
+Running it took about 5 minutes for 1000 rows.
+
+Now my code is optimised due to vectorisation due to all operations being done using inbuilt numpy functions which are vectorised in the backend.
+
+It is variable and so I am unsure how to provide exact time taken.
+
+The time taken by the code is printed once the code execution has finished.
+
+It takes around 20 seconds to run of spotify.csv (without metric and hypertuning).
+
+## Task 2.6
+
+The code is able to predict the genre of a track with an accuracy of 0.22850877192982455 (varying)
+using k=40 and manhattan distance metric.
+
+The reason for the accuracy drop is that we had performed hypertuning for a different dataset.
+
+It is also possible that dropping duplicates reusulted in train data being different from test data.
+
+
+# Linear Regression
+
+## Task 3.1.1
+
+![linear_regression](./figures/fit_line_lr.png)
+
+| Metric            | Value      |
+|-------------------|------------|
+| Converged in      | 703 iterations       |
+| MSE               | 0.1923     |
+| Variance          | 0.7255     |
+| Standard Deviation| 0.8518     |
+
+
+## Task 3.1.2
+
+![linear_regression](./figures/k_fit_regression.png)
+
+### Best k = 18,19 (depends on split)
+## Note:
+Since the k varies (usually from 17-20), parameters cannot be saved, as they are split dependent.
 
 # Resources:
 
