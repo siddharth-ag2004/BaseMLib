@@ -127,9 +127,29 @@ It is also possible that dropping duplicates reusulted in train data being diffe
 ## Note:
 Since the k varies (usually from 17-20), parameters cannot be saved, as they are split dependent.
 
+## Task 3.1.3 
+
+## k = 1
+![linear_regression](./figures/epochs/epoch_1.gif)
+
+## k = 2
+![linear_regression](./figures/epochs/epoch_2.gif)
+
+## k = 5
+![linear_regression](./figures/epochs/epoch_5.gif)
+
+## k = 10
+![linear_regression](./figures/epochs/epoch_10.gif)
+
+## k = 20
+![linear_regression](./figures/epochs/epoch_20.gif)
+
+<br>
+<br>
+
 # Resources:
 
-used Chatppt to plot boxplot and violing plot in same figure (individual code was written by me)
+used Chatgpt to plot boxplot and violing plot in same figure (individual code was written by me)
 https://chatgpt.com/share/52898c1a-fec0-4d6b-b52d-a0ff7738f85a
 
 used ChatGpt to fill in all markers in the markers dictionary:
@@ -197,3 +217,10 @@ plt.scatter(x, y, alpha=0.2, label='Data')
 plt.plot(x_range, y_pred_range, color='red', label='Polynomial Fit (degree 20)')
 plt.legend()
 plt.show()
+```
+
+Copilot was used in the assignment, and major places have been commented with declaration of usage.
+
+ChatGpt was used to generate gifs
+https://chatgpt.com/share/3453556c-4960-478a-b400-1660b11e22e4
+

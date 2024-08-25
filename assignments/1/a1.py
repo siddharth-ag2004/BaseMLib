@@ -18,8 +18,8 @@ from performance_measures.knn_metrics import Metrics
 def hyperparameter_tuning(df):
     k_distance_accuracy = {}
     # for k in [1,3,5,10,15,20,25,30,35,40]:
-    # for k in [1,3,5,10,15,20,25,30,35,40,50,70,100]:
-    for k in [3]:
+    # for k in [3]:
+    for k in [1,3,5,10,15,20,25,30,35,40,50,70,100]:
         for distance_metric in ["euclidean", "manhattan", "cosine"]:
             knn = kNN(k=k, distance_metric=distance_metric, features=["popularity", "loudness", "speechiness", "acousticness","instrumentalness", "liveness", "valence", 
 "energy", "danceability","duration_ms", "tempo", "time_signature"])
@@ -171,52 +171,9 @@ def check_best_k_lr(df):
 
     return mse.index(min(mse)) + 1
 
-def plot_metrics_and_fitted_line(k, mse, sd, variance, lr, epoch, output_dir):
-    # Plot MSE, SD, and Variance
-    plt.figure(figsize=(10, 6))
-    
-    # Plot MSE
-    plt.subplot(2, 2, 1)
-    plt.plot(range(1, epoch+1), mse, label='MSE')
-    plt.xlabel('Epoch')
-    plt.ylabel('MSE')
-    plt.title(f'MSE (k={k})')
-    plt.legend()
-    
-    # Plot SD
-    plt.subplot(2, 2, 2)
-    plt.plot(range(1, epoch+1), sd, label='SD', color='orange')
-    plt.xlabel('Epoch')
-    plt.ylabel('SD')
-    plt.title(f'SD (k={k})')
-    plt.legend()
-    
-    # Plot Variance
-    plt.subplot(2, 2, 3)
-    plt.plot(range(1, epoch+1), variance, label='Variance', color='green')
-    plt.xlabel('Epoch')
-    plt.ylabel('Variance')
-    plt.title(f'Variance (k={k})')
-    plt.legend()
-
-    # Plot Fitted Line
-    plt.subplot(2, 2, 4)
-    x_range = np.linspace(min(lr.x_train), max(lr.x_train), 1000)
-    y_poly = lr.predict(lr.fit(k), x_range)
-    plt.scatter(lr.x_train, lr.y_train, alpha=0.2, label='Training Data')
-    plt.plot(x_range, y_poly, color='red', label='Polynomial Fit')
-    plt.xlabel('x')
-    plt.ylabel('y')
-    plt.title(f'Fitted Line (k={k})')
-    plt.legend()
-    
-    plt.tight_layout()
-    plt.savefig(f"{output_dir}/epoch_{epoch}.png")
-    plt.close()
-
-def generate_gif(output_dir, gif_path):
-    images = [Image.open(f"{output_dir}/epoch_{epoch}.png") for epoch in sorted(os.listdir(output_dir))]
-    images[0].save(gif_path, save_all=True, append_images=images[1:], duration=500, loop=0)
+# def generate_gif(output_dir, gif_path):
+#     images = [Image.open(f"{output_dir}/epoch_{epoch}.png") for epoch in sorted(os.listdir(output_dir))]
+#     images[0].save(gif_path, save_all=True, append_images=images[1:], duration=500, loop=0)
 
 def linear_regression_choice(find_best_k):
     start = time.time()
@@ -251,6 +208,9 @@ def linear_regression_choice(find_best_k):
 
     # plt.legend()
     # plt.show()
+
+    for i in [2, 5, 10]:
+        _ = lr.fit(i)
 
     parameters = lr.fit(20)
     parameters = lr.fit_l2_reg(20, 0.0001)
