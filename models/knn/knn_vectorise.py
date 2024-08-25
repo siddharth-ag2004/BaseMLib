@@ -109,7 +109,6 @@ class Metrics:
             true_idx = class_index[true]
             pred_idx = class_index[pred]
             self.conf_matrix[true_idx][pred_idx] += 1
-        
         print(self.conf_matrix)
 
         return self.conf_matrix
@@ -119,6 +118,7 @@ class Metrics:
 
         total_correct = np.trace(self.conf_matrix)
         accuracy = total_correct/len(self.y_true)
+        print(f"AAAA: TOTAL CORRECT: {total_correct}, LEN: {len(self.y_true)}")
         print(f"Accuracy: {accuracy}")
         self.accuracy = accuracy
 
@@ -209,7 +209,7 @@ def hyperparameter_tuning():
             # knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
             # knn_metric.compute_metrics()
             k_distance_accuracy[(k, distance_metric)] = acc
-    print(k_distance_accuracy)
+    # print(k_distance_accuracy)
     return k_distance_accuracy
 
 
@@ -258,20 +258,20 @@ for col in ["duration_ms", "popularity", "tempo", "loudness", "key", "time_signa
     df[col] = (df[col] - df[col].min()) / (df[col].max() - df[col].min())
     # df[col] = (df[col] - df[col].mean()) / df[col].std()
 
-# knn = kNN(k=30, distance_metric="cosine", features=["popularity", "loudness", "speechiness", "acousticness","instrumentalness", "liveness", "valence", 
-# "energy", "danceability","duration_ms", "tempo", "time_signature"])
-# knn.split_data(df, 0.8, 0.1)
-# predictions = knn.predict(1)
-# print(knn.y_test)   
-# knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
-# knn_metric.compute_metrics()
+knn = kNN(k=40, distance_metric="manhattan", features=["popularity", "loudness", "speechiness", "acousticness","instrumentalness", "liveness", "valence", 
+"energy", "danceability","duration_ms", "tempo", "time_signature"])
+knn.split_data(df, 0.8, 0.1)
+predictions, _ = knn.predict(1)
+print(knn.y_test)   
+knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
+knn_metric.compute_metrics()
 
-k_distance_accuracy = hyperparameter_tuning()
+# k_distance_accuracy = hyperparameter_tuning()
 
-sorted_k_distance_accuracy = dict(sorted(k_distance_accuracy.items(), key=lambda item: item[1], reverse=True))
-print(sorted_k_distance_accuracy)
+# sorted_k_distance_accuracy = dict(sorted(k_distance_accuracy.items(), key=lambda item: item[1], reverse=True))
+# print(sorted_k_distance_accuracy[:10])
 
-plot_k_distance_accuracy(sorted_k_distance_accuracy)
+# plot_k_distance_accuracy(sorted_k_distance_accuracy)
 
 
 print(f"Time taken: {time.time() - start} seconds")
