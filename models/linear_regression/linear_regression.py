@@ -85,7 +85,7 @@ class linearRegression:
             #     plot_epoch(count, parameters, k, self.x_train, self.y_train)
             if np.all(abs(eta * del_loss) < threshold):
                 break
-        create_gif(k)
+        # create_gif(k)
         print(f"Converged in {count} iterations")
         return parameters
 

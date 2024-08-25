@@ -1,4 +1,6 @@
 # Assignment 1 Report
+# Siddharth Agarwal
+# 2022101062
 
 # Task 1
 
@@ -22,7 +24,7 @@ The plots show the distribution of the features and helps in identifying skewed 
 
 For example, looking at the violin plot of liveness we can see that the data is skewed towards 0, whereas the data for valence is more evenly distributed.
 
-![box_violin_plots](./figures/box_violin_plots.png)
+![box_violin_plots](./figures/normalised_box_violin_plot.png)
 
 ## Heirarchy
 
@@ -144,6 +146,10 @@ Since the k varies (usually from 17-20), parameters cannot be saved, as they are
 ## k = 20
 ![linear_regression](./figures/epochs/epoch_20.gif)
 
+### Note:
+Since the gifs have been created once, their code has been commented out.
+
+<br>
 
 ## Task 3.2
 
