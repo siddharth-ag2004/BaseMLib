@@ -144,6 +144,54 @@ Since the k varies (usually from 17-20), parameters cannot be saved, as they are
 ## k = 20
 ![linear_regression](./figures/epochs/epoch_20.gif)
 
+
+## Task 3.2
+
+## Without Regularisation
+
+
+![regularisation](./figures/fit_20_wo_regularisation.png)
+
+| Metric            | Value      |
+|-------------------|------------|
+| MSE               | 0.01239428     |
+| Variance          | 0.11231279     |
+| Standard Deviation| 0.33513100     |
+
+
+## L1 Regularisation
+
+
+![regularisation](./figures/l1_regularisation.png)
+
+| Metric            | Value      |
+|-------------------|------------|
+| MSE               | 0.01237760     |
+| Variance          | 0.11231396     |
+| Standard Deviation| 0.33513275     |
+
+
+## L2 Regularisation
+
+![regularisation](./figures/regularisation.png)
+
+| Metric            | Value      |
+|-------------------|------------|
+| MSE               | 0.01239410     |
+| Variance          | 0.11221622     |
+| Standard Deviation| 0.33498689     |
+
+## Observations about Regularisation
+
+Regularisation helps in reducing the mean squared error and variance of the model. It also helps in reducing the standard deviation of the model.
+It introduces a penalty term which helps in reducing the overfitting of the model.
+
+Thus, for high values of k, example k=20, regularisation helps in reducing the performance of the model.
+As is generally observed, performing regularisation does not reduce the MSE by much, and there is virtually no difference between the graphs.
+
+This is because, the test data has been sampled from the dataset itself, and thus, both test and train data have almost same distribution.
+
+
 <br>
 <br>
 
@@ -224,3 +272,4 @@ Copilot was used in the assignment, and major places have been commented with de
 ChatGpt was used to generate gifs
 https://chatgpt.com/share/3453556c-4960-478a-b400-1660b11e22e4
 
+used Copilot to make tables in README.md
