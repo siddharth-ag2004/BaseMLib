@@ -1,6 +1,7 @@
 import pandas as pd
 import time
 import matplotlib.pyplot as plt
+import seaborn as sns
 import mplcursors
 
 start = time.time()
@@ -15,6 +16,22 @@ df["tempo"] = (df["tempo"]-df["tempo"].min())/(df["tempo"].max() - df["tempo"].m
 df["loudness"] = (df["loudness"]-df["loudness"].min())/(df["loudness"].max() - df["loudness"].min())
 df["key"] = (df["key"]-df["key"].min())/(df["key"].max() - df["key"].min())
 df["time_signature"] = (df["time_signature"]-df["time_signature"].min())/(df["time_signature"].max() - df["time_signature"].min())
+
+
+fig, axs = plt.subplots(1, 2, figsize=(18, 8))
+
+sns.boxplot(data=df.drop(columns=["track_id", "track_name", "artists", "track_genre", "album_name",'']), ax=axs[0])
+axs[0].set_xticklabels(axs[0].get_xticklabels(), rotation=45)
+axs[0].set_title("Normalised Box Plot")
+
+sns.violinplot(data=df.drop(columns=["track_id", "track_name", "artists", "track_genre", "album_name",'']), ax=axs[1])
+axs[1].set_xticklabels(axs[1].get_xticklabels(), rotation=45)
+axs[1].set_title("Normalised Violin Plot")
+
+plt.tight_layout()
+
+# plt.savefig("../../reports/figures/normalised_box_violin_plot.png")
+plt.show()
 
 markers = {
     genre: marker
