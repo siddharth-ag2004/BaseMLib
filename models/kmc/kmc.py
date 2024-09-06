@@ -1,0 +1,63 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+class KMC:
+
+    def __init__(self, k, df):
+        self.x = np.vstack(df['vit'].values)
+        print(self.x.shape)
+        self.y = df['words'].values
+        self.k = k
+
+    def assign_centers(self, k):
+        # centers_idx = np.random.choice(self.x.shape[0], k, replace=False)
+        centers_idx = np.arange(k)
+        print(centers_idx)
+        self.centers = self.x[centers_idx]
+        # self.centers_idx = centers_idx
+
+    def distance(self, points, centers):
+        return np.linalg.norm(points[:, np.newaxis] - centers, axis=2)
+
+    def fit(self):
+        self.assign_centers(self.k)
+
+    def predict(self):
+        while True:
+            distances = self.distance(self.x, self.centers)
+            cluster_assignments = np.argmin(distances, axis=1)
+
+            new_centers = np.zeros_like(self.centers)
+
+            for i in range(self.k):
+                points_in_cluster = self.x[cluster_assignments == i]
+                new_centers[i] = points_in_cluster.mean(axis=0)
+            
+            if np.array_equal(new_centers, self.centers):
+                break
+
+            self.centers = new_centers
+
+        return cluster_assignments
+            
+
+df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
+df['vit'] = df['vit'].apply(np.array)
+
+kmc = KMC(5, df)
+kmc.fit()
+
+cluster_assignments = kmc.predict()
+
+# Output the results
+print("Final cluster assignments:", cluster_assignments)
+print(len(cluster_assignments))
+    
+print("Final centers:", kmc.centers)
+
+print(df['words'][cluster_assignments == 0].values)
+print(df['words'][cluster_assignments == 1].values)
+print(df['words'][cluster_assignments == 2].values)
+print(df['words'][cluster_assignments == 3].values)
+
