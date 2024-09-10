@@ -4,16 +4,16 @@ import matplotlib.pyplot as plt
 
 class KMC:
 
-    def __init__(self, k, df):
-        self.x = np.vstack(df['vit'].values)
-        print(self.x.shape)
-        self.y = df['words'].values
+    def __init__(self, k, x, y):
+        self.x = x
+        # print(self.x.shape)
+        self.y = y
         self.k = k
 
     def assign_centers(self, k):
-        # centers_idx = np.random.choice(self.x.shape[0], k, replace=False)
-        centers_idx = np.arange(k)
-        print(centers_idx)
+        centers_idx = np.random.choice(self.x.shape[0], k, replace=False)
+        # centers_idx = np.arange(k)
+        # print(centers_idx)
         self.centers = self.x[centers_idx]
         # self.centers_idx = centers_idx
 
@@ -26,8 +26,10 @@ class KMC:
     def predict(self):
         while True:
             distances = self.distance(self.x, self.centers)
+            # print(distances)
             cluster_assignments = np.argmin(distances, axis=1)
-
+            cluster_distances = np.min(distances, axis=1)
+            # print(cluster_distances)
             new_centers = np.zeros_like(self.centers)
 
             for i in range(self.k):
@@ -38,14 +40,23 @@ class KMC:
                 break
 
             self.centers = new_centers
+        self.cluster_assignments = cluster_assignments  
+        self.cluster_distances = cluster_distances
 
         return cluster_assignments
+    
+    def get_cost(self):
+        return np.sum(self.cluster_distances ** 2)  
+        
             
 
 df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
 df['vit'] = df['vit'].apply(np.array)
 
-kmc = KMC(5, df)
+x = np.vstack(df['vit'].values)
+y = df['words'].values
+
+kmc = KMC(8, x, y)
 kmc.fit()
 
 cluster_assignments = kmc.predict()
@@ -56,8 +67,25 @@ print(len(cluster_assignments))
     
 print("Final centers:", kmc.centers)
 
-print(df['words'][cluster_assignments == 0].values)
-print(df['words'][cluster_assignments == 1].values)
-print(df['words'][cluster_assignments == 2].values)
-print(df['words'][cluster_assignments == 3].values)
+# print(df['words'][cluster_assignments == 0].values)
+# print(df['words'][cluster_assignments == 1].values)
+# print(df['words'][cluster_assignments == 2].values)
+# print(df['words'][cluster_assignments == 3].values)
+for i in range(8):
+    print(df['words'][cluster_assignments == i].values)
 
+print("Cost:", kmc.get_cost())
+
+
+wcss = []
+for k in range(1, 21):
+    kmc = KMC(k, x, y)
+    kmc.fit()
+    cluster_assignments = kmc.predict()
+    wcss.append(kmc.get_cost())
+
+plt.plot(range(1, 21), wcss, marker='o')
+plt.xlabel('Number of clusters')
+plt.ylabel('WCSS')
+plt.title('Elbow Method for Optimal k')
+plt.show()
