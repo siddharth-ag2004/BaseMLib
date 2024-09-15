@@ -56,7 +56,17 @@ df['vit'] = df['vit'].apply(np.array)
 x = np.vstack(df['vit'].values)
 y = df['words'].values
 
-kmc = KMC(8, x, y)
+# df = pd.read_csv("../../data/data.csv")
+
+# # x,y,color
+# # 516.0127058374305,393.01451385201693,0
+# # 436.2117622061974,408.6565848615271,0
+# # 512.0526012254161,372.02201357478293,0
+
+# x = df[['x', 'y']].values
+# y = df['color'].values
+
+kmc = KMC(9, x, y)
 kmc.fit()
 
 cluster_assignments = kmc.predict()
@@ -71,11 +81,22 @@ print("Final centers:", kmc.centers)
 # print(df['words'][cluster_assignments == 1].values)
 # print(df['words'][cluster_assignments == 2].values)
 # print(df['words'][cluster_assignments == 3].values)
-for i in range(8):
-    print(df['words'][cluster_assignments == i].values)
+# for i in range(8):
+#     print(df['words'][cluster_assignments == i].values)
 
-print("Cost:", kmc.get_cost())
 
+
+
+# print("Cost:", kmc.get_cost())
+
+
+# plt.figure(figsize=(10, 8))
+# plt.scatter(x[:, 0], x[:, 1], c=cluster_assignments)
+# plt.colorbar(label='Cluster')
+# plt.xlabel('x')
+# plt.ylabel('y')
+# plt.title('KMC Clustering')
+# plt.show()
 
 wcss = []
 for k in range(1, 21):
@@ -89,3 +110,5 @@ plt.xlabel('Number of clusters')
 plt.ylabel('WCSS')
 plt.title('Elbow Method for Optimal k')
 plt.show()
+
+ 
