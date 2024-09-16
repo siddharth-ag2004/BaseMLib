@@ -56,7 +56,7 @@ class GMM:
             self.e_step()
             self.m_step()
             curr_log_likelihood = self.getLikelihood()
-            print(curr_log_likelihood)
+            # print(curr_log_likelihood)
             if np.abs(curr_log_likelihood - prev_log_likelihood) < 1e-8:
                 print("Converged")
                 break
@@ -79,7 +79,7 @@ class GMM:
         return p*np.log(self.n_samples) - 2* self.getLikelihood()
 
 
-def run_GMM(x, y):
+def run_GMM(k, x, y):
     # df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
     # df['vit'] = df['vit'].apply(np.array)
 
@@ -92,7 +92,7 @@ def run_GMM(x, y):
     # y = df['color'].values
 
 
-    gmm = GMM(3, x, y)
+    gmm = GMM(k, x, y)
     gmm.fit()
     # print(gmm.getParams())
     # gmm.getParams()
@@ -124,9 +124,11 @@ def run_GMM(x, y):
         bic.append(gmm.BIC())
 
     plt.plot(range(1, 11), aic)
+    plt.title('AIC')
     plt.show()
 
     plt.plot(range(1, 11), bic)
+    plt.title('BIC')
     plt.show()
 
 

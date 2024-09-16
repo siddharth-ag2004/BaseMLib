@@ -29,18 +29,24 @@ y = df['words'].values
 # x = df[['x', 'y']].values
 # y = df['color'].values
 
+k2 = 4
+
 if choice == 1:
     run_KMC(3,x,y)
     elbow_method(x,y)
 elif choice == 2:
     run_GMM(x,y)
-    run_sklearn_GMM(x,y)
+    run_sklearn_GMM(3, x,y)
 elif choice == 3:
     run_PCA(x,y)
     run_sklearn_PCA(x,y)
 elif choice == 4:
-    run_KMC(4,x,y)
+    # print(reduced_data.shape)
+    run_KMC(k2,x,y)
     reduced_data = scree_plot(x,y)
     elbow_method(reduced_data,y)
     run_KMC(9,reduced_data,y)
+    print(reduced_data.shape)
+    run_GMM(k2, reduced_data,y)
+    # print(reduced_data.shape)
 
