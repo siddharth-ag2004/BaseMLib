@@ -16,7 +16,7 @@ class GMM:
         # self.weights = np.random.rand(self.k)
         # self.weights /= np.sum(self.weights)
         self.means = self.x[np.random.choice(self.n_samples, self.k, replace=False)]
-        print(self.weights)
+        # print(self.weights)
         self.covariances = np.array([np.eye(self.n_features) for _ in range(self.k)])
 
     def e_step(self):
@@ -44,7 +44,7 @@ class GMM:
 
     def getParams(self):
         print("FINAL")
-        print(self.weights)
+        # print(self.weights)
         return self.weights, self.means, self.covariances
 
     def fit(self):
@@ -65,7 +65,10 @@ class GMM:
         likelihood = 0
         for i in range(self.k):
             likelihood += self.weights[i]*multivariate_normal.pdf(self.x, mean=self.means[i], cov=self.covariances[i])
-        return np.sum(np.log(likelihood))
+
+        log_likelihood = np.log(likelihood)
+        # print(log_likelihood)
+        return np.sum(log_likelihood)
 
     def AIC(self):
         p = self.k + self.k* self.n_features + self.k *self.n_features * (self.n_features+ 1)/ 2    
@@ -88,7 +91,7 @@ y = df['words'].values
 
 
 
-gmm = GMM(9, x, y)
+gmm = GMM(3, x, y)
 gmm.fit()
 # print(gmm.getParams())
 # gmm.getParams()
@@ -115,7 +118,7 @@ bic = []
 for k in range(1, 11):
     gmm = GMM(k, x, y)
     gmm.fit()
-    print(gmm.weights)
+    # print(gmm.weights)
     aic.append(gmm.AIC())
     bic.append(gmm.BIC())
 
@@ -136,7 +139,7 @@ labels = gmm.predict(x)
 # print likelihood
 print(gmm.score(x))
 # print weights of each cluster
-print(gmm.weights_)
+# print(gmm.weights_)
 plt.scatter(x[:, 0], x[:, 1], c=labels)
 plt.show()
 # print(gmm.means_)
