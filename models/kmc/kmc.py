@@ -49,19 +49,19 @@ class KMC:
         return np.sum(self.cluster_distances ** 2)  
         
             
-def run_KMC():
+def run_KMC(k, x, y):
     # df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
     # df['vit'] = df['vit'].apply(np.array)
 
     # x = np.vstack(df['vit'].values)
     # y = df['words'].values
 
-    df = pd.read_csv("../../data/data.csv")
+    # df = pd.read_csv("../../data/data.csv")
 
-    x = df[['x', 'y']].values
-    y = df['color'].values
+    # x = df[['x', 'y']].values
+    # y = df['color'].values
 
-    kmc = KMC(3, x, y)
+    kmc = KMC(k, x, y)
     kmc.fit()
 
     cluster_assignments = kmc.predict()
@@ -89,6 +89,16 @@ def run_KMC():
     plt.ylabel('y')
     plt.title('KMC Clustering')
     plt.show()
+
+def elbow_method(x, y):
+    # df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
+    # df['vit'] = df['vit'].apply(np.array)
+
+    # x = np.vstack(df['vit'].values)
+    # y = df['words'].values
+    # df = pd.read_csv("../../data/data.csv")
+    # x = df[['x', 'y']].values
+    # y = df['color'].values
 
     wcss = []
     for k in range(1, 21):

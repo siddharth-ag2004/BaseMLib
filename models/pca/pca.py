@@ -43,27 +43,22 @@ class PCA:
         # return self.transformed_data
 
     def checkPCA(self):
-        data_variance = np.sum(np.var(self.centre_data, axis=0))
-        variance_captured = np.sum(self.eigen_values[:self.n_components])
-        print("Ratio: ", variance_captured/data_variance)
-        if  variance_captured/data_variance > 0.9:
-            return True
-        else:
-            return False
+        # check equal dimenensions
+        return self.transformed_data.shape[1] == self.n_components
 
 
-def run_PCA():
-    df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
-    df['vit'] = df['vit'].apply(np.array)
+def run_PCA(x, y):
+    # df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
+    # df['vit'] = df['vit'].apply(np.array)
 
-    x = np.vstack(df['vit'].values)
-    y = df['words'].values
+    # x = np.vstack(df['vit'].values)
+    # y = df['words'].values
 
     pca = PCA(2, x, y)
     pca.fit()
     pca.transform()
     # pca.checkPCA()
-    print(pca.transformed_data)
+    # print(pca.transformed_data)
     print(pca.checkPCA())
 
     plt.scatter(pca.transformed_data[:, 0], pca.transformed_data[:, 1])
@@ -72,11 +67,13 @@ def run_PCA():
     plt.title('2D PCA Plot')
     plt.show()
 
+    print("FROM 3D PLOT DATA BE ROUGHLY DIVIDED INTO 4 CLUSTERS")
 
     pca_3d = PCA(3, x, y)
     pca_3d.fit()
     pca_3d.transform()
-    print(pca_3d.transformed_data)
+    # print(pca_3d.transformed_data)
+    # print(y)
     print(pca_3d.checkPCA())
 
     fig = plt.figure()
@@ -101,18 +98,42 @@ def run_PCA():
 
     plt.show()
 
-def run_sklearn_PCA():
+def run_sklearn_PCA(x, y):
     from sklearn.decomposition import PCA
-    df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
-    df['vit'] = df['vit'].apply(np.array)
-
-    x = np.vstack(df['vit'].values)
-    y = df['words'].values
-
     pca = PCA(2)
     pca.fit(x)
     x_transformed = pca.transform(x)
     plt.scatter(x_transformed[:, 0], x_transformed[:, 1])
     plt.show()
 
-run_PCA()
+def scree_plot(x, y):
+
+    pca = PCA(2, x, y)
+    pca.fit()
+    pca.transform()
+
+    cumulative_variance = np.cumsum(pca.eigen_values) / np.sum(pca.eigen_values)
+
+    intersection_index = np.argmax(cumulative_variance >= 0.9) + 1  # +1 to match principal component numbers
+    plt.figure(figsize=(8, 6))
+    plt.plot(range(1, len(pca.eigen_values) + 1), cumulative_variance, label='Cumulative Explained Variance')
+    plt.axhline(y=0.9, color='r', linestyle='--', label='90% Variance Threshold')
+
+    plt.scatter(intersection_index, cumulative_variance[intersection_index - 1], color='g', s=100, edgecolor='black', label=f'Intersection at PC {intersection_index}')
+    plt.text(intersection_index, cumulative_variance[intersection_index - 1], f'({intersection_index}, {cumulative_variance[intersection_index - 1]:.2f})', 
+             horizontalalignment='left', verticalalignment='bottom')
+
+    plt.xlabel('Number of Principal Components')
+    plt.ylabel('Cumulative Sum of Eigenvalues')
+    plt.title('Scree Plot (Cumulative)')
+    plt.legend()
+    plt.show()
+
+    plt.figure(figsize=(8, 6))
+    plt.plot(range(1, 11), pca.eigen_values[:10], marker='o', linestyle='-', color='b')
+    plt.xlabel('Principal Component')
+    plt.ylabel('Eigenvalue')
+    plt.title('Scree Plot (Individual)')
+    plt.show()
+
+    return pca.transformed_data

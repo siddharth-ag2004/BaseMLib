@@ -1,6 +1,7 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from scipy.special import logsumexp
 from scipy.stats import multivariate_normal
 
 class GMM:
@@ -20,12 +21,13 @@ class GMM:
         self.covariances = np.array([np.eye(self.n_features) for _ in range(self.k)])
 
     def e_step(self):
-        self.gamma = np.zeros((self.n_samples, self.k))
+        log_likelihoods = np.zeros((self.n_samples, self.k))
         for i in range(self.k):
-            self.gamma[:, i] = self.weights[i] * multivariate_normal.pdf(self.x, mean=self.means[i], cov=self.covariances[i])
-
-        self.gamma = np.clip(self.gamma, 1e-10, None)
-        self.gamma /= np.sum(self.gamma, axis=1, keepdims=True)
+            log_likelihoods[:, i] = np.log(self.weights[i]) + multivariate_normal.logpdf(self.x, mean=self.means[i], cov=self.covariances[i])
+        
+        # Use logsumexp for numerical stability
+        log_sum_exp = logsumexp(log_likelihoods, axis=1)
+        self.gamma = np.exp(log_likelihoods - log_sum_exp[:, np.newaxis])
 
 
     def m_step(self):
@@ -37,7 +39,7 @@ class GMM:
         self.covariances = np.zeros((self.k, self.n_features, self.n_features))
         for i in range(self.k):
             self.covariances[i] = np.dot(self.gamma[:, i] * (self.x - self.means[i]).T, self.x - self.means[i]) / Nk[i]
-            self.covariances[i] += np.eye(self.n_features) * 1e-2  # Regularization
+            self.covariances[i] += np.eye(self.n_features) * 1e-6  # Regularization
 
     def getMembership(self):
         return self.gamma
@@ -62,13 +64,11 @@ class GMM:
 
 
     def getLikelihood(self):
-        likelihood = 0
+        log_likelihoods = np.zeros((self.n_samples, self.k))
         for i in range(self.k):
-            likelihood += self.weights[i]*multivariate_normal.pdf(self.x, mean=self.means[i], cov=self.covariances[i])
-
-        log_likelihood = np.log(likelihood)
-        # print(log_likelihood)
-        return np.sum(log_likelihood)
+            log_likelihoods[:, i] = np.log(self.weights[i]) + multivariate_normal.logpdf(self.x, mean=self.means[i], cov=self.covariances[i])
+        log_sum_exp = logsumexp(log_likelihoods, axis=1)
+        return np.sum(log_sum_exp)
 
     def AIC(self):
         p = self.k + self.k* self.n_features + self.k *self.n_features * (self.n_features+ 1)/ 2    
@@ -78,69 +78,73 @@ class GMM:
         p = (self.k - 1) + self.k * self.n_features + self.k * (self.n_features * (self.n_features + 1) / 2)
         return p*np.log(self.n_samples) - 2* self.getLikelihood()
 
-df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
-df['vit'] = df['vit'].apply(np.array)
 
-x = np.vstack(df['vit'].values)
-y = df['words'].values
+def run_GMM(x, y):
+    # df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
+    # df['vit'] = df['vit'].apply(np.array)
 
-# df = pd.read_csv("../../data/data.csv")
+    # x = np.vstack(df['vit'].values)
+    # y = df['words'].values
 
-# x = df[['x', 'y']].values
-# y = df['color'].values
+    # df = pd.read_csv("../../data/data.csv")
+
+    # x = df[['x', 'y']].values
+    # y = df['color'].values
 
 
-
-gmm = GMM(3, x, y)
-gmm.fit()
-# print(gmm.getParams())
-# gmm.getParams()
-weights, means, covariances = gmm.getParams()
-
-# print(gmm.getMembership())
-print(gmm.getLikelihood())
-
-plt.figure(figsize=(10, 8))
-plt.scatter(x[:, 0], x[:, 1], c=np.argmax(gmm.getMembership(), axis=1))
-# plt.scatter(x[:, 2], x[:, 3], c=np.argmax(gmm.getMembership(), axis=1))
-# plt.scatter(x[:, 4], x[:, 5], c=np.argmax(gmm.getMembership(), axis=1))
-
-plt.colorbar(label='Cluster')
-plt.xlabel('x')
-plt.ylabel('y')
-plt.title('GMM Clustering')
-plt.show()
-
-# plotAIC for k = 1 to 10
-
-aic = []
-bic = []
-for k in range(1, 11):
-    gmm = GMM(k, x, y)
+    gmm = GMM(3, x, y)
     gmm.fit()
-    # print(gmm.weights)
-    aic.append(gmm.AIC())
-    bic.append(gmm.BIC())
+    # print(gmm.getParams())
+    # gmm.getParams()
+    weights, means, covariances = gmm.getParams()
 
-plt.plot(range(1, 11), aic)
-plt.show()
+    # print(gmm.getMembership())
+    print(gmm.getLikelihood())
 
-plt.plot(range(1, 11), bic)
-plt.show()
+    plt.figure(figsize=(10, 8))
+    plt.scatter(x[:, 0], x[:, 1], c=np.argmax(gmm.getMembership(), axis=1))
+    # plt.scatter(x[:, 2], x[:, 3], c=np.argmax(gmm.getMembership(), axis=1))
+    # plt.scatter(x[:, 4], x[:, 5], c=np.argmax(gmm.getMembership(), axis=1))
+
+    plt.colorbar(label='Cluster')
+    plt.xlabel('x')
+    plt.ylabel('y')
+    plt.title('GMM Clustering')
+    plt.show()
+
+    # plotAIC for k = 1 to 10
+
+    aic = []
+    bic = []
+    for k in range(1, 11):
+        gmm = GMM(k, x, y)
+        gmm.fit()
+        # print(gmm.weights)
+        aic.append(gmm.AIC())
+        bic.append(gmm.BIC())
+
+    plt.plot(range(1, 11), aic)
+    plt.show()
+
+    plt.plot(range(1, 11), bic)
+    plt.show()
 
 
-# do gmm from sklearn
+def run_sklearn_GMM(x, y):
+    from sklearn.mixture import GaussianMixture
 
-from sklearn.mixture import GaussianMixture
+    df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
+    df['vit'] = df['vit'].apply(np.array)
 
-gmm = GaussianMixture(n_components=160)
-gmm.fit(x)
-labels = gmm.predict(x)
-# print likelihood
-print(gmm.score(x))
-# print weights of each cluster
-# print(gmm.weights_)
-plt.scatter(x[:, 0], x[:, 1], c=labels)
-plt.show()
-# print(gmm.means_)
+    x = np.vstack(df['vit'].values)
+    y = df['words'].values
+
+    gmm = GaussianMixture(n_components=3)
+    gmm.fit(x)
+    labels = gmm.predict(x)
+    sklearn_log_likelihood = gmm.score_samples(x).sum()
+    print(sklearn_log_likelihood)
+    plt.scatter(x[:, 0], x[:, 1], c=labels)
+    plt.show()
+    # print(gmm.means_)
 
