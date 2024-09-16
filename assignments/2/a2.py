@@ -48,9 +48,6 @@ def run_kNN():
     ]:
         df[col] = (df[col] - df[col].min()) / (df[col].max() - df[col].min())
 
-    # x = df.drop(columns=["track_genre","track_id","artists","album_name","track_name"]).values
-    # x = df[["popularity", "loudness", "speechiness", "acousticness","instrumentalness", "liveness", "valence"]]
-    
     numerical_features = [
         "popularity",
         "loudness",
@@ -74,21 +71,16 @@ def run_kNN():
     reduced_data, selected_feature_idx = scree_plot(x, y)
     print(selected_feature_idx)
 
-    # Convert numpy array to list of indices
-    selected_feature_idx_list = selected_feature_idx.tolist()
-
-    # Use the list of indices to get feature names
-    selected_feature_names = [numerical_features[i] for i in selected_feature_idx_list]
-
+    selected_feature_names = [numerical_features[i] for i in selected_feature_idx]
     print(selected_feature_names)
-    knn = kNN(k=40, distance_metric="manhattan", features=selected_feature_names)
-    # print(x.shape)
-    # print(reduced_data.shape)
-    # print(reduced_data[0])
-    # print(x[0])
-    # print(reduced_data[0])
-    knn.split_data(df, 0.8, 0.1)
-    predictions, _ = knn.predict(1)
+
+    knn = kNN(k=43, distance_metric="manhattan")
+    
+    # Use reduced_data and original 'y' labels for kNN
+    knn.split_data(reduced_data, y, train_ratio=0.8, val_ratio=0.1)
+
+    predictions, accuracy = knn.predict(is_test=True)
+
     knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
     knn_metric.compute_metrics()
 

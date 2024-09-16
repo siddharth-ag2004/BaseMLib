@@ -116,7 +116,7 @@ def run_sklearn_PCA(x, y):
 
 def scree_plot(x, y):
 
-    pca = PCA(9, x, y)
+    pca = PCA(10, x, y)
     pca.fit()
     pca.transform()
 
