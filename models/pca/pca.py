@@ -38,6 +38,7 @@ class PCA:
         self.principal_components = self.eigen_vectors[:, :self.n_components]
         # return self.principal_components
 
+
     def transform(self):
         self.transformed_data = np.dot(self.centre_data, self.principal_components)
         # return self.transformed_data
@@ -45,6 +46,13 @@ class PCA:
     def checkPCA(self):
         # check equal dimenensions
         return self.transformed_data.shape[1] == self.n_components
+    
+    def get_selected_feature_indices(self):
+
+        abs_eigen_vectors = np.abs(self.principal_components)
+        feature_importance = np.sum(abs_eigen_vectors, axis=1)
+        sorted_indices = np.argsort(-feature_importance)  # Sort in descending order
+        return sorted_indices[:self.n_components]
 
 
 def run_PCA(x, y):
@@ -108,7 +116,7 @@ def run_sklearn_PCA(x, y):
 
 def scree_plot(x, y):
 
-    pca = PCA(7, x, y)
+    pca = PCA(9, x, y)
     pca.fit()
     pca.transform()
 
@@ -136,4 +144,4 @@ def scree_plot(x, y):
     plt.title('Scree Plot (Individual)')
     plt.show()
 
-    return pca.transformed_data
+    return pca.transformed_data, pca.get_selected_feature_indices()
