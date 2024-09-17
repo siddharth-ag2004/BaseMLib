@@ -14,12 +14,14 @@ from models.gmm.gmm import *
 from models.pca.pca import *
 from models.knn.knn_vectorise import kNN
 from performance_measures.knn_metrics import Metrics
+from models.heirarchial.heirarchial import *
 
 
 print("Enter 1 for KMC")
 print("Enter 2 for GMM")
 print("Enter 3 for PCA")
 print("Enter 4 for PCA + Clustering")
+print("Enter 5 for Heirarchial")
 print("Enter 6 for PCA + kNN")
 
 choice = int(input())
@@ -138,5 +140,7 @@ elif choice == 4:
     run_GMM(kgmm3, reduced_data, y)
     # run_sklearn_GMM(reduced_data, y)
     # print(reduced_data.shape)
+elif choice == 5:
+    run_heirarchial()
 elif choice == 6:
     run_kNN()

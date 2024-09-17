@@ -338,6 +338,253 @@ knock', 'carrot', 'brick', 'bury', 'lizard', 'feather', 'bend', 'call', 'kneel',
 <br>
 <br>
 
+## Task 7.1 (KMC Analysis)
+
+### $kmeans1 = 6$
+
+#### Cluster 1
+'drive' 'sing' 'listen' 'dive' 'flame' 'knock' 'exit' 'brick' 'smile' 'bullet' 'bury' 'download' 'hard' 'bend' 'fight' 'call' 'fly' 'face' 'kneel' 'scream' 'kiss' 'selfie' 'catch' 'hit' 'paint' 'far' 'cry' 'notebook' 'sleep' 'baseball' 'hollow' 'clean' 'basket' 'empty' 'slide' 'drink' 'draw' 'pray' 'arrest' 'email' 'buy' 'burn' 'fire' 'close' 'angry' 'lazy' 'scary' 'hang' 'skate' 'hammer' 'book' 'tattoo' 'earth' 'fingerprints' 'tank' 'enter' 'key' 'swim' 'happy' 'loud' 'love' 'cook' 'basketball' 'arrow' 'recycle' 'cut' 'shoe' 'walk' 'sunny'
+
+
+Large cluster focuses on verbs and adjectives
+
+#### Cluster 2
+'eraser' 'carrot' 'brush' 'feather' 'spoon' 'pencil' 'knit' 'sweater' 'cigarette' 'pear' 'peacock' 'flute' 'scissor' 'badminton' 'finger' 'toothbrush' 'screwdriver' 'teaspoon' 'length' 'sword' 'knife' 'toothpaste' 'comb' 'fork' 'paintbrush'
+
+Focuses mainly on objects which are handheld.
+
+#### Cluster 3
+'deer' 'rose' 'needle' 'fishing' 'bear' 'spider' 'shark' 'grass' 'giraffe' 'forest' 'lizard' 'frog' 'puppet' 'lake' 'climb' 'monkey' 'roof' 'stairs' 'starfish' 'plant' 'bucket' 'puppy' 'feet' 'fish' 'saturn' 'fruit' 'grape' 'door' 'mouse' 'ladder' 'candle' 'igloo' 'goldfish' 'bird' 'spiderman' 'tree' 'beetle' 'snake' 'dustbin' 'rain' 'airplane' 'pizza' 'dragonfly' 'parachute' 'butterfly' 'lantern' 'elephant' 'rainy' 'wheel' 'bicycle' 'windmill' 'crocodile'
+
+Focuses on animals and nature.
+
+#### Cluster 4
+'panda' 'ape' 'sit' 'cat' 'eat' 'cow' 'dig' 'run' 'clap' 'pull' 'van' 'sun' 'sad' 'ant' 'bee' 'zip' 'tomato' 'pant' 'potato'
+
+No common link observable.
+
+#### Cluster 5
+'postcard' 'calendar' 'envelope'
+
+Very small cluster.
+
+#### Cluster 6
+'helicopter' 'table' 'mug' 'gym' 'passport' 'rifle' 'bed' 'microwave' 'microphone' 'jacket' 'bench' 'boat' 'laptop' 'chair' 'clock' 'oven' 'calculator' 'pillow' 'ambulance' 'television' 'throne' 'tent' 'camera' 'car' 'loudspeaker' 'telephone' 'stove' 'toaster' 'keyboard' 'radio' 'truck' 'suitcase'
+
+Focuses on household items largely.
+
+### $k2 = 4$
+
+#### Cluster 1
+'rose' 'eraser' 'table' 'carrot' 'brick' 'fishing' 'grass' 'forest'
+ 'brush' 'mug' 'feather' 'spoon' 'lake' 'passport' 'roof' 'stairs' 'plant'
+ 'microwave' 'notebook' 'cigarette' 'microphone' 'bench' 'bucket' 'boat'
+ 'flute' 'scissor' 'laptop' 'door' 'badminton' 'chair' 'mouse' 'ladder'
+ 'finger' 'candle' 'igloo' 'clock' 'oven' 'calculator' 'tree' 'envelope'
+ 'skate' 'hammer' 'toothbrush' 'screwdriver' 'snake' 'fingerprints'
+ 'teaspoon' 'length' 'dustbin' 'rain' 'pizza' 'throne' 'tent' 'sword'
+ 'loudspeaker' 'telephone' 'stove' 'rainy' 'knife' 'toothpaste' 'wheel'
+ 'bicycle' 'toaster' 'comb' 'shoe' 'walk' 'keyboard' 'fork' 'radio'
+ 'truck' 'suitcase' 'paintbrush'
+
+Large cluster with diverse objects
+
+#### Cluster 2
+'drive' 'sing' 'listen' 'dive' 'flame' 'sit' 'knock' 'exit' 'smile'
+ 'bury' 'download' 'eat' 'postcard' 'hard' 'spoon' 'bend' 'fight' 'puppet'
+ 'call' 'fly' 'face' 'climb' 'kneel' 'monkey' 'kiss' 'passport' 'roof'
+ 'catch' 'hit' 'paint' 'far' 'microwave' 'cry' 'notebook' 'run' 'sleep'
+ 'knit' 'cigarette' 'clean' 'feet' 'pear' 'basket' 'sad' 'fruit' 'drink'
+ 'scissor' 'grape' 'laptop' 'door' 'draw' 'calendar' 'badminton' 'pray'
+ 'arrest' 'finger' 'email' 'candle' 'buy' 'bird' 'clock' 'oven' 'bee'
+ 'burn' 'fire' 'close' 'lazy' 'scary' 'hang' 'envelope' 'toothbrush'
+ 'book' 'screwdriver' 'earth' 'fingerprints' 'teaspoon' 'pizza' 'enter'
+ 'television' 'key' 'happy' 'loud' 'love' 'stove' 'knife' 'cook' 'toaster'
+ 'comb' 'shoe' 'walk' 'keyboard' 'fork' 'radio' 'paintbrush'
+
+Some verbs, but no largely common link.
+
+#### Cluster 3
+'deer' 'panda' 'ape' 'helicopter' 'cat' 'bear' 'shark' 'giraffe' 'lizard'
+ 'frog' 'gym' 'monkey' 'rifle' 'cow' 'pencil' 'bed' 'starfish' 'plant'
+ 'dig' 'clap' 'pull' 'van' 'sun' 'feet' 'pear' 'peacock' 'fish' 'saturn'
+ 'slide' 'flute' 'chair' 'mouse' 'ladder' 'ant' 'igloo' 'goldfish' 'bird'
+ 'spiderman' 'tree' 'beetle' 'snake' 'dustbin' 'rain' 'tank' 'airplane'
+ 'ambulance' 'throne' 'swim' 'tent' 'camera' 'zip' 'tomato' 'dragonfly'
+ 'parachute' 'butterfly' 'car' 'sword' 'loudspeaker' 'lantern' 'elephant'
+ 'pant' 'rainy' 'toothpaste' 'basketball' 'wheel' 'bicycle' 'windmill'
+ 'arrow' 'recycle' 'potato' 'crocodile' 'sunny' 'truck' 'suitcase'
+
+Focuses on animals and nature.
+
+#### Cluster 4
+'panda' 'ape' 'sit' 'cat' 'eat' 'cow' 'dig' 'run' 'clap' 'pull' 'van'
+ 'sun' 'sad' 'ant' 'bee' 'zip' 'tomato' 'pant' 'potato'
+
+No common link observable.
+
+
+### $kmeans3 = 8$
+
+#### Cluster 1
+'deer' 'panda' 'ape' 'cat' 'bear' 'spider' 'giraffe' 'lizard' 'frog'
+ 'fly' 'monkey' 'cow' 'mouse' 'ant' 'bird' 'spiderman' 'bee' 'beetle'
+ 'snake' 'airplane' 'dragonfly' 'butterfly' 'elephant' 'crocodile'
+
+Focuses on animals and nature.
+
+#### Cluster 2
+'needle' 'table' 'stairs' 'bench' 'chair' 'ladder' 'clock' 'throne'
+ 'wheel' 'windmill' 'comb'
+
+Furniture and structures.
+
+#### Cluster 3, 4, 5, 6, 7, 8
+Random objects with no common link observable.
+
+### Best k
+
+According to my observations, $kmeans1$ = 6 is the best k as it has the most meaningful clusters.
+<br>
+There is a good balance between the separation of clusters and the meaningfulness of the clusters, making it the most interpretable.
+
+Therefore $k_{kmeans} = 6$
+<br>
+<br>
+
+## Task 7.2 (GMM Analysis)
+
+### $kgmm1 = 2$
+
+#### Cluster 1, 2
+Clusters too large and diverse to be meaningful.
+
+### $k2 = 4$
+
+#### Cluster 1
+'deer', 'panda', 'helicopter', 'eraser', 'table', 'carrot', 'fishing', 'grass', 'giraffe', 'forest', 'mug', 'frog', 'gym', 'lake', 'passport', 'roof', 'cow', 'pencil', 'bed', 'plant', 'microwave', 'knit', 'van', 'sweater', 'microphone', 'jacket', 'bench', 'sun', 'boat', 'pear', 'peacock', 'saturn', 'flute', 'fruit', 'grape', 'laptop', 'badminton', 'candle', 'ant', 'igloo', 'goldfish', 'oven', 'pillow', 'tree', 'beetle', 'envelope', 'toothbrush', 'screwdriver', 'teaspoon', 'length', 'rain', 'tank', 'ambulance', 'television', 'throne', 'tent', 'tomato', 'dragonfly', 'parachute', 'car', 'lantern', 'elephant', 'pant', 'stove', 'rainy', 'toothpaste', 'arrow', 'toaster', 'comb', 'crocodile', 'fork', 'suitcase', 'paintbrush'
+
+Focuses on animals and nature.
+
+#### Cluster 2,4
+
+No common link observable.
+
+#### Cluster 3
+'sing', 'ape', 'rose', 'cat', 'smile', 'brush', 'eat', 'puppet', 'call', 'face', 'kiss', 'selfie', 'rifle', 'paint', 'notebook', 'clap', 'sleep', 'cigarette', 'baseball', 'puppy', 'sad', 'empty', 'fish', 'drink', 'draw', 'calendar', 'pray', 'finger', 'calculator', 'angry', 'book', 'tattoo', 'earth', 'pizza', 'swim', 'camera', 'happy', 'telephone', 'love', 'cook', 'potato', 'sunny', 'radio'
+
+Few emotions and verbs
+
+
+### $kgmm3 = 5$
+
+#### Cluster 1
+'ape', 'rose', 'helicopter', 'sit', 'cat', 'spider', 'eat', 'fly', 'gym', 'roof', 'cow', 'bed', 'starfish', 'dig', 'run', 'clap', 'van', 'sun', 'sad', 'ant', 'buy', 'goldfish', 'bee', 'angry', 'ambulance', 'camera', 'tomato', 'parachute', 'car', 'lantern', 'pant', 'windmill', 'crocodile', 'sunny'
+
+Animals and vehicles.
+
+#### Cluster 2
+'panda', 'needle', 'eraser', 'bullet', 'brush', 'mug', 'stairs', 'rifle', 'pencil', 'paint', 'pull', 'knit', 'sweater', 'cigarette', 'microphone', 'bench', 'laptop', 'draw', 'calendar', 'chair', 'finger', 'calculator', 'envelope', 'hammer', 'screwdriver', 'tattoo', 'television', 'elephant', 'fork', 'radio', 'paintbrush'
+
+Objects which are handheld.
+
+#### Cluster 3, 4
+
+No common link observable.
+
+#### Cluster 5
+'deer', 'bear', 'shark', 'grass', 'giraffe', 'forest', 'spoon', 'frog', 'puppet', 'face', 'monkey', 'passport', 'plant', 'far', 'microwave', 'jacket', 'pear', 'peacock', 'saturn', 'fruit', 'grape', 'door', 'mouse', 'email', 'igloo', 'bird', 'oven', 'tree', 'beetle', 'fingerprints', 'teaspoon', 'rain', 'throne', 'dragonfly', 'butterfly', 'stove', 'rainy', 'cook', 'arrow', 'toaster', 'potato'
+
+Animals and nature.
+
+### Best k
+
+According to my observations, $kgmm3$ = 5 due to same reasons as in KMC.
+
+Therefore $k_{gmm} = 5$
+
+<br>
+
+## Task 7.3 (KMC vs GMM)
+
+While GMM has mostly similar sized clusters, and KMC has clusters of varying sizes, KMC is more interpretable as the clusters are more meaningful and have a better balance between separation and meaningfulness. 
+
+Both have their own disadvantages:
+- Cluster 5, 6 in KMC are small and do not have any much common link observable.
+- Cluster 3, 4 in GMM are large and diverse. Also cluster 1 in GMM has animals and vehicles both which are ideally not related.
+
+However, according to me, KMC is better as the remaining clusters have greater separation and more coherence than GMM clusters overall.
+
+## Task 8.2
+
+### Dendogram Plots
+
+#### Single Linkage
+
+##### Euclidean
+
+![Dendogram](./figures/dendrogram_single_euclidean.png)
+
+##### Cosine
+
+![Dendogram](./figures/dendrogram_single_cosine.png)
+
+##### Minkowski
+
+![Dendogram](./figures/dendrogram_single_minkowski.png)
+
+#### Complete Linkage
+
+##### Euclidean
+
+![Dendogram](./figures/dendrogram_complete_euclidean.png)
+
+##### Cosine
+
+![Dendogram](./figures/dendrogram_complete_cosine.png)
+
+##### Minkowski
+
+![Dendogram](./figures/dendrogram_complete_minkowski.png)
+
+#### Average Linkage
+
+##### Euclidean
+
+![Dendogram](./figures/dendrogram_average_euclidean.png)
+
+##### Cosine
+
+![Dendogram](./figures/dendrogram_average_cosine.png)
+
+##### Minkowski
+
+![Dendogram](./figures/dendrogram_average_minkowski.png)
+
+#### Centroid Linkage
+
+##### Euclidean
+
+![Dendogram](./figures/dendrogram_centroid_euclidean.png)
+
+#### Ward Linkage
+
+##### Euclidean
+
+![Dendogram](./figures/dendrogram_ward_euclidean.png)
+
+#### Median Linkage
+
+##### Euclidean
+
+![Dendogram](./figures/dendrogram_median_euclidean.png)
+
+
+### Observations
+
+In ward linkage, the distance between clusters are generally shorter in the middle and longer toward the top. This indicates that the clusters are merged in a more meaningful way
+
+
 ## Task 9.1 (PCA + KNN)
 
 I have removed non numerical columns from the dataset and performed PCA on the reduced dataset.
@@ -549,4 +796,20 @@ def print_clusters(self):
 
         for i in range(self.k):
                 print(f"Cluster {i}: {clusters[i]}")
+```
+
+- Below heirarchial code generated by Chatgpt
+```python
+def matrix_linkage_method(x):
+    methods = ['single', 'complete', 'average', 'centroid', 'ward', 'median']
+    metrics = ['euclidean', 'cosine', 'minkowski']
+
+    for method in methods:
+        if method in ['centroid', 'ward', 'median']:
+            linkage_matrix = get_linkage(x, method, 'euclidean')
+            plot_dendogram(linkage_matrix, method, 'euclidean')
+        else:
+            for metric in metrics:
+                linkage_matrix = get_linkage(x, method, metric)
+                plot_dendogram(linkage_matrix, method, metric)
 ```
