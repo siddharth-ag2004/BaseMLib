@@ -1,18 +1,20 @@
-from scipy.cluster.hierarchy import linkage, dendrogram
+import scipy.cluster.hierarchy as hc
 import pandas as pd
 import matplotlib.pyplot as plt
+import numpy as np
 
 def get_linkage(x, method, metric):
-    linkage_matrix = linkage(x, method=method, metric=metric)
+    linkage_matrix = hc.linkage(x, method=method, metric=metric)
     return linkage_matrix
 
 def plot_dendogram(linkage_matrix, method, metric):
     plt.figure(figsize=(10, 7))
     plt.title(f'Dendrogram using {method} linkage with {metric} metric')
-    dendrogram(linkage_matrix)
+    _ = hc.dendrogram(linkage_matrix)
     plt.xlabel('Samples')
     plt.ylabel('Distance')
-    plt.savefig(f"../../assignments/2/figures/dendrogram_{method}_{metric}.png")
+    plt.tight_layout()
+    # plt.savefig(f"../../assignments/2/figures/dendrogram_{method}_{metric}.png")
     plt.show()
 
 def matrix_linkage_method(x):
@@ -31,8 +33,11 @@ def matrix_linkage_method(x):
                 plot_dendogram(linkage_matrix, method, metric)
 
 def run_heirarchial():
-    df = pd.read_csv("../../data/data.csv")
-    x = df[['x', 'y']].values
-    matrix_linkage_method(x)
+    # df = pd.read_csv("../../data/data.csv")
+    # x = df[['x', 'y']].values
+    df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
+    df["vit"] = df["vit"].apply(np.array)
 
-# run_heirarchial()
+    x = np.vstack(df["vit"].values)
+    y = df["words"].values
+    matrix_linkage_method(x)

@@ -44,8 +44,10 @@ class PCA:
         # return self.transformed_data
 
     def checkPCA(self):
-        # check equal dimenensions
-        return self.transformed_data.shape[1] == self.n_components
+        inverse_transformed_data = np.dot(self.transformed_data, self.principal_components.T)
+        inverse_transformed_data += np.mean(self.x, axis=0)
+        return np.all(np.abs(self.x - inverse_transformed_data) < 2)
+
     
     def get_selected_feature_indices(self):
 
