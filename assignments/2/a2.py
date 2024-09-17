@@ -5,6 +5,7 @@ import sys
 from scipy.stats import multivariate_normal
 from scipy.cluster.hierarchy import dendrogram, linkage
 import os
+import time
 
 sys.path.append("./../../")
 
@@ -60,19 +61,35 @@ def run_kNN():
         "danceability",
         "duration_ms",
         "tempo",
-        "time_signature",
-        "key",
-        "mode"
+        # "time_signature",
+        # "key",
+        # "mode"
     ]
 
     x = np.column_stack([df[feature].values for feature in numerical_features])
     y = df["track_genre"].values
 
     reduced_data, selected_feature_idx = scree_plot(x, y)
-    print(selected_feature_idx)
+    # print(selected_feature_idx)
 
     selected_feature_names = [numerical_features[i] for i in selected_feature_idx]
-    print(selected_feature_names)
+    # print(selected_feature_names)
+
+
+    start_time = time.time()
+    knn_1 = kNN(k=43, distance_metric="manhattan")
+
+    knn_1.split_data(x, y, train_ratio=0.8, val_ratio=0.1)
+    predictions_1, accuracy_1 = knn_1.predict(is_test=True)
+
+    knn_metric_1 = Metrics(knn_1.y_test, predictions_1, df["track_genre"].unique())
+    knn_metric_1.compute_metrics()
+
+    time_taken_1 = time.time() - start_time
+
+    print("Time taken for complete dataset: ", time_taken_1)
+
+    start_time = time.time()
 
     knn = kNN(k=43, distance_metric="manhattan")
     
@@ -84,15 +101,28 @@ def run_kNN():
     knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
     knn_metric.compute_metrics()
 
+    time_taken = time.time() - start_time
+
+    print("Time taken for reduced dataset: ", time_taken)
+
+
+    # plt.bar(["Complete Dataset", "Reduced Dataset"], [time_taken_1, time_taken])
+    # plt.savefig("../../assignments/2/figures/knn_inference_time.png")
+    # plt.show()
+
+    # plot 
+
 
 k2 = 4
+kmeans3 = 8
+kgmm3 = 3
 
 if choice == 1:
-    run_KMC(3, x, y)
+    run_KMC(6, x, y)
     elbow_method(x, y)
 elif choice == 2:
-    run_GMM(x, y)
-    run_sklearn_GMM(3, x, y)
+    run_GMM(9, x, y)
+    run_sklearn_GMM(x, y)
 elif choice == 3:
     run_PCA(x, y)
     run_sklearn_PCA(x, y)
@@ -101,9 +131,10 @@ elif choice == 4:
     run_KMC(k2, x, y)
     reduced_data, _ = scree_plot(x, y)
     elbow_method(reduced_data, y)
-    run_KMC(9, reduced_data, y)
+    run_KMC(kmeans3, reduced_data, y)
     print(reduced_data.shape)
-    run_GMM(k2, reduced_data, y)
+    run_GMM(kgmm3, reduced_data, y)
+    # run_sklearn_GMM(reduced_data, y)
     # print(reduced_data.shape)
 elif choice == 6:
     run_kNN()

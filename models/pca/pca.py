@@ -73,9 +73,10 @@ def run_PCA(x, y):
     plt.xlabel('Principal Component 1')
     plt.ylabel('Principal Component 2')
     plt.title('2D PCA Plot')
+    # plt.savefig("../../assignments/2/figures/pca_2d.png")
     plt.show()
 
-    print("FROM 3D PLOT DATA BE ROUGHLY DIVIDED INTO 4 CLUSTERS")
+    # print("FROM 3D PLOT DATA BE ROUGHLY DIVIDED INTO 4 CLUSTERS")
 
     pca_3d = PCA(3, x, y)
     pca_3d.fit()
@@ -103,7 +104,7 @@ def run_PCA(x, y):
 
     # Set a good initial viewing angle
     ax.view_init(elev=30, azim=120)
-
+    # plt.savefig("../../assignments/2/figures/pca_3d.png")
     plt.show()
 
 def run_sklearn_PCA(x, y):
@@ -116,7 +117,7 @@ def run_sklearn_PCA(x, y):
 
 def scree_plot(x, y):
 
-    pca = PCA(10, x, y)
+    pca = PCA(107, x, y)
     pca.fit()
     pca.transform()
 
@@ -135,13 +136,15 @@ def scree_plot(x, y):
     plt.ylabel('Cumulative Sum of Eigenvalues')
     plt.title('Scree Plot (Cumulative)')
     plt.legend()
+    # plt.savefig("../../assignments/2/figures/scree_plot_cumulative_knn.png")
     plt.show()
 
     plt.figure(figsize=(8, 6))
-    plt.plot(range(1, 11), pca.eigen_values[:10], marker='o', linestyle='-', color='b')
+    plt.plot(range(1, 12), pca.eigen_values[:11], marker='o', linestyle='-', color='b')
     plt.xlabel('Principal Component')
     plt.ylabel('Eigenvalue')
     plt.title('Scree Plot (Individual)')
+    # plt.savefig("../../assignments/2/figures/scree_plot_individual_eigen_knn.png")
     plt.show()
 
     return pca.transformed_data, pca.get_selected_feature_indices()

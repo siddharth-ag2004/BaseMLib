@@ -79,15 +79,21 @@ def run_KMC(k, x, y):
     # for i in range(8):
     #     print(df['words'][cluster_assignments == i].values)
 
-    # print("Cost:", kmc.get_cost())
+    # print all clusters
+    for i in range(k):
+        print(y[cluster_assignments == i])
+
+    print("Cost:", kmc.get_cost())
 
 
     plt.figure(figsize=(10, 8))
     plt.scatter(x[:, 0], x[:, 1], c=cluster_assignments)
     plt.colorbar(label='Cluster')
-    plt.xlabel('x')
-    plt.ylabel('y')
+    plt.xlabel('first feature')
+    plt.ylabel('second feature')
     plt.title('KMC Clustering')
+    # plt.show()
+    # plt.savefig("../../assignments/2/figures/kmeans3_words.png")
     plt.show()
 
 def elbow_method(x, y):
@@ -111,4 +117,5 @@ def elbow_method(x, y):
     plt.xlabel('Number of clusters')
     plt.ylabel('WCSS')
     plt.title('Elbow Method for Optimal k')
+    # plt.savefig("../../assignments/2/figures/kmc_pca_elbow.png")
     plt.show()

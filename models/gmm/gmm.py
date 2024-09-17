@@ -7,7 +7,7 @@ from scipy.stats import multivariate_normal
 class GMM:
     def __init__(self, k, x, y):
         self.x = x
-        print(self.x.shape)
+        # print(self.x.shape)
         self.y = y
         self.k = k
         self.n_samples, self.n_features = x.shape
@@ -45,7 +45,7 @@ class GMM:
         return self.gamma
 
     def getParams(self):
-        print("FINAL")
+        # print("FINAL")
         # print(self.weights)
         return self.weights, self.means, self.covariances
 
@@ -58,6 +58,7 @@ class GMM:
             curr_log_likelihood = self.getLikelihood()
             # print(curr_log_likelihood)
             if np.abs(curr_log_likelihood - prev_log_likelihood) < 1e-8:
+                print(curr_log_likelihood)
                 print("Converged")
                 break
             prev_log_likelihood = curr_log_likelihood
@@ -71,12 +72,12 @@ class GMM:
         return np.sum(log_sum_exp)
 
     def AIC(self):
-        p = self.k + self.k* self.n_features + self.k *self.n_features * (self.n_features+ 1)/ 2    
+        p = (self.k-1) + self.k *self.n_features + self.k * self.n_features * (self.n_features + 1) / 2
         return 2*p -2*self.getLikelihood()
     
     def BIC(self):
-        p = (self.k - 1) + self.k * self.n_features + self.k * (self.n_features * (self.n_features + 1) / 2)
-        return p*np.log(self.n_samples) - 2* self.getLikelihood()
+        p = (self.k -1)+ self.k * self.n_features+ self.k *self.n_features* (self.n_features + 1) / 2
+        return p *np.log(self.n_samples)- 2 *self.getLikelihood()
 
 
 def run_GMM(k, x, y):
@@ -110,36 +111,39 @@ def run_GMM(k, x, y):
     plt.xlabel('x')
     plt.ylabel('y')
     plt.title('GMM Clustering')
+    # plt.savefig("../../assignments/2/figures/kgmm3_gmm_words.png")
     plt.show()
 
     # plotAIC for k = 1 to 10
 
     aic = []
     bic = []
-    for k in range(1, 11):
+    for k in range(1, 21):
         gmm = GMM(k, x, y)
         gmm.fit()
         # print(gmm.weights)
         aic.append(gmm.AIC())
         bic.append(gmm.BIC())
 
-    plt.plot(range(1, 11), aic)
+    plt.plot(range(1, 21), aic, marker='o') 
     plt.title('AIC')
+    plt.savefig("../../assignments/2/figures/gmm_aic_reduced.png")
     plt.show()
 
-    plt.plot(range(1, 11), bic)
+    plt.plot(range(1, 21), bic, marker='o')
     plt.title('BIC')
+    plt.savefig("../../assignments/2/figures/gmm_bic_reduced.png")
     plt.show()
 
 
 def run_sklearn_GMM(x, y):
     from sklearn.mixture import GaussianMixture
 
-    df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
-    df['vit'] = df['vit'].apply(np.array)
+    # df = pd.read_feather("../../data/word-embeddings.feather", use_threads=True)
+    # df['vit'] = df['vit'].apply(np.array)
 
-    x = np.vstack(df['vit'].values)
-    y = df['words'].values
+    # x = np.vstack(df['vit'].values)
+    # y = df['words'].values
 
     gmm = GaussianMixture(n_components=3)
     gmm.fit(x)
@@ -148,5 +152,4 @@ def run_sklearn_GMM(x, y):
     print(sklearn_log_likelihood)
     plt.scatter(x[:, 0], x[:, 1], c=labels)
     plt.show()
-    # print(gmm.means_)
 
