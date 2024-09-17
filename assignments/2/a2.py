@@ -115,13 +115,14 @@ def run_kNN():
 
 k2 = 4
 kmeans3 = 8
-kgmm3 = 3
+kgmm3 = 5
+kgmm1 = 2
 
 if choice == 1:
     run_KMC(6, x, y)
     elbow_method(x, y)
 elif choice == 2:
-    run_GMM(9, x, y)
+    run_GMM(kgmm1, x, y)
     run_sklearn_GMM(x, y)
 elif choice == 3:
     run_PCA(x, y)
@@ -133,6 +134,7 @@ elif choice == 4:
     elbow_method(reduced_data, y)
     run_KMC(kmeans3, reduced_data, y)
     print(reduced_data.shape)
+    run_GMM(k2, x, y)
     run_GMM(kgmm3, reduced_data, y)
     # run_sklearn_GMM(reduced_data, y)
     # print(reduced_data.shape)

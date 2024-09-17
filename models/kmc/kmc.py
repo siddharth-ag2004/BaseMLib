@@ -79,9 +79,8 @@ def run_KMC(k, x, y):
     # for i in range(8):
     #     print(df['words'][cluster_assignments == i].values)
 
-    # print all clusters
-    for i in range(k):
-        print(y[cluster_assignments == i])
+    # for i in range(k):
+    #     print(y[cluster_assignments == i])
 
     print("Cost:", kmc.get_cost())
 

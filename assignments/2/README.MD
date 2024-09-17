@@ -74,6 +74,47 @@ $kmeans1$ = 6
 
 From the above graph, it is clear that the elbow point is at k = 3 (rate of reduction decreases significantly).
 
+<br>
+<br>
+<br>
+
+## Task 4.2 (GMM Clustering)
+
+### AIC Formula
+
+$AIC = 2p - 2ln(L)$
+Where p is the number of parameters and L is the likelihood of the model.
+
+### BIC Formula
+
+$BIC = p * ln(n) - 2ln(L)$
+Where p is the number of parameters, n is the number of samples and L is the likelihood of the model.
+
+### AIC Plot
+
+![AIC](./figures/gmm_aic.png)
+
+### BIC Plot
+
+![BIC](./figures/gmm_bic.png)
+
+### Optimal k
+
+From the above graphs, the optimal k is observed to be 2 (slightly greater than 1, but less than k > 2).
+
+### Performing GMM on k = 3
+
+![GMM](./figures/gmm_words.png)
+
+#### Clusters
+
+#### Cluster 1
+
+'sing', 'listen', 'rose', 'flame', 'sit', 'knock', 'carrot', 'exit', 'brick', 'fishing', 'bury', 'download', 'forest', 'brush', 'feather', 'eat', 'postcard', 'hard', 'spoon', 'bend', 'fight', 'puppet', 'call', 'fly', 'face', 'climb', 'kneel', 'monkey', 'kiss', 'passport', 'roof', 'catch', 'hit', 'paint', 'far', 'microwave', 'cry', 'notebook', 'run', 'sleep', 'knit', 'cigarette', 'clean', 'feet', 'pear', 'basket', 'sad', 'fruit', 'drink', 'scissor', 'grape', 'laptop', 'door', 'draw', 'calendar', 'badminton', 'pray', 'arrest', 'finger', 'email', 'candle', 'buy', 'bird', 'clock', 'oven', 'bee', 'burn', 'fire', 'close', 'lazy', 'scary', 'hang', 'envelope', 'toothbrush', 'book', 'screwdriver', 'earth', 'fingerprints', 'teaspoon', 'pizza', 'enter', 'television', 'key', 'happy', 'loud', 'love', 'stove', 'knife', 'cook', 'toaster', 'comb', 'cut', 'shoe', 'walk', 'keyboard', 'fork', 'radio', 'paintbrush'
+
+#### Cluster 2
+
+'drive', 'deer', 'panda', 'ape', 'dive', 'helicopter', 'cat', 'needle', 'eraser', 'table', 'smile', 'bear', 'spider', 'bullet', 'shark', 'grass', 'giraffe', 'lizard', 'mug', 'frog', 'gym', 'lake', 'scream', 'selfie', 'stairs', 'rifle', 'cow', 'pencil', 'bed', 'starfish', 'plant', 'dig', 'clap', 'pull', 'van', 'sweater', 'microphone', 'baseball', 'hollow', 'jacket', 'bench', 'sun', 'bucket', 'puppy', 'boat', 'empty', 'peacock', 'fish', 'saturn', 'slide', 'flute', 'chair', 'mouse', 'ladder', 'ant', 'igloo', 'goldfish', 'calculator', 'spiderman', 'pillow', 'angry', 'tree', 'beetle', 'skate', 'hammer', 'snake', 'tattoo', 'length', 'dustbin', 'rain', 'tank', 'airplane', 'ambulance', 'throne', 'swim', 'tent', 'camera', 'zip', 'tomato', 'dragonfly', 'parachute', 'butterfly', 'car', 'sword', 'loudspeaker', 'lantern', 'telephone', 'elephant', 'pant', 'rainy', 'toothpaste', 'basketball', 'wheel', 'bicycle', 'windmill', 'arrow', 'recycle', 'potato', 'crocodile', 'sunny', 'truck', 'suitcase'
 
 ## Task 5.2 (PCA)
 
@@ -168,34 +209,6 @@ So $kmeans3$ = 8
 
 
 ### Clusters
-<!-- ['deer' 'panda' 'ape' 'cat' 'bear' 'spider' 'giraffe' 'lizard' 'frog'
- 'fly' 'monkey' 'cow' 'mouse' 'ant' 'bird' 'spiderman' 'bee' 'beetle'
- 'snake' 'airplane' 'dragonfly' 'butterfly' 'elephant' 'crocodile']
-['needle' 'table' 'stairs' 'bench' 'chair' 'ladder' 'clock' 'throne'
- 'wheel' 'windmill' 'comb']
-['listen' 'flame' 'sit' 'bury' 'download' 'eat' 'hard' 'fight' 'call'
- 'hit' 'far' 'dig' 'cry' 'run' 'sleep' 'clean' 'sad' 'pray' 'arrest' 'buy'
- 'burn' 'fire' 'close' 'angry' 'lazy' 'scary' 'hang' 'enter' 'happy'
- 'loud' 'love' 'recycle' 'cut']
-['rose' 'fishing' 'shark' 'grass' 'forest' 'lake' 'rifle' 'plant'
- 'baseball' 'puppy' 'feet' 'boat' 'pear' 'fish' 'flute' 'fruit' 'grape'
- 'tree' 'skate' 'length' 'rain' 'swim' 'car' 'pant' 'rainy' 'bicycle']
-['carrot' 'starfish' 'saturn' 'igloo' 'goldfish' 'tomato' 'potato']
-['sing' 'dive' 'smile' 'mug' 'puppet' 'face' 'climb' 'kneel' 'scream'
- 'kiss' 'selfie' 'roof' 'clap' 'bucket' 'basket' 'drink' 'finger' 'candle'
- 'camera' 'loudspeaker' 'telephone' 'stove' 'basketball' 'shoe' 'walk'
- 'sunny' 'radio']
-['drive' 'knock' 'exit' 'brick' 'bullet' 'brush' 'postcard' 'spoon' 'bend'
- 'passport' 'catch' 'paint' 'notebook' 'pull' 'cigarette' 'hollow' 'empty'
- 'slide' 'scissor' 'laptop' 'door' 'draw' 'calendar' 'email' 'oven'
- 'calculator' 'envelope' 'hammer' 'book' 'tattoo' 'earth' 'fingerprints'
- 'teaspoon' 'dustbin' 'tank' 'pizza' 'key' 'zip' 'sword' 'knife' 'cook'
- 'arrow' 'keyboard' 'truck']
-['helicopter' 'eraser' 'feather' 'gym' 'pencil' 'bed' 'microwave' 'knit'
- 'van' 'sweater' 'microphone' 'jacket' 'sun' 'peacock' 'badminton'
- 'pillow' 'toothbrush' 'screwdriver' 'ambulance' 'television' 'tent'
- 'parachute' 'lantern' 'toothpaste' 'toaster' 'fork' 'suitcase'
- 'paintbrush'] -->
 
 #### Cluster 1
 
@@ -261,7 +274,22 @@ So $kmeans3$ = 8
 
 ![GMM](./figures/k2_gmm_words.png)
 
-Likelihood: -1478.212435489011
+#### Cluster 1
+
+'deer', 'panda', 'helicopter', 'eraser', 'table', 'carrot', 'fishing', 'grass', 'giraffe', 'forest', 'mug', 'frog', 'gym', 'lake', 'passport', 'roof', 'cow', 'pencil', 'bed', 'plant', 'microwave', 'knit', 'van', 'sweater', 'microphone', 'jacket', 'bench', 'sun', 'boat', 'pear', 'peacock', 'saturn', 'flute', 'fruit', 'grape', 'laptop', 'badminton', 'candle', 'ant', 'igloo', 'goldfish', 'oven', 'pillow', 'tree', 'beetle', 'envelope', 'toothbrush', 'screwdriver', 'teaspoon', 'length', 'rain', 'tank', 'ambulance', 'television', 'throne', 'tent', 'tomato', 'dragonfly', 'parachute', 'car', 'lantern', 'elephant', 'pant', 'stove', 'rainy', 'toothpaste', 'arrow', 'toaster', 'comb', 'crocodile', 'fork', 'suitcase', 'paintbrush'
+
+#### Cluster 2
+
+'listen', 'dive', 'flame', 'sit', 'knock', 'exit', 'brick', 'bullet', 'bury', 'download', 'lizard', 'postcard', 'hard', 'spoon', 'bend', 'fight', 'fly', 'climb', 'scream', 'stairs', 'catch', 'hit', 'far', 'dig', 'cry', 'run', 'pull', 'hollow', 'clean', 'slide', 'arrest', 'email', 'buy', 'bird', 'burn', 'fire', 'close', 'lazy', 'scary', 'hang', 'skate', 'hammer', 'snake', 'airplane', 'enter', 'key', 'zip', 'sword', 'loud', 'knife', 'recycle', 'cut', 'walk', 'keyboard'
+
+#### Cluster 3
+
+'sing', 'ape', 'rose', 'cat', 'smile', 'brush', 'eat', 'puppet', 'call', 'face', 'kiss', 'selfie', 'rifle', 'paint', 'notebook', 'clap', 'sleep', 'cigarette', 'baseball', 'puppy', 'sad', 'empty', 'fish', 'drink', 'draw', 'calendar', 'pray', 'finger', 'calculator', 'angry', 'book', 'tattoo', 'earth', 'pizza', 'swim', 'camera', 'happy', 'telephone', 'love', 'cook', 'potato', 'sunny', 'radio'
+
+#### Cluster 4
+
+'drive', 'needle', 'bear', 'spider', 'shark', 'feather', 'kneel', 'monkey', 'starfish', 'bucket', 'feet', 'basket', 'scissor', 'door', 'chair', 'mouse', 'ladder', 'clock', 'spiderman', 'bee', 'fingerprints', 'dustbin', 'butterfly', 'loudspeaker', 'basketball', 'wheel', 'bicycle', 'windmill', 'shoe', 'truck'
+
 
 ## Task 6.4 (GMM + PCA)
 
@@ -285,6 +313,30 @@ $kgmm3$ = 5
 
 ![GMM](./figures/kgmm3_gmm_words.png)
 
+
+#### Cluster 1
+
+'ape', 'rose', 'helicopter', 'sit', 'cat', 'spider', 'eat', 'fly', 'gym', 'roof', 'cow', 'bed', 'starfish', 'dig', 'run', 'clap', 'van', 'sun', 'sad', 'ant', 'buy', 'goldfish', 'bee', 'angry', 'ambulance', 'camera', 'tomato', 'parachute', 'car', 'lantern', 'pant', 'windmill', 'crocodile', 'sunny'
+
+#### Cluster 2
+
+'panda', 'needle', 'eraser', 'bullet', 'brush', 'mug', 'stairs', 'rifle', 'pencil', 'paint', 'pull', 'knit', 'sweater', 'cigarette', 'microphone', 'bench', 'laptop', 'draw', 'calendar', 'chair', 'finger', 'calculator', 'envelope', 'hammer', 'screwdriver', 'tattoo', 'television', 'elephant', 'fork', 'radio', 'paintbrush'
+
+#### Cluster 3
+
+drive', 'sing', 'listen', 'dive', 'flame', 'table', 'exit', 'fishing', 'smile', 'download', 'postcard', 'hard', 'fight', 'lake', 'climb', 'scream', 'kiss', 'selfie', 'catch', 'hit', 'cry', 'notebook', 'sleep', 'baseball', 'hollow', 'bucket', 'puppy', 'clean', 'boat', 'basket', 'fish', 'slide', 'drink', 'badminton', 'pray', 'spiderman', 'burn', 'fire', 'skate', 'book', 'dustbin', 'tank', 'airplane', 'pizza', 'enter', 'key', 'swim', 'happy', 'loud', 'love', 'knife', 'basketball', 'wheel', 'bicycle', 'recycle', 'shoe', 'walk', 'keyboard', 'truck', 'suitcase'
+
+#### Cluster 4
+
+knock', 'carrot', 'brick', 'bury', 'lizard', 'feather', 'bend', 'call', 'kneel', 'feet', 'empty', 'flute', 'scissor', 'ladder', 'arrest', 'candle', 'clock', 'pillow', 'close', 'lazy', 'scary', 'hang', 'toothbrush', 'snake', 'earth', 'length', 'tent', 'zip', 'sword', 'loudspeaker', 'telephone', 'toothpaste', 'comb', 'cut'
+
+#### Cluster 5
+
+'deer', 'bear', 'shark', 'grass', 'giraffe', 'forest', 'spoon', 'frog', 'puppet', 'face', 'monkey', 'passport', 'plant', 'far', 'microwave', 'jacket', 'pear', 'peacock', 'saturn', 'fruit', 'grape', 'door', 'mouse', 'email', 'igloo', 'bird', 'oven', 'tree', 'beetle', 'fingerprints', 'teaspoon', 'rain', 'throne', 'dragonfly', 'butterfly', 'stove', 'rainy', 'cook', 'arrow', 'toaster', 'potato'
+
+<br>
+<br>
+<br>
 
 ## Task 9.1 (PCA + KNN)
 
@@ -483,4 +535,18 @@ plt.axhline(y=0.9, color='r', linestyle='--', label='90% Variance Threshold')
 plt.scatter(intersection_index, cumulative_variance[intersection_index - 1], color='g', s=100, edgecolor='black', label=f'Intersection at PC {intersection_index}')
 plt.text(intersection_index, cumulative_variance[intersection_index - 1], f'({intersection_index}, {cumulative_variance[intersection_index - 1]:.2f})', 
         horizontalalignment='left', verticalalignment='bottom')
+```
+
+- ChatGPT generated below code to print clusters found through GMM
+```python
+def print_clusters(self):
+        memberships = self.getMembership()
+
+        cluster_assignments = np.argmax(memberships, axis=1)
+        clusters = [[] for _ in range(self.k)]
+        for idx, cluster in enumerate(cluster_assignments):
+                clusters[cluster].append(self.y[idx])
+
+        for i in range(self.k):
+                print(f"Cluster {i}: {clusters[i]}")
 ```

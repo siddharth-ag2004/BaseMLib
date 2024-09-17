@@ -78,6 +78,17 @@ class GMM:
     def BIC(self):
         p = (self.k -1)+ self.k * self.n_features+ self.k *self.n_features* (self.n_features + 1) / 2
         return p *np.log(self.n_samples)- 2 *self.getLikelihood()
+    
+    def print_clusters(self):
+        memberships = self.getMembership()
+        clusters = [[] for _ in range(self.k)]
+        
+        for idx in range(self.n_samples):
+            cluster = np.random.choice(self.k, p=memberships[idx])
+            clusters[cluster].append(self.y[idx])
+        
+        for i in range(self.k):
+            print(f"Cluster {i}: {clusters[i]}")
 
 
 def run_GMM(k, x, y):
@@ -101,6 +112,7 @@ def run_GMM(k, x, y):
 
     # print(gmm.getMembership())
     print(gmm.getLikelihood())
+    gmm.print_clusters()
 
     plt.figure(figsize=(10, 8))
     plt.scatter(x[:, 0], x[:, 1], c=np.argmax(gmm.getMembership(), axis=1))
@@ -111,28 +123,28 @@ def run_GMM(k, x, y):
     plt.xlabel('x')
     plt.ylabel('y')
     plt.title('GMM Clustering')
-    # plt.savefig("../../assignments/2/figures/kgmm3_gmm_words.png")
+    # plt.savefig("../../assignments/2/figures/gmm_words.png")
     plt.show()
 
     # plotAIC for k = 1 to 10
 
     aic = []
     bic = []
-    for k in range(1, 21):
+    for k in range(1, 11):
         gmm = GMM(k, x, y)
         gmm.fit()
         # print(gmm.weights)
         aic.append(gmm.AIC())
         bic.append(gmm.BIC())
 
-    plt.plot(range(1, 21), aic, marker='o') 
+    plt.plot(range(1, 11), aic, marker='o') 
     plt.title('AIC')
-    plt.savefig("../../assignments/2/figures/gmm_aic_reduced.png")
+    # plt.savefig("../../assignments/2/figures/gmm_aic.png")
     plt.show()
 
-    plt.plot(range(1, 21), bic, marker='o')
+    plt.plot(range(1, 11), bic, marker='o')
     plt.title('BIC')
-    plt.savefig("../../assignments/2/figures/gmm_bic_reduced.png")
+    # plt.savefig("../../assignments/2/figures/gmm_bic.png")
     plt.show()
 
 
