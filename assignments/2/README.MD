@@ -80,6 +80,23 @@ From the above graph, it is clear that the elbow point is at k = 3 (rate of redu
 
 ## Task 4.2 (GMM Clustering)
 
+## Reasoning
+
+<!-- Perform GMM clustering on the give dataset for any number of clusters.
+Does the class work? Why? Now perform GMM clustering using the
+sklearn GMM class. Does this class work? Why -->
+
+GMM class works and clusters match with the sklearn GMM.
+
+However, certain implementations needed to be changed due to nature of the dataset.
+
+The words.feather dataset is large and thus overflow occurs in calculation of likelihoods. This gives skewed results.
+To handle this, the log likelihoods are calculated and then exponentiated to get the likelihoods.
+
+Also due to extremely small values of the covariance matrix determinant, the matrix is being regarded as singular. tO handle this, a small value is added to the diagonal of the covariance matrix.
+
+Thus, the GMM class works well with the dataset, and small differences are observed in values of sklearn and custom GMM.
+
 ### AIC Formula
 
 $AIC = 2p - 2ln(L)$
@@ -123,7 +140,6 @@ From the above graphs, the optimal k is observed to be 2 (slightly greater than 
 
 ### Visualizing the data in 3D
 ![PCA](./figures/pca_3d.png)
-
 
 ## Task 6.1 (Kmc with k = $k2$)
 
@@ -173,6 +189,34 @@ $k2$ = 4
 
 #### Cost
 4093.187208456439
+
+## Task 5.3
+
+For first 10:
+
+PCA1 | PCA2 | PCA3 | Words
+--- | --- | --- | ---
+-0.517973 | -0.714361 | -0.225896 | 'drive'
+-1.302546 | -0.639026 | 0.020351 | 'sing'
+1.593947 | 0.542702 | -1.765266 | 'deer'
+2.388648 | 2.314914 | -0.754222 | 'panda'
+0.472444 | 2.269135 | -0.736597 | 'ape'
+-3.558935 | -0.229208 | 0.317317 | 'listen'
+-0.022160 | 0.217029 | -0.678873 | 'rose'
+-0.750157 | -0.495524 | -0.906068 | 'dive'
+-2.737331 | -0.208850 | -0.715095 | 'flame'
+1.474070 | 0.200520 | -0.362102 | 'helicopter'
+
+
+Observing above table, the first column could be thought of as representing locomotion (movement) as the words like 
+panda, ape, deer, helicopter have positive values.
+Similiarly in the second column, the positive values occur on the same words as those in the first column.
+However no clear pattern can be derived as the values are a linear combination of the original features.
+
+Also looking at 2d graph, the clusters are not clearly separable, but an estimate of k = 4 clusters can be made.
+
+Therefore $k2$ = 4
+
 
 
 ## Task 6.2 (KMC + PCA)
@@ -588,6 +632,56 @@ The height of a merge in the dendrogram indicates the dissimilarity or distance 
 
 Ward’s method tends to produce shorter branches at lower levels and larger jumps in height at the top, indicating that it merges clusters that are relatively similar early on and only merges more dissimilar clusters at higher levels. This results in clusters that are more coherent and meaningful.
 
+### Compare {Ward, Euclidean} Clusters with GMM
+
+### Clusters
+
+#### Cluster 1:
+'sing', 'listen', 'dive', 'flame', 'knock', 'exit', 'brick', 'smile', 'bury', 'download', 'hard', 'bend', 'fight', 'face', 'scream', 'kiss', 'selfie', 'catch', 'hit', 'paint', 'far', 'cry', 'sleep', 'hollow', 'clean', 'sad', 'empty', 'slide', 'drink', 'door', 'draw', 'pray', 'arrest', 'buy', 'burn', 'fire', 'close', 'angry', 'lazy', 'scary', 'hang', 'tattoo', 'earth', 'enter', 'key', 'swim', 'happy', 'loud', 'love', 'cook', 'cut'
+
+#### Cluster 2:
+'deer', 'spider', 'shark', 'giraffe', 'lizard', 'feather', 'frog', 'fly', 'starfish', 'peacock', 'fish', 'ant', 'goldfish', 'bird', 'spiderman', 'bee', 'beetle', 'snake', 'dragonfly', 'butterfly', 'crocodile'
+
+#### Cluster 3:
+'panda', 'ape', 'sit', 'cat', 'eraser', 'carrot', 'bear', 'grass', 'forest', 'eat', 'puppet', 'gym', 'kneel', 'monkey', 'cow', 'pencil', 'plant', 'dig', 'run', 'clap', 'pull', 'sun', 'puppy', 'feet', 'pear', 'fruit', 'grape', 'finger', 'tree', 'fingerprints', 'rain', 'zip', 'tomato', 'elephant', 'pant', 'rainy', 'potato', 'shoe', 'sunny'
+
+#### Cluster 4:
+'brush', 'spoon', 'scissor', 'hammer', 'toothbrush', 'screwdriver', 'teaspoon', 'length', 'sword', 'knife', 'toothpaste', 'comb', 'fork', 'paintbrush'
+
+#### Cluster 5:
+'postcard', 'call', 'passport', 'microwave', 'notebook', 'microphone', 'laptop', 'calendar', 'email', 'oven', 'calculator', 'envelope', 'book', 'dustbin', 'television', 'camera', 'loudspeaker', 'telephone', 'stove', 'recycle', 'toaster', 'keyboard', 'radio', 'suitcase'
+
+#### Cluster 6:
+'drive', 'rose', 'helicopter', 'needle', 'table', 'fishing', 'bullet', 'mug', 'lake', 'climb', 'roof', 'stairs', 'rifle', 'bed', 'knit', 'van', 'sweater', 'cigarette', 'baseball', 'jacket', 'bench', 'bucket', 'boat', 'basket', 'saturn', 'flute', 'badminton', 'chair', 'mouse', 'ladder', 'candle', 'igloo', 'clock', 'pillow', 'skate', 'tank', 'airplane', 'ambulance', 'pizza', 'throne', 'tent', 'parachute', 'car', 'lantern', 'basketball', 'wheel', 'bicycle', 'windmill', 'arrow', 'walk', 'truck'
+
+
+The clusters are dissimilar from those observed in KMC. They are more coherent and have more intercluster similarity, and distinction between clusters is more clear.
+
+
+### Compare {Ward, Euclidean} Clusters with GMM
+
+### Clusters
+
+#### Cluster 1:
+'sing', 'listen', 'dive', 'flame', 'knock', 'exit', 'brick', 'smile', 'bury', 'download', 'hard', 'bend', 'fight', 'face', 'scream', 'kiss', 'selfie', 'catch', 'hit', 'paint', 'far', 'cry', 'sleep', 'hollow', 'clean', 'sad', 'empty', 'slide', 'drink', 'door', 'draw', 'pray', 'arrest', 'buy', 'burn', 'fire', 'close', 'angry', 'lazy', 'scary', 'hang', 'tattoo', 'earth', 'enter', 'key', 'swim', 'happy', 'loud', 'love', 'cook', 'cut'
+
+#### Cluster 2:
+'deer', 'spider', 'shark', 'giraffe', 'lizard', 'feather', 'frog', 'fly', 'starfish', 'peacock', 'fish', 'ant', 'goldfish', 'bird', 'spiderman', 'bee', 'beetle', 'snake', 'dragonfly', 'butterfly', 'crocodile'
+
+#### Cluster 3:
+'panda', 'ape', 'sit', 'cat', 'eraser', 'carrot', 'bear', 'grass', 'forest', 'eat', 'puppet', 'gym', 'kneel', 'monkey', 'cow', 'pencil', 'plant', 'dig', 'run', 'clap', 'pull', 'sun', 'puppy', 'feet', 'pear', 'fruit', 'grape', 'finger', 'tree', 'fingerprints', 'rain', 'zip', 'tomato', 'elephant', 'pant', 'rainy', 'potato', 'shoe', 'sunny'
+
+#### Cluster 4:
+'brush', 'spoon', 'scissor', 'hammer', 'toothbrush', 'screwdriver', 'teaspoon', 'length', 'sword', 'knife', 'toothpaste', 'comb', 'fork', 'paintbrush'
+
+#### Cluster 5:
+'drive', 'rose', 'helicopter', 'needle', 'table', 'fishing', 'bullet', 'mug', 'postcard', 'call', 'lake', 'climb', 'passport', 'roof', 'stairs', 'rifle', 'bed', 'microwave', 'notebook', 'knit', 'van', 'sweater', 'cigarette', 'microphone', 'baseball', 'jacket', 'bench', 'bucket', 'boat', 'basket', 'saturn', 'flute', 'laptop', 'calendar', 'badminton', 'chair', 'mouse', 'ladder', 'email', 'candle', 'igloo', 'clock', 'oven', 'calculator', 'pillow', 'envelope', 'skate', 'book', 'dustbin', 'tank', 'airplane', 'ambulance', 'pizza', 'television', 'throne', 'tent', 'camera', 'parachute', 'car', 'loudspeaker', 'lantern', 'telephone', 'stove', 'basketball', 'wheel', 'bicycle', 'windmill', 'arrow', 'recycle', 'toaster', 'walk', 'keyboard', 'radio', 'truck', 'suitcase'
+
+Comparing with GMM, it can be observed that the clusters are different and clustering is much better.
+
+One cluster contains ONLY animals, one contains verbs, one contains objects, and one contains household items. These similarities are not observed in GMM clusters.
+
+
 ## Task 9.1 (PCA + KNN)
 
 I have removed non numerical columns from the dataset and performed PCA on the reduced dataset.
@@ -824,4 +918,20 @@ def checkPCA(self):
         inverse_transformed_data = np.dot(self.transformed_data, self.principal_components.T)
         inverse_transformed_data += np.mean(self.x, axis=0)
         return np.all(np.abs(self.x - inverse_transformed_data) < 2)
+```
+
+- Below code to PRINT heiraarchial clusters generated by ChatGPT
+```python
+print(f'Clusters for k={k}:')
+    unique_clusters = np.unique(clusters)
+    cluster_words = {cluster: [] for cluster in unique_clusters}
+    
+    for index, cluster in enumerate(clusters):
+        cluster_words[cluster].append(words[index])
+    
+    for cluster, words_list in cluster_words.items():
+        print(f'Cluster {cluster}:')
+        print(f'  Words: {words_list}')
+        print(f'  Number of samples: {len(words_list)}')
+    print()
 ```
