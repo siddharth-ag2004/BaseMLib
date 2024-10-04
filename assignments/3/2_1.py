@@ -1,0 +1,37 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from sklearn.preprocessing import StandardScaler, MinMaxScaler
+
+def preprocess():
+    df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
+
+    print(df.describe())
+
+    fig, axs = plt.subplots(5, 3, figsize=(12, 8))
+    fig.suptitle('Distribution of Wine Dataset Features', fontsize=16)
+
+    features = df.columns
+    features = features[:-1]
+    # print(features)
+
+    axs = axs.ravel()
+    for i, feature in enumerate(features):
+        axs[i].hist(df[feature], bins=30, edgecolor='black', alpha=0.7)
+        axs[i].set_title(feature)
+
+    for i in range(len(features), len(axs)):
+        axs[i].axis('off')
+
+    plt.tight_layout(rect=[0, 0, 1, 0.95], pad=2.0)
+    plt.savefig("./figures//dataset_distribution.png")
+    plt.show()
+
+    # scaler = StandardScaler()
+    scaler = MinMaxScaler()
+    df[features] = scaler.fit_transform(df[features])
+    
+    # print(df.isnull().sum())
+
+
+preprocess()
