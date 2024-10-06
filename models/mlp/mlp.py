@@ -1,57 +1,173 @@
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.metrics import accuracy_score
+from sklearn.preprocessing import OneHotEncoder
 
-# Create a class where you can modify and access the learning rate, activa- tion function, optimizers, number of hidden layers and neurons per layer, batch size, number of epochs. (5)
-# 2. Implement methods for forward propagation, backpropagation, training, early stopping, as well as methods for fitting and predicting data. Adhere to the standard naming convention of fit and predict. (5)
-# 3. Different activation functions introduce non-linearity to the model and affect the learning process. Implement the Sigmoid, Tanh, and ReLU activation functions and make them easily interchangeable within your MLP framework. Also include a Linear layer for comparison purposes. (5)
-# 4. Optimizationtechniquesdictatehowtheneuralnetworkupdatesitsweights during training. Implement methods for the Stochastic Gradient Descent
-# 4
-# (SGD), Batch Gradient Descent, and Mini-Batch Gradient Descent algo- rithms from scratch, ensuring that they can be employed within your MLP architecture. (5)
-# 5. Unit tests for gradient checking can help you debug your code and vali- date the correctness of your model by verifying the computed gradients. Implement a method to evaluate the accuracy of these gradients. (5)
 
 class MLP:
-    def __init__(self, learning_rate, activation_function, optimizer, hidden_layers, neurons_per_layer, batch_size, epochs):
-        self.learning_rate = learning_rate  
-        self.activation_function = activation_function
+    def __init__(
+        self,
+        input_size,
+        output_size,
+        hidden_layers,
+        neurons_per_layer,
+        learning_rate,
+        activation_function,
+        optimizer,
+        batch_size,
+        epochs,
+    ):
+        self.input_size = input_size
+        self.output_size = output_size
         self.hidden_layers = hidden_layers
         self.neurons_per_layer = neurons_per_layer
+        self.learning_rate = learning_rate
+        self.activation_function = activation_function
         self.batch_size = batch_size
         self.epochs = epochs
-        # self.optimizer = optimizer
+        self.weights = []
+        self.biases = []
+        self.optimizer = optimizer
+        self.assign_params()
 
     def sigmoid(self, z):
         return 1 / (1 + np.exp(-z))
-    
+
+    def sigmoid_derivative(self, a):
+        return a * (1 - a)
+
+    def relu(self, z):
+        return np.maximum(0, z)
+
+    def relu_derivative(self, a):
+        return (a > 0).astype(int)
+
     def tanh(self, z):
         return np.tanh(z)
-    
-    def ReLU(self, z):
-        return np.maximum(0, z)
-    
-    def assign_weights(self):
-        return 2*np.random.rand(self.neurons_per_layer, self.neurons_per_layer) - 1
-    
 
+    def tanh_derivative(self, a):
+        return 1 - np.square(a)
+
+    def softmax(self, z):
+        exp_z = np.exp(z - np.max(z, axis=1, keepdims=True))
+        return exp_z / np.sum(exp_z, axis=1, keepdims=True)
+
+    def initialize_weights(self, input_dim, output_dim):
+        return np.random.uniform(-1, 1, (input_dim, output_dim))
+
+    def initialize_biases(self, output_dim):
+        return np.zeros((output_dim,))
 
     def assign_params(self):
-        self.weights = []
-        self.biases = []
-        self.weights = self.assign_weights()
-        self.biases = np.zeros(self.neurons_per_layer)
-
+        self.weights.append(
+            np.array(
+                self.initialize_weights(self.input_size, self.neurons_per_layer[0])
+            )
+        )
+        self.biases.append(np.array(self.initialize_biases(self.neurons_per_layer[0])))
+        for i in range(1, len(self.neurons_per_layer)):
+            self.weights.append(
+                np.array(
+                    self.initialize_weights(
+                        self.neurons_per_layer[i - 1], self.neurons_per_layer[i]
+                    )
+                )
+            )
+            self.biases.append(
+                np.array(self.initialize_biases(self.neurons_per_layer[i]))
+            )
+        self.weights.append(
+            np.array(
+                self.initialize_weights(self.neurons_per_layer[-1], self.output_size)
+            )
+        )
+        self.biases.append(np.array(self.initialize_biases(self.output_size)))
 
     def forward_propagation(self, x):
-        pass
+        activations = [x]
+        for layer in range(len(self.neurons_per_layer)):
+            z = np.dot(activations[-1], self.weights[layer]) + self.biases[layer]
+            a = self.sigmoid(z)
+            activations.append(a)
+
+        z = np.dot(activations[-1], self.weights[-1]) + self.biases[-1]
+        output = self.softmax(z)
+        activations.append(output)
+        return activations
 
     def backpropagation(self, x, y):
-        pass
+        num_samples = x.shape[0]
+        activations = self.forward_propagation(x)
+        del_cost = activations[-1] - y  # Derivative of cross-entropy for softmax output
+        del_weights = []
+        del_biases = []
 
-    def train(self, x, y):
-        pass
+        for layer in reversed(range(len(self.neurons_per_layer) + 1)):
+            del_weights.append(np.dot(activations[layer].T, del_cost) / num_samples)
+            del_biases.append(np.sum(del_cost, axis=0) / num_samples)
+            if layer > 0:
+                del_cost = np.dot(
+                    del_cost, self.weights[layer].T
+                ) * self.sigmoid_derivative(activations[layer])
 
-    def fit(self, x, y):
-        pass
-    
+        del_weights.reverse()
+        del_biases.reverse()
+        return del_weights, del_biases
+
+    def update_params(self, del_weights, del_biases):
+        for layer in range(len(self.weights)):
+            self.weights[layer] -= self.learning_rate * del_weights[layer]
+            self.biases[layer] -= self.learning_rate * del_biases[layer]
+
+    def fit(self, x_train, y_train):
+        for epoch in range(self.epochs):
+            for i in range(0, x_train.shape[0], self.batch_size):
+                x_batch = x_train[i : i + self.batch_size]
+                y_batch = y_train[i : i + self.batch_size]
+                del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+                self.update_params(del_weights, del_biases)
+
     def predict(self, x):
-        pass
+        activations = self.forward_propagation(x)
+        return np.argmax(activations[-1], axis=1)
+
+
+df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
+x = df.drop(columns=["quality", "Id"]).values
+y = df["quality"].values.reshape(-1, 1)
+
+encoder = OneHotEncoder(sparse_output=False)
+y_one_hot = encoder.fit_transform(y)
+
+x_train, x_test, y_train, y_test = train_test_split(
+    x, y_one_hot, test_size=0.2, random_state=42
+)
+
+scaler = StandardScaler()
+x_train = scaler.fit_transform(x_train)
+x_test = scaler.transform(x_test)
+
+mlp = MLP(
+    input_size=x_train.shape[1],
+    output_size=y_train.shape[1],
+    hidden_layers=2,
+    neurons_per_layer=[64, 64],
+    learning_rate=0.01,
+    activation_function="sigmoid",
+    optimizer="SGD",
+    batch_size=32,
+    epochs=100,
+)
+
+mlp.fit(x_train, y_train)
+
+y_pred = mlp.predict(x_test)
+
+y_test_int = np.argmax(y_test, axis=1)
+
+accuracy = accuracy_score(y_test_int, y_pred)
+print(f"Accuracy: {accuracy}")
+print(f"Predicted classes: {y_pred}")
+print(f"Actual classes: {y_test_int}")
