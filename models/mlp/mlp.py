@@ -2,8 +2,12 @@ import pandas as pd
 import numpy as np
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
-from sklearn.metrics import accuracy_score
+from sklearn.metrics import accuracy_score, log_loss
+import wandb
+import sys
 
+sys.path.append("../../")
+from performance_measures.knn_metrics import Metrics
 
 class MLP:
     def __init__(
@@ -145,8 +149,14 @@ class MLP:
             self.weights[layer] -= self.learning_rate * del_weights[layer]
             self.biases[layer] -= self.learning_rate * del_biases[layer]
 
-    def fit(self, x_train, y_train):
-        for _ in range(self.epochs):
+    def compute_loss(self, y_pred, y_true):
+        return log_loss(y_true, y_pred)
+
+
+    def fit(self, x_train, y_train, x_val=None, y_val=None):
+        if x_val is not None and y_val is not None:
+            wandb.init(project="mlp_wine_quality", name="MLP_training_run")
+        for epoch in range(self.epochs):
             if self.optimizer == "mini-batch":
                 for i in range(0, x_train.shape[0], self.batch_size):
                     x_batch = x_train[i : i + self.batch_size]
@@ -163,8 +173,36 @@ class MLP:
                     del_weights, del_biases = self.backpropagation(x_sample, y_sample)
                     self.update_params(del_weights, del_biases)
 
+            train_loss, train_acc = self.evaluate(x_train, y_train)
+            if x_val is not None and y_val is not None:
+                val_loss, val_acc = self.evaluate(x_val, y_val)
+                wandb.log({"train_loss": train_loss, "train_accuracy": train_acc, "val_loss": val_loss, "val_accuracy": val_acc})
+            # else:
+            #     wandb.log({"epoch": epoch, "train_loss": train_loss, "train_accuracy": train_acc})
+
+    def evaluate(self, x, y):
+        y_pred = self.forward_propagation(x)[-1]
+        loss = self.calculate_loss(y, y_pred)
+        accuracy = self.calculate_accuracy(y, y_pred)
+        return loss, accuracy
+
+
+
+
+    def calculate_loss(self, y_true, y_pred):
+        return log_loss(y_true, y_pred)
+
+
+
+    def calculate_accuracy(self, y_true, y_pred):
+        y_true_class = np.argmax(y_true, axis=1)
+        y_pred_class = np.argmax(y_pred, axis=1)
+        return np.mean(y_true_class == y_pred_class)
+
+
     def predict(self, x):
         activations = self.forward_propagation(x)
+        # return activations[-1] 
         return np.argmax(activations[-1], axis=1)
 
 
@@ -185,9 +223,17 @@ x_train, x_test, y_train, y_test = train_test_split(
     x, y_one_hot, test_size=0.2, random_state=42
 )
 
+x_val = None
+y_val = None
+
+x_train, x_val, y_train, y_val = train_test_split(x_train, y_train, test_size=0.2, random_state=42)
+
+
 scaler = StandardScaler()
 x_train = scaler.fit_transform(x_train)
 x_test = scaler.transform(x_test)
+x_val = scaler.transform(x_val)
+
 
 mlp = MLP(
     input_size=x_train.shape[1],
@@ -196,12 +242,13 @@ mlp = MLP(
     neurons_per_layer=[64, 64],
     learning_rate=0.01,
     activation_function="sigmoid",
-    optimizer="batch",
+    optimizer="mini-batch",
     batch_size=32,
     epochs=100,
 )
 
-mlp.fit(x_train, y_train)
+# mlp.fit(x_train, y_train)
+mlp.fit(x_train, y_train, x_val, y_val)
 
 y_pred = mlp.predict(x_test)
 
@@ -211,3 +258,7 @@ accuracy = accuracy_score(y_test_int, y_pred)
 print(f"Accuracy: {accuracy}")
 print(f"Predicted classes: {y_pred}")
 print(f"Actual classes: {y_test_int}")
+# if x_val is not None and y_val is not None:
+#     wandb.log({"test_accuracy": accuracy})
+
+wandb.finish()
