@@ -3,7 +3,6 @@ import numpy as np
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import accuracy_score
-from sklearn.preprocessing import OneHotEncoder
 
 
 class MLP:
@@ -49,6 +48,32 @@ class MLP:
 
     def tanh_derivative(self, a):
         return 1 - np.square(a)
+    
+    def linear(self, z):
+        return z
+
+    def linear_derivative(self, a):
+        return np.ones_like(a)
+    
+    def activation(self, z):
+        if self.activation_function == "sigmoid":
+            return self.sigmoid(z)
+        elif self.activation_function == "relu":
+            return self.relu(z)
+        elif self.activation_function == "tanh":
+            return self.tanh(z)
+        elif self.activation_function == "linear":
+            return self.linear(z)
+    
+    def derivative(self, a):
+        if self.activation_function == "sigmoid":
+            return self.sigmoid_derivative(a)
+        elif self.activation_function == "relu":
+            return self.relu_derivative(a)
+        elif self.activation_function == "tanh":
+            return self.tanh_derivative(a)
+        elif self.activation_function == "linear":
+            return self.linear_derivative(a)
 
     def softmax(self, z):
         exp_z = np.exp(z - np.max(z, axis=1, keepdims=True))
@@ -89,7 +114,7 @@ class MLP:
         activations = [x]
         for layer in range(len(self.neurons_per_layer)):
             z = np.dot(activations[-1], self.weights[layer]) + self.biases[layer]
-            a = self.sigmoid(z)
+            a = self.activation(z)
             activations.append(a)
 
         z = np.dot(activations[-1], self.weights[-1]) + self.biases[-1]
@@ -100,7 +125,7 @@ class MLP:
     def backpropagation(self, x, y):
         num_samples = x.shape[0]
         activations = self.forward_propagation(x)
-        del_cost = activations[-1] - y  # Derivative of cross-entropy for softmax output
+        del_cost = activations[-1] - y
         del_weights = []
         del_biases = []
 
@@ -110,8 +135,7 @@ class MLP:
             if layer > 0:
                 del_cost = np.dot(
                     del_cost, self.weights[layer].T
-                ) * self.sigmoid_derivative(activations[layer])
-
+                ) * self.derivative(activations[layer])
         del_weights.reverse()
         del_biases.reverse()
         return del_weights, del_biases
@@ -122,24 +146,40 @@ class MLP:
             self.biases[layer] -= self.learning_rate * del_biases[layer]
 
     def fit(self, x_train, y_train):
-        for epoch in range(self.epochs):
-            for i in range(0, x_train.shape[0], self.batch_size):
-                x_batch = x_train[i : i + self.batch_size]
-                y_batch = y_train[i : i + self.batch_size]
-                del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+        for _ in range(self.epochs):
+            if self.optimizer == "mini-batch":
+                for i in range(0, x_train.shape[0], self.batch_size):
+                    x_batch = x_train[i : i + self.batch_size]
+                    y_batch = y_train[i : i + self.batch_size]
+                    del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+                    self.update_params(del_weights, del_biases)
+            elif self.optimizer == "batch":
+                del_weights, del_biases = self.backpropagation(x_train, y_train)
                 self.update_params(del_weights, del_biases)
+            elif self.optimizer == "SGD":
+                for i in range(x_train.shape[0]):
+                    x_sample = x_train[i].reshape(1, -1)
+                    y_sample = y_train[i].reshape(1, -1)
+                    del_weights, del_biases = self.backpropagation(x_sample, y_sample)
+                    self.update_params(del_weights, del_biases)
 
     def predict(self, x):
         activations = self.forward_propagation(x)
         return np.argmax(activations[-1], axis=1)
 
 
+def custom_one_hot(y):
+    unique_classes = np.unique(y)
+    one_hot_encoded = np.zeros((len(y), len(unique_classes)))
+    for i, label in enumerate(y):
+        one_hot_encoded[i, unique_classes == label] = 1
+    return one_hot_encoded
+
 df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
 x = df.drop(columns=["quality", "Id"]).values
 y = df["quality"].values.reshape(-1, 1)
 
-encoder = OneHotEncoder(sparse_output=False)
-y_one_hot = encoder.fit_transform(y)
+y_one_hot = custom_one_hot(y)
 
 x_train, x_test, y_train, y_test = train_test_split(
     x, y_one_hot, test_size=0.2, random_state=42
@@ -156,7 +196,7 @@ mlp = MLP(
     neurons_per_layer=[64, 64],
     learning_rate=0.01,
     activation_function="sigmoid",
-    optimizer="SGD",
+    optimizer="batch",
     batch_size=32,
     epochs=100,
 )
