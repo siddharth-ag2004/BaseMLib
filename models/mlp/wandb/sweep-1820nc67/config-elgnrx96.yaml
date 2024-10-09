@@ -1,0 +1,12 @@
+wandb_version: 1
+
+activation_function:
+  value: relu
+learning_rate:
+  value: 0.1
+neurons_per_layer:
+  value:
+  - 64
+  - 64
+optimizer:
+  value: mini-batch

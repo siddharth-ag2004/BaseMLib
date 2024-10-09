@@ -1,0 +1,18 @@
+{"time":"2024-10-09T18:04:23.449083+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T18:04:23.449158+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_180423-ygoj4164/logs/debug-core.log"}
+{"time":"2024-10-09T18:04:23.451736+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T18:04:23.458225+05:30","level":"INFO","msg":"created new stream","id":"ygoj4164"}
+{"time":"2024-10-09T18:04:23.458272+05:30","level":"INFO","msg":"stream: started","id":"ygoj4164"}
+{"time":"2024-10-09T18:04:23.45828+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ygoj4164"}}
+{"time":"2024-10-09T18:04:23.458274+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ygoj4164"}}
+{"time":"2024-10-09T18:04:23.458393+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ygoj4164"}}
+{"time":"2024-10-09T18:04:23.927208+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T18:04:23.92813+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T18:04:24.658201+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T18:04:24.658229+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T18:04:26.913415+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T18:04:28.527067+05:30","level":"INFO","msg":"stream: closing","id":"ygoj4164"}
+{"time":"2024-10-09T18:04:28.527097+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ygoj4164"}}
+{"time":"2024-10-09T18:04:28.527131+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ygoj4164"}}
+{"time":"2024-10-09T18:04:28.527125+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ygoj4164"}}
+{"time":"2024-10-09T18:04:28.527304+05:30","level":"INFO","msg":"stream: closed","id":"ygoj4164"}

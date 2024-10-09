@@ -1,0 +1,821 @@
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.58265625
+Accuracy2:  0.58265625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.591875
+Accuracy2:  0.591875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.58671875
+Accuracy2:  0.58671875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.594375
+Accuracy2:  0.594375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.60015625
+Accuracy2:  0.60015625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.611875
+Accuracy2:  0.611875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6165625
+Accuracy2:  0.6165625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.634375
+Accuracy2:  0.634375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.623125
+Accuracy2:  0.623125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.636875
+Accuracy2:  0.636875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6053125
+Accuracy2:  0.6053125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.616875
+Accuracy2:  0.616875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.60625
+Accuracy2:  0.60625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.606875
+Accuracy2:  0.606875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6121875
+Accuracy2:  0.6121875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6
+Accuracy2:  0.6
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.638125
+Accuracy2:  0.638125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.620625
+Accuracy2:  0.620625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6453125
+Accuracy2:  0.6453125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6275
+Accuracy2:  0.6275
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.61109375
+Accuracy2:  0.61109375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.58375
+Accuracy2:  0.58375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.67421875
+Accuracy2:  0.67421875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.633125
+Accuracy2:  0.633125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.66453125
+Accuracy2:  0.66453125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.605
+Accuracy2:  0.605
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.69328125
+Accuracy2:  0.69328125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.62125
+Accuracy2:  0.62125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6159375
+Accuracy2:  0.6159375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.564375
+Accuracy2:  0.564375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6853125
+Accuracy2:  0.6853125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.605625
+Accuracy2:  0.605625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.66765625
+Accuracy2:  0.66765625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6125
+Accuracy2:  0.6125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.7271875
+Accuracy2:  0.7271875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.64125
+Accuracy2:  0.64125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.66359375
+Accuracy2:  0.66359375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.615625
+Accuracy2:  0.615625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.743125
+Accuracy2:  0.743125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6425
+Accuracy2:  0.6425
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.73140625
+Accuracy2:  0.73140625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.616875
+Accuracy2:  0.616875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.73671875
+Accuracy2:  0.73671875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.609375
+Accuracy2:  0.609375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.74359375
+Accuracy2:  0.74359375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.626875
+Accuracy2:  0.626875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.76203125
+Accuracy2:  0.76203125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.636875
+Accuracy2:  0.636875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.79625
+Accuracy2:  0.79625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.633125
+Accuracy2:  0.633125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.720625
+Accuracy2:  0.720625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.584375
+Accuracy2:  0.584375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.80625
+Accuracy2:  0.80625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.64125
+Accuracy2:  0.64125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.77328125
+Accuracy2:  0.77328125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.61625
+Accuracy2:  0.61625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.81125
+Accuracy2:  0.81125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.63875
+Accuracy2:  0.63875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.82390625
+Accuracy2:  0.82390625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.633125
+Accuracy2:  0.633125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.839375
+Accuracy2:  0.839375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.654375
+Accuracy2:  0.654375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.8425
+Accuracy2:  0.8425
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.639375
+Accuracy2:  0.639375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.8178125
+Accuracy2:  0.8178125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6325
+Accuracy2:  0.6325
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.83203125
+Accuracy2:  0.83203125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.640625
+Accuracy2:  0.640625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.85484375
+Accuracy2:  0.85484375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.645625
+Accuracy2:  0.645625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.87484375
+Accuracy2:  0.87484375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.639375
+Accuracy2:  0.639375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.87703125
+Accuracy2:  0.87703125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.646875
+Accuracy2:  0.646875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.86140625
+Accuracy2:  0.86140625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.643125
+Accuracy2:  0.643125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.90046875
+Accuracy2:  0.90046875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.639375
+Accuracy2:  0.639375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.8359375
+Accuracy2:  0.8359375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6425
+Accuracy2:  0.6425
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.87390625
+Accuracy2:  0.87390625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.62
+Accuracy2:  0.62
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9053125
+Accuracy2:  0.9053125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.640625
+Accuracy2:  0.640625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.86859375
+Accuracy2:  0.86859375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.620625
+Accuracy2:  0.620625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9190625
+Accuracy2:  0.9190625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.641875
+Accuracy2:  0.641875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.91578125
+Accuracy2:  0.91578125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.64625
+Accuracy2:  0.64625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9
+Accuracy2:  0.9
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65
+Accuracy2:  0.65
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.88484375
+Accuracy2:  0.88484375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.635
+Accuracy2:  0.635
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.83375
+Accuracy2:  0.83375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.635
+Accuracy2:  0.635
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.86703125
+Accuracy2:  0.86703125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.63
+Accuracy2:  0.63
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.908125
+Accuracy2:  0.908125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6525
+Accuracy2:  0.6525
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.94234375
+Accuracy2:  0.94234375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.643125
+Accuracy2:  0.643125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9384375
+Accuracy2:  0.9384375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.656875
+Accuracy2:  0.656875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9409375
+Accuracy2:  0.9409375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6525
+Accuracy2:  0.6525
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.94203125
+Accuracy2:  0.94203125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.658125
+Accuracy2:  0.658125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.894375
+Accuracy2:  0.894375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.63125
+Accuracy2:  0.63125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.941875
+Accuracy2:  0.941875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.655
+Accuracy2:  0.655
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.884375
+Accuracy2:  0.884375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.650625
+Accuracy2:  0.650625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9571875
+Accuracy2:  0.9571875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.645625
+Accuracy2:  0.645625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.96703125
+Accuracy2:  0.96703125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.64625
+Accuracy2:  0.64625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.96671875
+Accuracy2:  0.96671875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.654375
+Accuracy2:  0.654375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.97046875
+Accuracy2:  0.97046875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.649375
+Accuracy2:  0.649375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.976875
+Accuracy2:  0.976875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.651875
+Accuracy2:  0.651875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.98203125
+Accuracy2:  0.98203125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.653125
+Accuracy2:  0.653125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.97171875
+Accuracy2:  0.97171875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.650625
+Accuracy2:  0.650625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9584375
+Accuracy2:  0.9584375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6575
+Accuracy2:  0.6575
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.95296875
+Accuracy2:  0.95296875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.655625
+Accuracy2:  0.655625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.96078125
+Accuracy2:  0.96078125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65
+Accuracy2:  0.65
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.959375
+Accuracy2:  0.959375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.659375
+Accuracy2:  0.659375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.98375
+Accuracy2:  0.98375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.64375
+Accuracy2:  0.64375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9909375
+Accuracy2:  0.9909375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65125
+Accuracy2:  0.65125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9909375
+Accuracy2:  0.9909375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.651875
+Accuracy2:  0.651875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.991875
+Accuracy2:  0.991875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.653125
+Accuracy2:  0.653125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.994375
+Accuracy2:  0.994375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65125
+Accuracy2:  0.65125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99515625
+Accuracy2:  0.99515625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65875
+Accuracy2:  0.65875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99484375
+Accuracy2:  0.99484375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65625
+Accuracy2:  0.65625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99515625
+Accuracy2:  0.99515625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.659375
+Accuracy2:  0.659375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99515625
+Accuracy2:  0.99515625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.660625
+Accuracy2:  0.660625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99671875
+Accuracy2:  0.99671875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.658125
+Accuracy2:  0.658125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99671875
+Accuracy2:  0.99671875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65875
+Accuracy2:  0.65875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9971875
+Accuracy2:  0.9971875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.659375
+Accuracy2:  0.659375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99765625
+Accuracy2:  0.99765625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.659375
+Accuracy2:  0.659375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99828125
+Accuracy2:  0.99828125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6575
+Accuracy2:  0.6575
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99859375
+Accuracy2:  0.99859375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.658125
+Accuracy2:  0.658125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99875
+Accuracy2:  0.99875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65625
+Accuracy2:  0.65625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99921875
+Accuracy2:  0.99921875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65375
+Accuracy2:  0.65375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.655625
+Accuracy2:  0.655625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65375
+Accuracy2:  0.65375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.654375
+Accuracy2:  0.654375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6525
+Accuracy2:  0.6525
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.651875
+Accuracy2:  0.651875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65125
+Accuracy2:  0.65125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.651875
+Accuracy2:  0.651875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99953125
+Accuracy2:  0.99953125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.653125
+Accuracy2:  0.653125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.65375
+Accuracy2:  0.65375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.9996875
+Accuracy2:  0.9996875
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.653125
+Accuracy2:  0.653125
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99984375
+Accuracy2:  0.99984375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.655625
+Accuracy2:  0.655625
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99984375
+Accuracy2:  0.99984375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.654375
+Accuracy2:  0.654375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99984375
+Accuracy2:  0.99984375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.655
+Accuracy2:  0.655
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99984375
+Accuracy2:  0.99984375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.655
+Accuracy2:  0.655
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99984375
+Accuracy2:  0.99984375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6575
+Accuracy2:  0.6575
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.99984375
+Accuracy2:  0.99984375
+/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py:2956: UserWarning: The y_pred values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Accuracy1:  0.6575
+Accuracy2:  0.6575
+Training Loss: 0.03993041664694008, Training Accuracy: 0.99984375
+Validation Loss: 11.66932889949761, Validation Accuracy: 0.6575
+Predictions: [[0 0 0 ... 0 0 0]
+ [1 0 0 ... 0 0 0]
+ [1 1 0 ... 0 0 0]
+ ...
+ [0 1 0 ... 1 0 1]
+ [1 0 0 ... 0 0 1]
+ [0 0 0 ... 0 1 0]]
+Predicted Labels: [('electronics',), ('beauty',), ('beauty', 'books', 'electronics'), ('sports',), ('beauty', 'furniture'), ('beauty', 'books', 'sports'), ('beauty', 'sports'), ('books', 'clothing', 'food', 'sports'), ('clothing', 'furniture', 'sports'), ('electronics', 'home'), ('electronics', 'food', 'furniture', 'home'), ('sports',), ('beauty', 'furniture'), ('beauty', 'sports'), ('electronics', 'sports'), ('books', 'electronics'), ('electronics', 'furniture'), ('clothing', 'home'), ('beauty', 'sports'), ('beauty', 'electronics', 'furniture'), ('sports',), ('beauty', 'sports'), ('home', 'sports'), ('beauty', 'food', 'furniture'), ('books', 'clothing', 'food'), ('electronics', 'furniture'), ('sports',), ('clothing', 'electronics', 'food', 'home'), ('electronics', 'food', 'home'), ('clothing', 'food', 'furniture'), ('beauty', 'sports'), ('books', 'food'), ('sports',), ('clothing', 'electronics', 'food'), ('clothing', 'furniture'), ('furniture', 'sports'), ('beauty', 'sports'), ('electronics', 'food'), ('beauty', 'food'), ('books', 'sports'), ('books',), ('books', 'electronics', 'food'), ('electronics', 'home', 'sports'), ('beauty',), ('food', 'sports'), ('beauty', 'sports'), ('electronics', 'food', 'sports'), ('books', 'clothing'), ('furniture', 'sports'), ('beauty', 'sports'), ('food', 'furniture'), ('electronics', 'sports'), ('beauty', 'food'), ('clothing', 'food'), ('beauty', 'electronics', 'furniture'), ('beauty', 'sports'), ('home', 'sports'), ('food', 'home'), ('beauty', 'furniture', 'sports'), ('furniture', 'home'), ('beauty', 'electronics', 'home'), ('food', 'sports'), ('beauty', 'sports'), ('beauty', 'food', 'home'), ('electronics', 'furniture'), ('electronics', 'food'), ('beauty', 'electronics', 'furniture'), ('beauty', 'sports'), ('books', 'electronics'), ('books', 'food', 'sports'), ('beauty', 'food', 'furniture', 'sports'), ('beauty', 'sports'), ('beauty', 'food', 'furniture'), ('food', 'furniture', 'home'), ('electronics', 'home', 'sports'), ('beauty', 'clothing', 'food', 'furniture'), ('food',), ('beauty', 'electronics'), ('furniture', 'sports'), ('furniture', 'home'), ('beauty', 'food', 'furniture', 'sports'), ('books', 'clothing', 'home'), ('beauty', 'food', 'furniture', 'sports'), ('beauty',), ('beauty', 'clothing', 'food'), ('home',), ('beauty',), ('food', 'sports'), ('books', 'food'), ('beauty', 'food'), ('beauty',), ('beauty', 'sports'), ('books', 'clothing', 'food', 'sports'), ('sports',), ('home', 'sports'), ('beauty', 'electronics', 'furniture'), ('clothing', 'food', 'sports'), ('electronics', 'furniture'), ('beauty', 'sports'), ('beauty', 'sports'), ('electronics', 'furniture', 'home', 'sports'), ('books', 'home', 'sports'), ('beauty', 'sports'), ('beauty', 'electronics'), ('food',), ('electronics', 'furniture'), ('beauty', 'books', 'clothing', 'furniture'), ('furniture', 'home'), ('home', 'sports'), ('books', 'electronics'), ('beauty', 'food', 'furniture'), ('books', 'home'), ('beauty',), ('beauty', 'furniture', 'sports'), ('electronics', 'food'), ('clothing', 'home'), ('electronics',), ('clothing', 'food'), ('beauty', 'books', 'sports'), ('clothing', 'electronics', 'furniture', 'home'), ('electronics', 'furniture'), ('clothing', 'home'), ('electronics', 'food', 'home', 'sports'), ('beauty', 'furniture'), ('beauty', 'sports'), ('books', 'food', 'sports'), ('clothing', 'home'), ('sports',), ('clothing', 'food'), ('beauty',), ('food',), ('electronics', 'furniture'), ('furniture', 'sports'), ('electronics', 'food', 'furniture'), ('beauty', 'electronics', 'home'), ('electronics', 'home', 'sports'), ('beauty', 'furniture'), ('beauty', 'furniture'), ('electronics', 'furniture'), ('electronics', 'food'), ('sports',), ('furniture',), ('books', 'sports'), ('books', 'furniture', 'sports'), ('beauty', 'food', 'furniture', 'sports'), ('beauty', 'furniture'), ('electronics', 'food', 'furniture'), ('electronics', 'food'), ('home',), ('electronics', 'food', 'sports'), ('books', 'food', 'sports'), ('beauty', 'food', 'furniture'), ('electronics',), (), ('beauty', 'sports'), ('beauty', 'furniture'), ('beauty', '
+Accuracy1:  0.6575
+Accuracy2:  0.6575
+Accuracy: 0.6575

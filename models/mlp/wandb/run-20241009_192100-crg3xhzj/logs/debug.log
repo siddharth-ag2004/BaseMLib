@@ -1,0 +1,585 @@
+2024-10-09 19:21:00,355 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:21:00,364 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:21:00,365 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:21:00,366 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:21:00,366 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'crg3xhzj', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-crg3xhzj.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:21:00,367 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:21:00,367 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:21:00,368 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:21:00,369 INFO    Thread-99 :9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192100-crg3xhzj/logs/debug.log
+2024-10-09 19:21:00,369 INFO    Thread-99 :9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192100-crg3xhzj/logs/debug-internal.log
+2024-10-09 19:21:00,370 INFO    Thread-99 :9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:21:00,370 INFO    Thread-99 :9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'relu', 'batch_size': 32, 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:21:00,371 INFO    Thread-99 :9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:21:00,372 INFO    Thread-99 :9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:21:00,377 INFO    Thread-99 :9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:21:00,378 INFO    Thread-99 :9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:21:00,385 INFO    Thread-99 :9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'relu', 'batch_size': 32, 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+2024-10-09 19:21:00,387 INFO    Thread-99 :9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:21:00,397 INFO    Thread-99 :9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:21:00,746 INFO    Thread-99 :9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:21:00,812 INFO    Thread-99 :9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:21:00,813 INFO    Thread-99 :9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:21:00,814 INFO    Thread-99 :9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:21:00,814 INFO    Thread-99 :9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:21:00,814 INFO    Thread-99 :9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:21:00,819 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:21:00,819 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:21:00,819 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:21:00,819 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:21:00,819 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:21:00,819 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'crg3xhzj', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-crg3xhzj.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'crg3xhzj', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-crg3xhzj.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:21:00,820 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192100-crg3xhzj/logs/debug.log
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192100-crg3xhzj/logs/debug.log
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192100-crg3xhzj/logs/debug-internal.log
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192100-crg3xhzj/logs/debug-internal.log
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:21:00,821 INFO    Thread-99 :9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:21:00,822 INFO    Thread-99 :9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'relu', 'batch_size': 32, 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:21:00,822 INFO    Thread-99 :9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'relu', 'batch_size': 32, 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:21:00,822 INFO    Thread-99 :9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:21:00,822 INFO    Thread-99 :9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:21:02,209 INFO    Thread-99 :9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/crg3xhzj
+2024-10-09 19:21:02,209 INFO    Thread-99 :9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/crg3xhzj
+2024-10-09 19:21:02,209 INFO    Thread-99 :9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:21:02,209 INFO    Thread-99 :9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:21:02,210 INFO    Thread-99 :9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:21:02,210 INFO    Thread-99 :9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:21:02,210 INFO    Thread-99 :9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:21:02,210 INFO    Thread-99 :9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:21:04,861 INFO    Thread-99 :9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:21:04,861 INFO    Thread-99 :9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:21:04,863 INFO    Thread-99 :9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:21:04,863 INFO    Thread-99 :9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:21:04,871 INFO    Thread-99 :9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:21:04,871 INFO    Thread-99 :9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:21:15,776 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:21:15,784 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:21:15,785 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:21:15,785 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:21:15,786 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'usr3nuwt', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-usr3nuwt.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:21:15,787 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:21:15,787 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:21:15,788 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:21:15,788 INFO    Thread-102:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192115-usr3nuwt/logs/debug.log
+2024-10-09 19:21:15,789 INFO    Thread-102:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192115-usr3nuwt/logs/debug-internal.log
+2024-10-09 19:21:15,790 INFO    Thread-102:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:21:15,790 INFO    Thread-102:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [128, 128], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:21:15,791 INFO    Thread-102:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:21:15,791 INFO    Thread-102:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:21:15,796 INFO    Thread-102:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:21:15,796 INFO    Thread-102:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:21:15,804 INFO    Thread-102:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'sigmoid', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [128, 128], 'optimizer': 'mini-batch'}
+2024-10-09 19:21:15,806 INFO    Thread-102:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:21:15,816 INFO    Thread-102:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:21:16,331 INFO    Thread-102:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:21:16,417 INFO    Thread-102:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:21:16,418 INFO    Thread-102:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:21:16,418 INFO    Thread-102:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:21:16,418 INFO    Thread-102:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:21:16,419 INFO    Thread-102:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:21:16,422 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:21:16,423 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:21:16,423 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:21:16,423 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:21:16,424 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'usr3nuwt', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-usr3nuwt.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:21:16,424 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:21:16,424 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:21:16,424 INFO    Thread-102:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:21:16,425 INFO    Thread-102:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192116-usr3nuwt/logs/debug.log
+2024-10-09 19:21:16,425 INFO    Thread-102:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192116-usr3nuwt/logs/debug-internal.log
+2024-10-09 19:21:16,425 INFO    Thread-102:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:21:16,426 INFO    Thread-102:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [128, 128], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:21:16,426 INFO    Thread-102:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:21:19,188 INFO    Thread-102:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/usr3nuwt
+2024-10-09 19:21:19,190 INFO    Thread-102:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:21:19,190 INFO    Thread-102:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:21:19,190 INFO    Thread-102:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:21:21,910 INFO    Thread-102:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:21:21,914 INFO    Thread-102:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:21:21,925 INFO    Thread-102:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:21:32,839 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:21:32,847 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:21:32,848 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:21:32,848 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:21:32,849 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'nb9v3f25', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-nb9v3f25.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:21:32,850 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:21:32,850 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:21:32,851 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:21:32,852 INFO    Thread-105:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192132-nb9v3f25/logs/debug.log
+2024-10-09 19:21:32,852 INFO    Thread-105:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192132-nb9v3f25/logs/debug-internal.log
+2024-10-09 19:21:32,853 INFO    Thread-105:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:21:32,853 INFO    Thread-105:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 32, 'learning_rate': 0.6, 'neurons_per_layer': [64, 64], 'optimizer': 'SGD'}
+config: {}
+2024-10-09 19:21:32,854 INFO    Thread-105:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:21:32,854 INFO    Thread-105:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:21:32,859 INFO    Thread-105:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:21:32,860 INFO    Thread-105:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:21:32,867 INFO    Thread-105:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'sigmoid', 'batch_size': 32, 'learning_rate': 0.6, 'neurons_per_layer': [64, 64], 'optimizer': 'SGD'}
+2024-10-09 19:21:32,870 INFO    Thread-105:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:21:32,881 INFO    Thread-105:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:21:33,231 INFO    Thread-105:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:21:33,315 INFO    Thread-105:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:21:33,316 INFO    Thread-105:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:21:33,316 INFO    Thread-105:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:21:33,317 INFO    Thread-105:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:21:33,317 INFO    Thread-105:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:21:33,321 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:21:33,322 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:21:33,322 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:21:33,322 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:21:33,322 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'nb9v3f25', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-nb9v3f25.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:21:33,323 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:21:33,323 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:21:33,323 INFO    Thread-105:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:21:33,323 INFO    Thread-105:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192133-nb9v3f25/logs/debug.log
+2024-10-09 19:21:33,324 INFO    Thread-105:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_192133-nb9v3f25/logs/debug-internal.log
+2024-10-09 19:21:33,324 INFO    Thread-105:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:21:33,324 INFO    Thread-105:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 32, 'learning_rate': 0.6, 'neurons_per_layer': [64, 64], 'optimizer': 'SGD'}
+config: {}
+2024-10-09 19:21:33,325 INFO    Thread-105:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:34:02,619 INFO    Thread-105:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/nb9v3f25
+2024-10-09 19:34:02,627 INFO    Thread-105:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:34:02,628 INFO    Thread-105:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:34:02,628 INFO    Thread-105:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:34:08,275 INFO    Thread-105:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:34:08,280 INFO    Thread-105:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:34:08,299 INFO    Thread-105:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:34:12,465 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:12,466 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:12,466 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:12,467 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:12,467 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'p4vif2xy', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-p4vif2xy.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:12,468 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:12,468 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:12,469 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:12,469 INFO    Thread-108:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193412-p4vif2xy/logs/debug.log
+2024-10-09 19:34:12,470 INFO    Thread-108:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193412-p4vif2xy/logs/debug-internal.log
+2024-10-09 19:34:12,470 INFO    Thread-108:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:12,471 INFO    Thread-108:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 64, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:34:12,472 INFO    Thread-108:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:34:12,472 INFO    Thread-108:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:34:12,485 INFO    Thread-108:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:34:12,486 INFO    Thread-108:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:34:12,494 INFO    Thread-108:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'sigmoid', 'batch_size': 64, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+2024-10-09 19:34:12,498 INFO    Thread-108:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:34:12,508 INFO    Thread-108:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:34:12,916 INFO    Thread-108:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:34:13,016 INFO    Thread-108:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:34:13,017 INFO    Thread-108:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:34:13,017 INFO    Thread-108:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:34:13,017 INFO    Thread-108:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:34:13,018 INFO    Thread-108:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:34:13,024 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:13,024 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:13,025 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:13,025 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:13,025 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'p4vif2xy', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-p4vif2xy.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:13,026 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:13,026 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:13,026 INFO    Thread-108:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:13,026 INFO    Thread-108:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193413-p4vif2xy/logs/debug.log
+2024-10-09 19:34:13,027 INFO    Thread-108:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193413-p4vif2xy/logs/debug-internal.log
+2024-10-09 19:34:13,027 INFO    Thread-108:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:13,027 INFO    Thread-108:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 64, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:34:13,028 INFO    Thread-108:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:34:14,641 INFO    Thread-108:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/p4vif2xy
+2024-10-09 19:34:14,646 INFO    Thread-108:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:34:14,646 INFO    Thread-108:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:34:14,646 INFO    Thread-108:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:34:17,316 INFO    Thread-108:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:34:17,319 INFO    Thread-108:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:34:17,329 INFO    Thread-108:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:34:22,909 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:22,917 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:22,917 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:22,918 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:22,919 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'e6q48hic', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-e6q48hic.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:22,919 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:22,920 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:22,920 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:22,921 INFO    Thread-111:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193422-e6q48hic/logs/debug.log
+2024-10-09 19:34:22,921 INFO    Thread-111:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193422-e6q48hic/logs/debug-internal.log
+2024-10-09 19:34:22,922 INFO    Thread-111:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:22,922 INFO    Thread-111:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:34:22,923 INFO    Thread-111:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:34:22,923 INFO    Thread-111:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:34:22,927 INFO    Thread-111:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:34:22,928 INFO    Thread-111:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:34:22,935 INFO    Thread-111:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'sigmoid', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'batch'}
+2024-10-09 19:34:22,937 INFO    Thread-111:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:34:22,946 INFO    Thread-111:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:34:23,319 INFO    Thread-111:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:34:23,385 INFO    Thread-111:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:34:23,386 INFO    Thread-111:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:34:23,386 INFO    Thread-111:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:34:23,386 INFO    Thread-111:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:34:23,387 INFO    Thread-111:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:34:23,391 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:23,391 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:23,392 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:23,392 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:23,392 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'e6q48hic', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-e6q48hic.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:23,393 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:23,393 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:23,393 INFO    Thread-111:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:23,393 INFO    Thread-111:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193423-e6q48hic/logs/debug.log
+2024-10-09 19:34:23,394 INFO    Thread-111:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193423-e6q48hic/logs/debug-internal.log
+2024-10-09 19:34:23,394 INFO    Thread-111:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:23,394 INFO    Thread-111:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:34:23,395 INFO    Thread-111:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:34:24,456 INFO    Thread-111:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/e6q48hic
+2024-10-09 19:34:24,457 INFO    Thread-111:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:34:24,457 INFO    Thread-111:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:34:24,458 INFO    Thread-111:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:34:27,055 INFO    Thread-111:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:34:27,058 INFO    Thread-111:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:34:27,069 INFO    Thread-111:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:34:37,948 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:37,958 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:37,959 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:37,959 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:37,960 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'dkqdbjcv', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-dkqdbjcv.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:37,961 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:37,961 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:37,962 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:37,963 INFO    Thread-114:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193437-dkqdbjcv/logs/debug.log
+2024-10-09 19:34:37,963 INFO    Thread-114:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193437-dkqdbjcv/logs/debug-internal.log
+2024-10-09 19:34:37,964 INFO    Thread-114:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:37,965 INFO    Thread-114:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [128, 128], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:34:37,965 INFO    Thread-114:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:34:37,966 INFO    Thread-114:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:34:37,971 INFO    Thread-114:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:34:37,972 INFO    Thread-114:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:34:37,980 INFO    Thread-114:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'tanh', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [128, 128], 'optimizer': 'batch'}
+2024-10-09 19:34:37,983 INFO    Thread-114:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:34:37,994 INFO    Thread-114:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:34:38,326 INFO    Thread-114:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:34:38,412 INFO    Thread-114:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:34:38,413 INFO    Thread-114:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:34:38,414 INFO    Thread-114:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:34:38,414 INFO    Thread-114:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:34:38,415 INFO    Thread-114:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:34:38,419 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:38,419 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:38,420 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:38,420 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:38,420 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'dkqdbjcv', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-dkqdbjcv.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:38,421 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:38,421 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:38,421 INFO    Thread-114:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:38,422 INFO    Thread-114:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193438-dkqdbjcv/logs/debug.log
+2024-10-09 19:34:38,422 INFO    Thread-114:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193438-dkqdbjcv/logs/debug-internal.log
+2024-10-09 19:34:38,422 INFO    Thread-114:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:38,423 INFO    Thread-114:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [128, 128], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:34:38,423 INFO    Thread-114:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:34:40,560 INFO    Thread-114:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/dkqdbjcv
+2024-10-09 19:34:40,560 INFO    Thread-114:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:34:40,561 INFO    Thread-114:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:34:40,561 INFO    Thread-114:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:34:43,120 INFO    Thread-114:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:34:43,124 INFO    Thread-114:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:34:43,132 INFO    Thread-114:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:34:54,005 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:54,013 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:54,014 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:54,015 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:54,015 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'fq01h4dj', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-fq01h4dj.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:54,016 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:54,017 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:54,017 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:54,018 INFO    Thread-117:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193453-fq01h4dj/logs/debug.log
+2024-10-09 19:34:54,019 INFO    Thread-117:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193453-fq01h4dj/logs/debug-internal.log
+2024-10-09 19:34:54,020 INFO    Thread-117:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:54,020 INFO    Thread-117:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 32, 'learning_rate': 0.01, 'neurons_per_layer': [64, 64], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:34:54,021 INFO    Thread-117:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:34:54,021 INFO    Thread-117:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:34:54,026 INFO    Thread-117:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:34:54,027 INFO    Thread-117:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:34:54,035 INFO    Thread-117:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'tanh', 'batch_size': 32, 'learning_rate': 0.01, 'neurons_per_layer': [64, 64], 'optimizer': 'batch'}
+2024-10-09 19:34:54,037 INFO    Thread-117:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:34:54,049 INFO    Thread-117:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:34:54,395 INFO    Thread-117:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:34:54,487 INFO    Thread-117:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:34:54,488 INFO    Thread-117:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:34:54,488 INFO    Thread-117:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:34:54,488 INFO    Thread-117:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:34:54,489 INFO    Thread-117:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:34:54,493 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:34:54,493 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:34:54,494 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:34:54,494 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:34:54,494 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'fq01h4dj', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-fq01h4dj.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:34:54,495 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:34:54,495 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:34:54,495 INFO    Thread-117:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:34:54,496 INFO    Thread-117:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193454-fq01h4dj/logs/debug.log
+2024-10-09 19:34:54,496 INFO    Thread-117:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193454-fq01h4dj/logs/debug-internal.log
+2024-10-09 19:34:54,496 INFO    Thread-117:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:34:54,497 INFO    Thread-117:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 32, 'learning_rate': 0.01, 'neurons_per_layer': [64, 64], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:34:54,497 INFO    Thread-117:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:34:55,726 INFO    Thread-117:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/fq01h4dj
+2024-10-09 19:34:55,726 INFO    Thread-117:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:34:55,727 INFO    Thread-117:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:34:55,727 INFO    Thread-117:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:34:58,290 INFO    Thread-117:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:34:58,295 INFO    Thread-117:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:34:58,302 INFO    Thread-117:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:35:00,287 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:00,292 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:00,293 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:00,294 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:00,295 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'se6w79b8', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-se6w79b8.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:00,296 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:00,297 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:00,297 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:00,299 INFO    Thread-120:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193500-se6w79b8/logs/debug.log
+2024-10-09 19:35:00,300 INFO    Thread-120:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193500-se6w79b8/logs/debug-internal.log
+2024-10-09 19:35:00,301 INFO    Thread-120:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:00,301 INFO    Thread-120:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [64, 64], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:00,302 INFO    Thread-120:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:35:00,303 INFO    Thread-120:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:35:00,309 INFO    Thread-120:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:35:00,310 INFO    Thread-120:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:35:00,318 INFO    Thread-120:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'tanh', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [64, 64], 'optimizer': 'mini-batch'}
+2024-10-09 19:35:00,320 INFO    Thread-120:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:35:00,332 INFO    Thread-120:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:35:00,691 INFO    Thread-120:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:35:00,757 INFO    Thread-120:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:35:00,758 INFO    Thread-120:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:35:00,759 INFO    Thread-120:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:35:00,759 INFO    Thread-120:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:35:00,760 INFO    Thread-120:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:35:00,764 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:00,764 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:00,764 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:00,765 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:00,765 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'se6w79b8', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-se6w79b8.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:00,766 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:00,766 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:00,766 INFO    Thread-120:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:00,767 INFO    Thread-120:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193500-se6w79b8/logs/debug.log
+2024-10-09 19:35:00,767 INFO    Thread-120:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193500-se6w79b8/logs/debug-internal.log
+2024-10-09 19:35:00,767 INFO    Thread-120:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:00,768 INFO    Thread-120:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [64, 64], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:00,768 INFO    Thread-120:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:35:02,260 INFO    Thread-120:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/se6w79b8
+2024-10-09 19:35:02,261 INFO    Thread-120:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:35:02,261 INFO    Thread-120:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:35:02,261 INFO    Thread-120:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:35:04,893 INFO    Thread-120:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:35:04,898 INFO    Thread-120:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:35:04,909 INFO    Thread-120:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:35:15,780 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:15,787 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:15,788 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:15,788 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:15,789 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'lohhcdjb', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-lohhcdjb.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:15,789 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:15,789 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:15,790 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:15,790 INFO    Thread-123:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193515-lohhcdjb/logs/debug.log
+2024-10-09 19:35:15,791 INFO    Thread-123:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193515-lohhcdjb/logs/debug-internal.log
+2024-10-09 19:35:15,791 INFO    Thread-123:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:15,792 INFO    Thread-123:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 64, 'learning_rate': 0.6, 'neurons_per_layer': [128, 128], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:35:15,792 INFO    Thread-123:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:35:15,793 INFO    Thread-123:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:35:15,796 INFO    Thread-123:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:35:15,796 INFO    Thread-123:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:35:15,801 INFO    Thread-123:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'tanh', 'batch_size': 64, 'learning_rate': 0.6, 'neurons_per_layer': [128, 128], 'optimizer': 'batch'}
+2024-10-09 19:35:15,803 INFO    Thread-123:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:35:15,812 INFO    Thread-123:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:35:16,176 INFO    Thread-123:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:35:16,251 INFO    Thread-123:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:35:16,252 INFO    Thread-123:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:35:16,252 INFO    Thread-123:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:35:16,252 INFO    Thread-123:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:35:16,253 INFO    Thread-123:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:35:16,257 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:16,257 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:16,258 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:16,258 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:16,258 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'lohhcdjb', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-lohhcdjb.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:16,259 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:16,259 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:16,260 INFO    Thread-123:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:16,260 INFO    Thread-123:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193516-lohhcdjb/logs/debug.log
+2024-10-09 19:35:16,260 INFO    Thread-123:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193516-lohhcdjb/logs/debug-internal.log
+2024-10-09 19:35:16,261 INFO    Thread-123:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:16,261 INFO    Thread-123:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 64, 'learning_rate': 0.6, 'neurons_per_layer': [128, 128], 'optimizer': 'batch'}
+config: {}
+2024-10-09 19:35:16,261 INFO    Thread-123:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:35:18,068 INFO    Thread-123:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/lohhcdjb
+2024-10-09 19:35:18,069 INFO    Thread-123:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:35:18,069 INFO    Thread-123:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:35:18,070 INFO    Thread-123:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:35:20,621 INFO    Thread-123:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:35:20,624 INFO    Thread-123:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:35:20,633 INFO    Thread-123:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:35:31,541 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:31,549 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:31,550 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:31,551 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:31,552 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'zewbbjiq', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-zewbbjiq.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:31,553 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:31,554 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:31,554 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:31,555 INFO    Thread-126:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193531-zewbbjiq/logs/debug.log
+2024-10-09 19:35:31,556 INFO    Thread-126:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193531-zewbbjiq/logs/debug-internal.log
+2024-10-09 19:35:31,557 INFO    Thread-126:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:31,558 INFO    Thread-126:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:31,559 INFO    Thread-126:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:35:31,559 INFO    Thread-126:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:35:31,565 INFO    Thread-126:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:35:31,565 INFO    Thread-126:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:35:31,573 INFO    Thread-126:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'tanh', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+2024-10-09 19:35:31,576 INFO    Thread-126:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:35:31,588 INFO    Thread-126:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:35:31,945 INFO    Thread-126:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:35:32,049 INFO    Thread-126:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:35:32,050 INFO    Thread-126:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:35:32,051 INFO    Thread-126:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:35:32,051 INFO    Thread-126:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:35:32,051 INFO    Thread-126:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:35:32,056 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:32,056 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:32,057 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:32,057 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:32,057 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'zewbbjiq', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-zewbbjiq.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:32,058 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:32,058 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:32,059 INFO    Thread-126:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:32,059 INFO    Thread-126:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193532-zewbbjiq/logs/debug.log
+2024-10-09 19:35:32,059 INFO    Thread-126:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193532-zewbbjiq/logs/debug-internal.log
+2024-10-09 19:35:32,060 INFO    Thread-126:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:32,060 INFO    Thread-126:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'tanh', 'batch_size': 128, 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:32,061 INFO    Thread-126:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:35:33,258 INFO    Thread-126:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/zewbbjiq
+2024-10-09 19:35:33,258 INFO    Thread-126:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:35:33,259 INFO    Thread-126:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:35:33,259 INFO    Thread-126:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:35:35,921 INFO    Thread-126:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:35:35,924 INFO    Thread-126:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:35:35,931 INFO    Thread-126:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:35:37,865 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:37,868 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:37,869 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:37,870 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:37,871 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': '7k3ndvnz', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-7k3ndvnz.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:37,872 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:37,873 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:37,874 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:37,875 INFO    Thread-129:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193537-7k3ndvnz/logs/debug.log
+2024-10-09 19:35:37,876 INFO    Thread-129:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193537-7k3ndvnz/logs/debug-internal.log
+2024-10-09 19:35:37,877 INFO    Thread-129:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:37,877 INFO    Thread-129:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'relu', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:37,878 INFO    Thread-129:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:35:37,879 INFO    Thread-129:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:35:37,884 INFO    Thread-129:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:35:37,885 INFO    Thread-129:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:35:37,893 INFO    Thread-129:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'relu', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+2024-10-09 19:35:37,895 INFO    Thread-129:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:35:37,905 INFO    Thread-129:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:35:38,469 INFO    Thread-129:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:35:38,532 INFO    Thread-129:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:35:38,533 INFO    Thread-129:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:35:38,533 INFO    Thread-129:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:35:38,534 INFO    Thread-129:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:35:38,534 INFO    Thread-129:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:35:38,539 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:38,540 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:38,540 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:38,540 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:38,541 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': '7k3ndvnz', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-7k3ndvnz.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:38,541 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:38,541 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:38,542 INFO    Thread-129:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:38,542 INFO    Thread-129:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193538-7k3ndvnz/logs/debug.log
+2024-10-09 19:35:38,542 INFO    Thread-129:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193538-7k3ndvnz/logs/debug-internal.log
+2024-10-09 19:35:38,543 INFO    Thread-129:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:38,543 INFO    Thread-129:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'relu', 'batch_size': 32, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:38,543 INFO    Thread-129:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:35:39,993 INFO    Thread-129:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/7k3ndvnz
+2024-10-09 19:35:39,998 INFO    Thread-129:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:35:39,998 INFO    Thread-129:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:35:39,999 INFO    Thread-129:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:35:42,601 INFO    Thread-129:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:35:42,606 INFO    Thread-129:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:35:42,614 INFO    Thread-129:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files
+2024-10-09 19:35:53,543 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:53,551 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:53,552 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:53,553 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:53,553 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'tqjula6j', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-tqjula6j.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:53,554 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:53,555 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:53,555 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:53,556 INFO    Thread-132:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193553-tqjula6j/logs/debug.log
+2024-10-09 19:35:53,557 INFO    Thread-132:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193553-tqjula6j/logs/debug-internal.log
+2024-10-09 19:35:53,557 INFO    Thread-132:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:53,558 INFO    Thread-132:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 64, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:53,558 INFO    Thread-132:9648 [wandb_init.py:init():667] starting backend
+2024-10-09 19:35:53,559 INFO    Thread-132:9648 [wandb_init.py:init():671] sending inform_init request
+2024-10-09 19:35:53,563 INFO    Thread-132:9648 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2024-10-09 19:35:53,564 INFO    Thread-132:9648 [wandb_init.py:init():684] backend started and connected
+2024-10-09 19:35:53,571 INFO    Thread-132:9648 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'sigmoid', 'batch_size': 64, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+2024-10-09 19:35:53,574 INFO    Thread-132:9648 [wandb_init.py:init():779] updated telemetry
+2024-10-09 19:35:53,586 INFO    Thread-132:9648 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-09 19:35:53,950 INFO    Thread-132:9648 [wandb_init.py:init():863] starting run threads in backend
+2024-10-09 19:35:54,027 INFO    Thread-132:9648 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-09 19:35:54,028 INFO    Thread-132:9648 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-09 19:35:54,028 INFO    Thread-132:9648 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-09 19:35:54,029 INFO    Thread-132:9648 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-09 19:35:54,029 INFO    Thread-132:9648 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-09 19:35:54,033 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-09 19:35:54,034 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Configure stats pid to 9648
+2024-10-09 19:35:54,034 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 19:35:54,034 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 19:35:54,035 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'run_id': 'tqjula6j', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-ibdqiqeq/config-tqjula6j.yaml', 'sweep_id': 'ibdqiqeq'}
+2024-10-09 19:35:54,035 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-09 19:35:54,035 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 19:35:54,036 INFO    Thread-132:9648 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-09 19:35:54,036 INFO    Thread-132:9648 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193554-tqjula6j/logs/debug.log
+2024-10-09 19:35:54,037 INFO    Thread-132:9648 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_193554-tqjula6j/logs/debug-internal.log
+2024-10-09 19:35:54,037 INFO    Thread-132:9648 [wandb_init.py:init():617] calling init triggers
+2024-10-09 19:35:54,037 INFO    Thread-132:9648 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'batch_size': 64, 'learning_rate': 0.1, 'neurons_per_layer': [32, 32], 'optimizer': 'mini-batch'}
+config: {}
+2024-10-09 19:35:54,037 INFO    Thread-132:9648 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-09 19:35:55,467 INFO    Thread-132:9648 [wandb_run.py:_finish():2164] finishing run s1d-iiit-hyderabad/mlp_wine_quality/tqjula6j
+2024-10-09 19:35:55,468 INFO    Thread-132:9648 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-09 19:35:55,468 INFO    Thread-132:9648 [wandb_run.py:_restore():2410] restore
+2024-10-09 19:35:55,469 INFO    Thread-132:9648 [wandb_run.py:_restore():2416] restore done
+2024-10-09 19:35:58,084 INFO    Thread-132:9648 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-09 19:35:58,086 INFO    Thread-132:9648 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-09 19:35:58,093 INFO    Thread-132:9648 [wandb_run.py:_footer_sync_info():4008] logging synced files

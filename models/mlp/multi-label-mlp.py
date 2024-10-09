@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.preprocessing import MultiLabelBinarizer
 from sklearn.metrics import log_loss
-import wandb
+# import wandb
 
 class MLP_MultiLabel:
     def __init__(
@@ -114,8 +114,8 @@ class MLP_MultiLabel:
         return log_loss(y_true, y_pred)
 
     def fit(self, x_train, y_train, x_val=None, y_val=None):
-        if x_val is not None and y_val is not None:
-            wandb.init(project="mlp_multilabel_advertisement", name="MLP_multi_label_training_run")
+        # if x_val is not None and y_val is not None:
+        #     wandb.init(project="mlp_multilabel_advertisement", name="MLP_multi_label_training_run")
         for epoch in range(self.epochs):
             if self.optimizer == "mini-batch":
                 for i in range(0, x_train.shape[0], self.batch_size):
@@ -134,9 +134,9 @@ class MLP_MultiLabel:
                     self.update_params(del_weights, del_biases)
 
             train_loss, train_acc = self.evaluate(x_train, y_train)
-            if x_val is not None and y_val is not None:
-                val_loss, val_acc = self.evaluate(x_val, y_val)
-                wandb.log({"train_loss": train_loss, "train_accuracy": train_acc, "val_loss": val_loss, "val_accuracy": val_acc})
+            # if x_val is not None and y_val is not None:
+            #     val_loss, val_acc = self.evaluate(x_val, y_val)
+            #     wandb.log({"train_loss": train_loss, "train_accuracy": train_acc, "val_loss": val_loss, "val_accuracy": val_acc})
 
     def evaluate(self, x, y):
         y_pred = self.forward_propagation(x)[-1]
@@ -149,8 +149,16 @@ class MLP_MultiLabel:
 
     def calculate_accuracy(self, y_true, y_pred):
         y_pred_class = (y_pred > 0.5).astype(int)
+
         correct_matches = np.sum(y_pred_class == y_true)
         total_comparisons = y_true.shape[0] * y_true.shape[1]
+        soft_accuracy = correct_matches / total_comparisons
+        print("Soft Accuracy (Accuracy1):", soft_accuracy)
+        
+        exact_matches = np.all(y_pred_class == y_true, axis=1)
+        exact_accuracy = np.mean(exact_matches)
+        print("Exact Match Accuracy (Accuracy2):", exact_accuracy)
+        
         return correct_matches / total_comparisons
 
 
@@ -217,5 +225,8 @@ print("Predictions:", y_pred)
 
 predicted_labels = mlb.inverse_transform(y_pred)
 print("Predicted Labels:", predicted_labels)
+
+actual_labels = mlb.inverse_transform(y_val)
+print("Actual Labels:", actual_labels)
 
 print("Accuracy:", mlp_model.calculate_accuracy(y_val, y_pred))

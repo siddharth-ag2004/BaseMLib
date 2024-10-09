@@ -1,0 +1,18 @@
+{"time":"2024-10-09T19:47:08.508127+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T19:47:08.50818+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_194708-4nv70hm5/logs/debug-core.log"}
+{"time":"2024-10-09T19:47:08.5106+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T19:47:08.517079+05:30","level":"INFO","msg":"created new stream","id":"4nv70hm5"}
+{"time":"2024-10-09T19:47:08.517124+05:30","level":"INFO","msg":"stream: started","id":"4nv70hm5"}
+{"time":"2024-10-09T19:47:08.51714+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"4nv70hm5"}}
+{"time":"2024-10-09T19:47:08.517125+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"4nv70hm5"}}
+{"time":"2024-10-09T19:47:08.51715+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4nv70hm5"}}
+{"time":"2024-10-09T19:47:08.894767+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T19:47:08.896387+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T19:47:26.99331+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T19:47:26.99346+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T19:47:28.17895+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T19:47:29.562811+05:30","level":"INFO","msg":"stream: closing","id":"4nv70hm5"}
+{"time":"2024-10-09T19:47:29.56285+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"4nv70hm5"}}
+{"time":"2024-10-09T19:47:29.562894+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"4nv70hm5"}}
+{"time":"2024-10-09T19:47:29.562891+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4nv70hm5"}}
+{"time":"2024-10-09T19:47:29.563033+05:30","level":"INFO","msg":"stream: closed","id":"4nv70hm5"}

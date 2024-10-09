@@ -6,23 +6,11 @@ from sklearn.metrics import accuracy_score, log_loss
 import wandb
 import sys
 
-
 sys.path.append("../../")
 from performance_measures.knn_metrics import Metrics
 
 class MLP:
-    def __init__(
-        self,
-        input_size,
-        output_size,
-        hidden_layers,
-        neurons_per_layer,
-        learning_rate,
-        activation_function,
-        optimizer,
-        batch_size,
-        epochs,
-    ):
+    def __init__(self, input_size, output_size, hidden_layers, neurons_per_layer, learning_rate, activation_function, optimizer, batch_size, epochs):
         self.input_size = input_size
         self.output_size = output_size
         self.hidden_layers = hidden_layers
@@ -91,28 +79,12 @@ class MLP:
         return np.zeros((output_dim,))
 
     def assign_params(self):
-        self.weights.append(
-            np.array(
-                self.initialize_weights(self.input_size, self.neurons_per_layer[0])
-            )
-        )
+        self.weights.append(np.array(self.initialize_weights(self.input_size, self.neurons_per_layer[0])))
         self.biases.append(np.array(self.initialize_biases(self.neurons_per_layer[0])))
         for i in range(1, len(self.neurons_per_layer)):
-            self.weights.append(
-                np.array(
-                    self.initialize_weights(
-                        self.neurons_per_layer[i - 1], self.neurons_per_layer[i]
-                    )
-                )
-            )
-            self.biases.append(
-                np.array(self.initialize_biases(self.neurons_per_layer[i]))
-            )
-        self.weights.append(
-            np.array(
-                self.initialize_weights(self.neurons_per_layer[-1], self.output_size)
-            )
-        )
+            self.weights.append(np.array(self.initialize_weights(self.neurons_per_layer[i - 1], self.neurons_per_layer[i])))
+            self.biases.append(np.array(self.initialize_biases(self.neurons_per_layer[i])))
+        self.weights.append(np.array(self.initialize_weights(self.neurons_per_layer[-1], self.output_size)))
         self.biases.append(np.array(self.initialize_biases(self.output_size)))
 
     def forward_propagation(self, x):
@@ -138,9 +110,7 @@ class MLP:
             del_weights.append(np.dot(activations[layer].T, del_cost) / num_samples)
             del_biases.append(np.sum(del_cost, axis=0) / num_samples)
             if layer > 0:
-                del_cost = np.dot(
-                    del_cost, self.weights[layer].T
-                ) * self.derivative(activations[layer])
+                del_cost = np.dot(del_cost, self.weights[layer].T) * self.derivative(activations[layer])
         del_weights.reverse()
         del_biases.reverse()
         return del_weights, del_biases
@@ -152,7 +122,6 @@ class MLP:
 
     def compute_loss(self, y_pred, y_true):
         return log_loss(y_true, y_pred)
-
 
     def fit(self, x_train, y_train, x_val=None, y_val=None):
         if x_val is not None and y_val is not None:
@@ -178,8 +147,6 @@ class MLP:
             if x_val is not None and y_val is not None:
                 val_loss, val_acc = self.evaluate(x_val, y_val)
                 wandb.log({"train_loss": train_loss, "train_accuracy": train_acc, "val_loss": val_loss, "val_accuracy": val_acc})
-            # else:
-            #     wandb.log({"epoch": epoch, "train_loss": train_loss, "train_accuracy": train_acc})
 
     def evaluate(self, x, y):
         y_pred = self.forward_propagation(x)[-1]
@@ -187,25 +154,17 @@ class MLP:
         accuracy = self.calculate_accuracy(y, y_pred)
         return loss, accuracy
 
-
-
-
     def calculate_loss(self, y_true, y_pred):
         return log_loss(y_true, y_pred)
-
-
 
     def calculate_accuracy(self, y_true, y_pred):
         y_true_class = np.argmax(y_true, axis=1)
         y_pred_class = np.argmax(y_pred, axis=1)
         return np.mean(y_true_class == y_pred_class)
 
-
     def predict(self, x):
         activations = self.forward_propagation(x)
-        # return activations[-1] 
         return np.argmax(activations[-1], axis=1)
-
 
 def custom_one_hot(y):
     unique_classes = np.unique(y)
@@ -214,55 +173,67 @@ def custom_one_hot(y):
         one_hot_encoded[i, unique_classes == label] = 1
     return one_hot_encoded
 
+# Data loading and preprocessing
 df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
 x = df.drop(columns=["quality", "Id"]).values
 y = df["quality"].values.reshape(-1, 1)
-# df = pd.read_csv("../../data/external/spotify.csv", engine="pyarrow")
-# x = df.drop(columns=["track_genre", "track_id", "track_name","album_name","artists","key","mode","time_signature"]).values
-# y = df["track_genre"].values.reshape(-1, 1)
 
 y_one_hot = custom_one_hot(y)
-
-x_train, x_test, y_train, y_test = train_test_split(
-    x, y_one_hot, test_size=0.2, random_state=42
-)
-
-x_val = None
-y_val = None
-
+x_train, x_test, y_train, y_test = train_test_split(x, y_one_hot, test_size=0.2, random_state=42)
 x_train, x_val, y_train, y_val = train_test_split(x_train, y_train, test_size=0.2, random_state=42)
-
 
 scaler = StandardScaler()
 x_train = scaler.fit_transform(x_train)
 x_test = scaler.transform(x_test)
 x_val = scaler.transform(x_val)
 
+wandb.login()
+sweep_config = {
+    "method": "grid",
+    "metric": {"name": "val_accuracy", "goal": "maximize"},
+    "parameters": {
+        "learning_rate": {"values": [0.01, 0.1]},
+        "activation_function": {"values": ["sigmoid", "relu", "tanh"]},
+        "optimizer": {"values": ["batch", "mini-batch", "SGD"]},
+        "neurons_per_layer": {"values": [[48, 16], [64, 32]]},
+        "batch_size": {"values": [32, 128]}
+    }
+}
 
-mlp = MLP(
-    input_size=x_train.shape[1],
-    output_size=y_train.shape[1],
-    hidden_layers=4,
-    neurons_per_layer=[64, 64, 64, 64],
-    learning_rate=0.1,
-    activation_function="sigmoid",
-    optimizer="batch",
-    batch_size=32,
-    epochs=200,
-)
+sweep_id = wandb.sweep(sweep_config, project="mlp_wine_quality")
 
-mlp.fit(x_train, y_train)
-# mlp.fit(x_train, y_train, x_val, y_val)
+def sweep_train(config=None):
+    with wandb.init(config=config):
+        config = wandb.config
+        model = MLP(
+            input_size=x_train.shape[1],
+            output_size=y_train.shape[1],
+            hidden_layers=2,
+            neurons_per_layer=config.neurons_per_layer,
+            learning_rate=config.learning_rate,
+            activation_function=config.activation_function,
+            optimizer=config.optimizer,
+            batch_size=config.batch_size,
+            epochs=500
+        )
+        model.fit(x_train, y_train, x_val=x_val, y_val=y_val)
+wandb.agent(sweep_id, function=sweep_train)
 
-y_pred = mlp.predict(x_test)
+# model = MLP(    
+#     input_size=x_train.shape[1],
+#     output_size=y_train.shape[1],
+#     hidden_layers=2,
+#     neurons_per_layer=[64, 64],
+#     learning_rate=0.1,
+#     activation_function="sigmoid",
+#     optimizer="batch",
+#     batch_size=32,
+#     epochs=2000
+# )
+# model.fit(x_train, y_train, x_val, y_val)
 
-y_test_int = np.argmax(y_test, axis=1)
+# y_pred = model.predict(x_test)
+# y_test_int = np.argmax(y_test, axis=1)
+# accuracy = accuracy_score(y_test_int, y_pred)
+# print(f"Accuracy: {accuracy}")
 
-accuracy = accuracy_score(y_test_int, y_pred)
-print(f"Accuracy: {accuracy}")
-print(f"Predicted classes: {y_pred}")
-print(f"Actual classes: {y_test_int}")
-# if x_val is not None and y_val is not None:
-#     wandb.log({"test_accuracy": accuracy})
-
-wandb.finish()

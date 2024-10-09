@@ -1,0 +1,18 @@
+{"time":"2024-10-09T20:36:51.58725+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T20:36:51.587344+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_203651-ov2m0hqk/logs/debug-core.log"}
+{"time":"2024-10-09T20:36:51.589519+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T20:36:51.597467+05:30","level":"INFO","msg":"created new stream","id":"ov2m0hqk"}
+{"time":"2024-10-09T20:36:51.597527+05:30","level":"INFO","msg":"stream: started","id":"ov2m0hqk"}
+{"time":"2024-10-09T20:36:51.597521+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ov2m0hqk"}}
+{"time":"2024-10-09T20:36:51.59757+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ov2m0hqk"}}
+{"time":"2024-10-09T20:36:51.597533+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ov2m0hqk"}}
+{"time":"2024-10-09T20:36:52.078808+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T20:36:52.079748+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T20:36:53.878787+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T20:36:53.878807+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T20:36:55.089985+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T20:36:56.548904+05:30","level":"INFO","msg":"stream: closing","id":"ov2m0hqk"}
+{"time":"2024-10-09T20:36:56.548961+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ov2m0hqk"}}
+{"time":"2024-10-09T20:36:56.549021+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ov2m0hqk"}}
+{"time":"2024-10-09T20:36:56.549015+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ov2m0hqk"}}
+{"time":"2024-10-09T20:36:56.549898+05:30","level":"INFO","msg":"stream: closed","id":"ov2m0hqk"}

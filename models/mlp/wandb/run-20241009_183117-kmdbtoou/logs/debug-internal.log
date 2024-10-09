@@ -1,0 +1,18 @@
+{"time":"2024-10-09T18:31:17.879129+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T18:31:17.879185+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_183117-kmdbtoou/logs/debug-core.log"}
+{"time":"2024-10-09T18:31:17.881146+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T18:31:17.886885+05:30","level":"INFO","msg":"created new stream","id":"kmdbtoou"}
+{"time":"2024-10-09T18:31:17.886941+05:30","level":"INFO","msg":"stream: started","id":"kmdbtoou"}
+{"time":"2024-10-09T18:31:17.886943+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kmdbtoou"}}
+{"time":"2024-10-09T18:31:17.88701+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"kmdbtoou"}}
+{"time":"2024-10-09T18:31:17.886953+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"kmdbtoou"}}
+{"time":"2024-10-09T18:31:18.294195+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T18:31:18.295181+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T18:31:19.325322+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T18:31:19.325343+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T18:31:20.490739+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T18:31:21.854061+05:30","level":"INFO","msg":"stream: closing","id":"kmdbtoou"}
+{"time":"2024-10-09T18:31:21.854088+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"kmdbtoou"}}
+{"time":"2024-10-09T18:31:21.854126+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"kmdbtoou"}}
+{"time":"2024-10-09T18:31:21.85412+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"kmdbtoou"}}
+{"time":"2024-10-09T18:31:21.854769+05:30","level":"INFO","msg":"stream: closed","id":"kmdbtoou"}

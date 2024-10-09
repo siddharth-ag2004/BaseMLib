@@ -1,0 +1,18 @@
+{"time":"2024-10-09T20:25:52.024029+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T20:25:52.024069+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_202551-76113rt1/logs/debug-core.log"}
+{"time":"2024-10-09T20:25:52.025804+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T20:25:52.030822+05:30","level":"INFO","msg":"created new stream","id":"76113rt1"}
+{"time":"2024-10-09T20:25:52.030873+05:30","level":"INFO","msg":"stream: started","id":"76113rt1"}
+{"time":"2024-10-09T20:25:52.030895+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"76113rt1"}}
+{"time":"2024-10-09T20:25:52.030878+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"76113rt1"}}
+{"time":"2024-10-09T20:25:52.030883+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"76113rt1"}}
+{"time":"2024-10-09T20:25:52.411386+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T20:25:52.412329+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T20:26:12.057392+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T20:26:12.057554+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T20:26:13.290748+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T20:26:14.704162+05:30","level":"INFO","msg":"stream: closing","id":"76113rt1"}
+{"time":"2024-10-09T20:26:14.7042+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"76113rt1"}}
+{"time":"2024-10-09T20:26:14.704292+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"76113rt1"}}
+{"time":"2024-10-09T20:26:14.704282+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"76113rt1"}}
+{"time":"2024-10-09T20:26:14.704374+05:30","level":"INFO","msg":"stream: closed","id":"76113rt1"}

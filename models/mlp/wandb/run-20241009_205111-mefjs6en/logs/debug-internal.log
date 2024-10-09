@@ -1,0 +1,18 @@
+{"time":"2024-10-09T20:51:11.069859+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T20:51:11.069941+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_205111-mefjs6en/logs/debug-core.log"}
+{"time":"2024-10-09T20:51:11.070496+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T20:51:11.07587+05:30","level":"INFO","msg":"created new stream","id":"mefjs6en"}
+{"time":"2024-10-09T20:51:11.075924+05:30","level":"INFO","msg":"stream: started","id":"mefjs6en"}
+{"time":"2024-10-09T20:51:11.075944+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mefjs6en"}}
+{"time":"2024-10-09T20:51:11.075949+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mefjs6en"}}
+{"time":"2024-10-09T20:51:11.075927+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mefjs6en"}}
+{"time":"2024-10-09T20:51:11.536052+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T20:51:11.536771+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T20:51:24.200503+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T20:51:24.200541+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T20:51:25.361058+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T20:51:26.850096+05:30","level":"INFO","msg":"stream: closing","id":"mefjs6en"}
+{"time":"2024-10-09T20:51:26.850132+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mefjs6en"}}
+{"time":"2024-10-09T20:51:26.850156+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mefjs6en"}}
+{"time":"2024-10-09T20:51:26.850192+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mefjs6en"}}
+{"time":"2024-10-09T20:51:26.850367+05:30","level":"INFO","msg":"stream: closed","id":"mefjs6en"}

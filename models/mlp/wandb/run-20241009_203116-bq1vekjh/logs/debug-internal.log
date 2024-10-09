@@ -1,0 +1,18 @@
+{"time":"2024-10-09T20:31:16.875736+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T20:31:16.875791+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_203116-bq1vekjh/logs/debug-core.log"}
+{"time":"2024-10-09T20:31:16.87611+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T20:31:16.88048+05:30","level":"INFO","msg":"created new stream","id":"bq1vekjh"}
+{"time":"2024-10-09T20:31:16.880529+05:30","level":"INFO","msg":"stream: started","id":"bq1vekjh"}
+{"time":"2024-10-09T20:31:16.880548+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bq1vekjh"}}
+{"time":"2024-10-09T20:31:16.880542+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"bq1vekjh"}}
+{"time":"2024-10-09T20:31:16.88053+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bq1vekjh"}}
+{"time":"2024-10-09T20:31:17.273427+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T20:31:17.274167+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T20:31:37.409356+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T20:31:37.536222+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T20:31:39.075033+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T20:31:40.480681+05:30","level":"INFO","msg":"stream: closing","id":"bq1vekjh"}
+{"time":"2024-10-09T20:31:40.480703+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"bq1vekjh"}}
+{"time":"2024-10-09T20:31:40.480722+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"bq1vekjh"}}
+{"time":"2024-10-09T20:31:40.480718+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"bq1vekjh"}}
+{"time":"2024-10-09T20:31:40.481242+05:30","level":"INFO","msg":"stream: closed","id":"bq1vekjh"}

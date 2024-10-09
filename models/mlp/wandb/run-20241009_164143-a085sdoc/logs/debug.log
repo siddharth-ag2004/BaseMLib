@@ -1,0 +1,55 @@
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_setup.py:_flush():76] Current SDK version is 0.17.7
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_setup.py:_flush():76] Configure stats pid to 1301
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_setup.py:_flush():76] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_setup.py:_flush():76] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_setup.py:_flush():76] Loading settings from environment variables: {'project': 'mlp_wine_quality', 'entity': 's1d-iiit-hyderabad', 'root_dir': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp', 'sweep_id': 'm22fd5oe', 'run_id': 'a085sdoc', 'sweep_param_path': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/sweep-m22fd5oe/config-a085sdoc.yaml'}
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_setup.py:_flush():76] Applying setup settings: {'_disable_service': False}
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_setup.py:_flush():76] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_init.py:_log_setup():524] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_164143-a085sdoc/logs/debug.log
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_init.py:_log_setup():525] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_164143-a085sdoc/logs/debug-internal.log
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_init.py:init():607] calling init triggers
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_init.py:init():614] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'learning_rate': 0.01, 'neurons_per_layer': [32, 32], 'optimizer': 'SGD'}
+config: {}
+2024-10-09 16:41:43,485 INFO    Thread-4  :1301 [wandb_init.py:init():652] wandb.init() called when a run is still active
+2024-10-09 16:41:43,486 ERROR   Thread-4  :1301 [wandb_init.py:init():1235] error in wandb.init()
+Traceback (most recent call last):
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_init.py", line 1225, in init
+    return wi.init()
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_init.py", line 654, in init
+    tel.feature.init_return_run = True
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/lib/telemetry.py", line 42, in __exit__
+    self._run._telemetry_callback(self._obj)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_run.py", line 801, in _telemetry_callback
+    self._telemetry_flush()
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_run.py", line 812, in _telemetry_flush
+    self._backend.interface._publish_telemetry(self._telemetry_obj)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/interface/interface_shared.py", line 101, in _publish_telemetry
+    self._publish(rec)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/interface/interface_sock.py", line 51, in _publish
+    self._sock_client.send_record_publish(record)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/lib/sock_client.py", line 221, in send_record_publish
+    self.send_server_request(server_req)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/lib/sock_client.py", line 155, in send_server_request
+    self._send_message(msg)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/lib/sock_client.py", line 152, in _send_message
+    self._sendall_with_error_handle(header + data)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/lib/sock_client.py", line 130, in _sendall_with_error_handle
+    sent = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2024-10-09 16:41:43,889 INFO    Thread-4  :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:41:48,146 INFO    Thread-6  :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:41:53,760 INFO    Thread-7  :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:41:59,092 INFO    Thread-8  :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:04,690 INFO    Thread-9  :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:10,251 INFO    Thread-10 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:15,696 INFO    Thread-11 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:26,572 INFO    Thread-12 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:37,442 INFO    Thread-13 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:43,188 INFO    Thread-14 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:48,474 INFO    Thread-15 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:54,204 INFO    Thread-16 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:42:59,337 INFO    Thread-17 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:43:04,706 INFO    Thread-18 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:43:10,161 INFO    Thread-19 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:43:15,580 INFO    Thread-20 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup
+2024-10-09 16:43:21,011 INFO    Thread-21 :1301 [wandb_run.py:_finish():2154] finishing run s1d-iiit-hyderabad/mlp_wine_quality/0vqn7hup

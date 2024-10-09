@@ -1,0 +1,18 @@
+{"time":"2024-10-09T19:15:07.122015+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T19:15:07.122075+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_191507-hcu5hab0/logs/debug-core.log"}
+{"time":"2024-10-09T19:15:07.124479+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T19:15:07.130561+05:30","level":"INFO","msg":"created new stream","id":"hcu5hab0"}
+{"time":"2024-10-09T19:15:07.130616+05:30","level":"INFO","msg":"stream: started","id":"hcu5hab0"}
+{"time":"2024-10-09T19:15:07.130646+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hcu5hab0"}}
+{"time":"2024-10-09T19:15:07.130665+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hcu5hab0"}}
+{"time":"2024-10-09T19:15:07.13063+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hcu5hab0"}}
+{"time":"2024-10-09T19:15:07.479421+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T19:15:07.480247+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T19:15:09.057364+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T19:15:09.057391+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T19:15:10.2143+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T19:15:11.801398+05:30","level":"INFO","msg":"stream: closing","id":"hcu5hab0"}
+{"time":"2024-10-09T19:15:11.801434+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hcu5hab0"}}
+{"time":"2024-10-09T19:15:11.801498+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hcu5hab0"}}
+{"time":"2024-10-09T19:15:11.801537+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hcu5hab0"}}
+{"time":"2024-10-09T19:15:11.80257+05:30","level":"INFO","msg":"stream: closed","id":"hcu5hab0"}

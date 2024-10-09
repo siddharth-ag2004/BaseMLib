@@ -31,3 +31,9 @@ def custom_one_hot(y):
         one_hot_encoded[i, unique_classes == label] = 1
     return one_hot_encoded
 ```
+
+- Copilot generated below lines in sweep
+```python
+"method": "random",
+"metric": {"name": "val_accuracy", "goal": "maximize"}
+```

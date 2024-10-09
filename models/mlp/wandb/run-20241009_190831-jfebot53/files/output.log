@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 232, in <module>
+    model.fit(x_train, y_train, x_val, y_val)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 137, in fit
+    del_weights, del_biases = self.backpropagation(x_train, y_train)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 104, in backpropagation
+    activations = self.forward_propagation(x)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 94, in forward_propagation
+    a = self.activation(z)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 53, in activation
+    return self.sigmoid(z)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 28, in sigmoid
+    return 1 / (1 + np.exp(-z))
+KeyboardInterrupt

@@ -1,0 +1,18 @@
+{"time":"2024-10-09T18:10:11.806243+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T18:10:11.806318+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241009_181011-zo2le14b/logs/debug-core.log"}
+{"time":"2024-10-09T18:10:11.807008+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T18:10:11.81511+05:30","level":"INFO","msg":"created new stream","id":"zo2le14b"}
+{"time":"2024-10-09T18:10:11.815167+05:30","level":"INFO","msg":"stream: started","id":"zo2le14b"}
+{"time":"2024-10-09T18:10:11.815204+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zo2le14b"}}
+{"time":"2024-10-09T18:10:11.815175+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zo2le14b"}}
+{"time":"2024-10-09T18:10:11.81517+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zo2le14b"}}
+{"time":"2024-10-09T18:10:12.404783+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T18:10:12.405674+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T18:10:13.221307+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T18:10:13.221379+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T18:10:14.638405+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T18:10:16.572788+05:30","level":"INFO","msg":"stream: closing","id":"zo2le14b"}
+{"time":"2024-10-09T18:10:16.572824+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zo2le14b"}}
+{"time":"2024-10-09T18:10:16.572852+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zo2le14b"}}
+{"time":"2024-10-09T18:10:16.572847+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zo2le14b"}}
+{"time":"2024-10-09T18:10:16.573072+05:30","level":"INFO","msg":"stream: closed","id":"zo2le14b"}
