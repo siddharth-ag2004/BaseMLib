@@ -148,49 +148,50 @@ class MLP_MultiLabel:
         return log_loss(y_true, y_pred)
 
     def calculate_accuracy(self, y_true, y_pred):
-        y_pred_class = (y_pred > 0.5).astype(int)  # Use a threshold for multi-label
-        return np.mean(np.all(y_pred_class == y_true, axis=1))
+        y_pred_class = (y_pred > 0.5).astype(int)
+        correct_matches = np.sum(y_pred_class == y_true)
+        total_comparisons = y_true.shape[0] * y_true.shape[1]
+        return correct_matches / total_comparisons
+
 
     def predict(self, x):
         activations = self.forward_propagation(x)
-        return (activations[-1] > 0.5).astype(int)  # Use a threshold for multi-label predictions
+        return (activations[-1] > 0.5).astype(int)
 
 df = pd.read_csv("../../data/advertisement.csv")
 
-# Print the columns to debug
 print("Columns in the DataFrame:", df.columns)
-#columns:
 print(df.columns)   
 
-X = df.drop(columns=['labels'])  # Drop the labels column, assuming it's the target column
+X = df.drop(columns=['labels'])
 y = df['labels'].str.split(' ')
 
 X = pd.get_dummies(X)
 
-# Use MultiLabelBinarizer for the multi-label output (y)
 mlb = MultiLabelBinarizer()
 y = mlb.fit_transform(y)
 
-# Step 4: Split the data into training and validation sets
 X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.2, random_state=42)
+# X_train = X
+# y_train = y
+# X_val = X
+# y_val = y
 
-# Step 5: Standardize the input features (X)
 scaler = StandardScaler()
 X_train = scaler.fit_transform(X_train)
 X_val = scaler.transform(X_val)
+print("X_train shape:", X_train.shape)
+print("y_train shape:", y_train.shape)
+input_size = X_train.shape[1]  
+output_size = y_train.shape[1]  
+hidden_layers = 4  
+neurons_per_layer = [64, 64, 64, 64] 
+learning_rate = 1 
+activation_function = "sigmoid" 
+optimizer = "mini-batch" 
+batch_size = 32  
+epochs = 100
 
-# Step 6: Initialize the MLP_MultiLabel model
-input_size = X_train.shape[1]  # Number of input features
-output_size = y_train.shape[1]  # Number of labels
-hidden_layers = 2  # You can change the number of hidden layers
-neurons_per_layer = [64, 32]  # Example neurons per layer
-learning_rate = 0.001  # Adjust as necessary
-activation_function = "relu"  # Can be "relu" or "sigmoid"
-optimizer = "batch"  # Can be "SGD", "mini-batch", or "batch"
-batch_size = 32  # For mini-batch or batch training
-epochs = 100  # Number of training epochs
-
-# Create an instance of the model
 mlp_model = MLP_MultiLabel(
     input_size=input_size,
     output_size=output_size,
@@ -203,20 +204,18 @@ mlp_model = MLP_MultiLabel(
     epochs=epochs,
 )
 
-# Step 7: Train the model
 mlp_model.fit(X_train, y_train, x_val=X_val, y_val=y_val)
 
-# Step 8: Evaluate the model
 train_loss, train_acc = mlp_model.evaluate(X_train, y_train)
 val_loss, val_acc = mlp_model.evaluate(X_val, y_val)
 
 print(f"Training Loss: {train_loss}, Training Accuracy: {train_acc}")
 print(f"Validation Loss: {val_loss}, Validation Accuracy: {val_acc}")
 
-# Step 9: Make predictions
 y_pred = mlp_model.predict(X_val)
 print("Predictions:", y_pred)
 
-# Step 10: Inverse transform the predicted labels to original format
 predicted_labels = mlb.inverse_transform(y_pred)
 print("Predicted Labels:", predicted_labels)
+
+print("Accuracy:", mlp_model.calculate_accuracy(y_val, y_pred))

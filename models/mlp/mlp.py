@@ -216,6 +216,9 @@ def custom_one_hot(y):
 df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
 x = df.drop(columns=["quality", "Id"]).values
 y = df["quality"].values.reshape(-1, 1)
+# df = pd.read_csv("../../data/external/spotify.csv", engine="pyarrow")
+# x = df.drop(columns=["track_genre", "track_id", "track_name","album_name","artists","key","mode","time_signature"]).values
+# y = df["track_genre"].values.reshape(-1, 1)
 
 y_one_hot = custom_one_hot(y)
 
@@ -238,17 +241,17 @@ x_val = scaler.transform(x_val)
 mlp = MLP(
     input_size=x_train.shape[1],
     output_size=y_train.shape[1],
-    hidden_layers=2,
-    neurons_per_layer=[64, 64],
-    learning_rate=0.01,
+    hidden_layers=4,
+    neurons_per_layer=[64, 64, 64, 64],
+    learning_rate=0.1,
     activation_function="sigmoid",
-    optimizer="mini-batch",
+    optimizer="batch",
     batch_size=32,
-    epochs=100,
+    epochs=200,
 )
 
-# mlp.fit(x_train, y_train)
-mlp.fit(x_train, y_train, x_val, y_val)
+mlp.fit(x_train, y_train)
+# mlp.fit(x_train, y_train, x_val, y_val)
 
 y_pred = mlp.predict(x_test)
 
