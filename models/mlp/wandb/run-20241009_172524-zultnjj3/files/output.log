@@ -1,3 +1,0 @@
-Create sweep with ID: 25za95ii
-Sweep URL: https://wandb.ai/s1d-iiit-hyderabad/mlp_wine_quality/sweeps/25za95ii
-[34m[1mwandb[0m: [33mWARNING[0m Calling wandb.login() after wandb.init() has no effect.

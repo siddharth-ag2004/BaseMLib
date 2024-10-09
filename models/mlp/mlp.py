@@ -22,6 +22,9 @@ class MLP:
         self.weights = []
         self.biases = []
         self.optimizer = optimizer
+        self.min_delta = 1e-6
+        self.patience = 5
+        self.best_val_loss = np.inf
         self.assign_params()
 
     def sigmoid(self, z):
@@ -147,6 +150,16 @@ class MLP:
             if x_val is not None and y_val is not None:
                 val_loss, val_acc = self.evaluate(x_val, y_val)
                 wandb.log({"train_loss": train_loss, "train_accuracy": train_acc, "val_loss": val_loss, "val_accuracy": val_acc})
+                if val_loss < self.best_val_loss - self.min_delta:
+                    self.best_val_loss = val_loss
+                    self.no_improvement_count = 0
+                else:
+                    self.no_improvement_count += 1
+
+                if self.no_improvement_count >= self.patience:
+                    print(f"Early stopping at epoch {epoch + 1}")
+                    self.early_stop = True
+                    break
 
     def evaluate(self, x, y):
         y_pred = self.forward_propagation(x)[-1]
@@ -173,7 +186,6 @@ def custom_one_hot(y):
         one_hot_encoded[i, unique_classes == label] = 1
     return one_hot_encoded
 
-# Data loading and preprocessing
 df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
 x = df.drop(columns=["quality", "Id"]).values
 y = df["quality"].values.reshape(-1, 1)
@@ -187,6 +199,8 @@ x_train = scaler.fit_transform(x_train)
 x_test = scaler.transform(x_test)
 x_val = scaler.transform(x_val)
 
+# def sweep():
+    # print("Sweeping")
 wandb.login()
 sweep_config = {
     "method": "grid",
@@ -200,40 +214,45 @@ sweep_config = {
     }
 }
 
-sweep_id = wandb.sweep(sweep_config, project="mlp_wine_quality")
-
-def sweep_train(config=None):
-    with wandb.init(config=config):
-        config = wandb.config
-        model = MLP(
-            input_size=x_train.shape[1],
-            output_size=y_train.shape[1],
-            hidden_layers=2,
-            neurons_per_layer=config.neurons_per_layer,
-            learning_rate=config.learning_rate,
-            activation_function=config.activation_function,
-            optimizer=config.optimizer,
-            batch_size=config.batch_size,
-            epochs=500
-        )
+def sweep():
+    sweep_id = wandb.sweep(sweep_config, project="mlp_wine_quality")
+    def sweep_train(config=None):
+        with wandb.init(config=config):
+            config = wandb.config
+            model = MLP(
+                input_size=x_train.shape[1],
+                output_size=y_train.shape[1],
+                hidden_layers=2,
+                neurons_per_layer=config.neurons_per_layer,
+                learning_rate=config.learning_rate,
+                activation_function=config.activation_function,
+                optimizer=config.optimizer,
+                batch_size=config.batch_size,
+                epochs=500
+            )
         model.fit(x_train, y_train, x_val=x_val, y_val=y_val)
-wandb.agent(sweep_id, function=sweep_train)
+    wandb.agent(sweep_id, function=sweep_train)
 
-# model = MLP(    
-#     input_size=x_train.shape[1],
-#     output_size=y_train.shape[1],
-#     hidden_layers=2,
-#     neurons_per_layer=[64, 64],
-#     learning_rate=0.1,
-#     activation_function="sigmoid",
-#     optimizer="batch",
-#     batch_size=32,
-#     epochs=2000
-# )
-# model.fit(x_train, y_train, x_val, y_val)
+def normal():
+    model = MLP(    
+        input_size=x_train.shape[1],
+        output_size=y_train.shape[1],
+        hidden_layers=2,
+        neurons_per_layer=[64, 64],
+        learning_rate=0.01,
+        activation_function="sigmoid",
+        optimizer="mini-batch",
+        batch_size=32,
+        epochs=2000
+    )
+    model.fit(x_train, y_train, x_val, y_val)
+    # model.fit(x_train, y_train)
 
-# y_pred = model.predict(x_test)
-# y_test_int = np.argmax(y_test, axis=1)
-# accuracy = accuracy_score(y_test_int, y_pred)
-# print(f"Accuracy: {accuracy}")
+    y_pred = model.predict(x_test)
+    y_test_int = np.argmax(y_test, axis=1)
+    accuracy = accuracy_score(y_test_int, y_pred)
+    print(f"Accuracy: {accuracy}")
 
+
+normal()
+# sweep()

@@ -30,6 +30,9 @@ class MLP_MultiLabel:
         self.weights = []
         self.biases = []
         self.optimizer = optimizer
+        self.min_delta = 1e-8
+        self.patience = 5
+        self.best_val_loss = np.inf
         self.assign_params()
 
     def sigmoid(self, z):
@@ -133,10 +136,21 @@ class MLP_MultiLabel:
                     del_weights, del_biases = self.backpropagation(x_sample, y_sample)
                     self.update_params(del_weights, del_biases)
 
-            train_loss, train_acc = self.evaluate(x_train, y_train)
+            # train_loss, train_acc = self.evaluate(x_train, y_train)
             # if x_val is not None and y_val is not None:
             #     val_loss, val_acc = self.evaluate(x_val, y_val)
             #     wandb.log({"train_loss": train_loss, "train_accuracy": train_acc, "val_loss": val_loss, "val_accuracy": val_acc})
+            val_loss, val_acc = self.evaluate(x_val, y_val)
+            if val_loss < self.best_val_loss - self.min_delta:
+                self.best_val_loss = val_loss
+                self.no_improvement_count = 0
+            else:
+                self.no_improvement_count += 1
+
+            if self.no_improvement_count >= self.patience:
+                print(f"Early stopping at epoch {epoch + 1}")
+                self.early_stop = True
+                break
 
     def evaluate(self, x, y):
         y_pred = self.forward_propagation(x)[-1]
@@ -194,9 +208,9 @@ input_size = X_train.shape[1]
 output_size = y_train.shape[1]  
 hidden_layers = 4  
 neurons_per_layer = [64, 64, 64, 64] 
-learning_rate = 1 
+learning_rate = 0.001 
 activation_function = "sigmoid" 
-optimizer = "mini-batch" 
+optimizer = "SGD" 
 batch_size = 32  
 epochs = 100
 
@@ -221,12 +235,12 @@ print(f"Training Loss: {train_loss}, Training Accuracy: {train_acc}")
 print(f"Validation Loss: {val_loss}, Validation Accuracy: {val_acc}")
 
 y_pred = mlp_model.predict(X_val)
-print("Predictions:", y_pred)
+# print("Predictions:", y_pred)
 
 predicted_labels = mlb.inverse_transform(y_pred)
-print("Predicted Labels:", predicted_labels)
+# print("Predicted Labels:", predicted_labels)
 
 actual_labels = mlb.inverse_transform(y_val)
-print("Actual Labels:", actual_labels)
+# print("Actual Labels:", actual_labels)
 
 print("Accuracy:", mlp_model.calculate_accuracy(y_val, y_pred))

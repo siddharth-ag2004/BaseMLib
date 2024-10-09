@@ -29,6 +29,9 @@ class MLP:
         self.weights = []
         self.biases = []
         self.optimizer = optimizer
+        self.min_delta = 1e-6
+        self.patience = 5
+        self.best_val_loss = np.inf
         self.assign_params()
 
     def sigmoid(self, z):
@@ -136,9 +139,19 @@ class MLP:
             if x_val is not None and y_val is not None:
                 val_loss = self.evaluate(x_val, y_val)
                 wandb.log({"Epoch": epoch+1, "Train Loss": train_loss, "Validation Loss": val_loss})
-                print(f"Epoch {epoch+1}/{self.epochs}, Train Loss: {train_loss}, Validation Loss: {val_loss}")
-            else:
-                print(f"Epoch {epoch+1}/{self.epochs}, Loss: {train_loss}")
+                if val_loss < self.best_val_loss - self.min_delta:
+                    self.best_val_loss = val_loss
+                    self.no_improvement_count = 0
+                else:
+                    self.no_improvement_count += 1
+
+                if self.no_improvement_count >= self.patience:
+                    print(f"Early stopping at epoch {epoch + 1}")
+                    self.early_stop = True
+                    break
+                    
+            # else:
+            #     print(f"Epoch {epoch+1}/{self.epochs}, Loss: {train_loss}")
 
     def evaluate(self, x, y):
         y_pred = self.forward_propagation(x)[-1]
