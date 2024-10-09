@@ -1,0 +1,49 @@
+{
+    "os": "macOS-14.6.1-arm64-arm-64bit",
+    "python": "3.9.6",
+    "heartbeatAt": "2024-10-09T05:19:08.785894",
+    "startedAt": "2024-10-09T05:19:07.682954",
+    "docker": null,
+    "cuda": null,
+    "args": [],
+    "state": "running",
+    "program": "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/multi-label-mlp.py",
+    "codePathLocal": "multi-label-mlp.py",
+    "codePath": "models/mlp/multi-label-mlp.py",
+    "git": {
+        "remote": "https://github.com/smai-monsoon-24/smai-m24-assignments-siddharth-ag2004.git",
+        "commit": "301c4c2f6ed7b0f9362b414fca914c5884ede337"
+    },
+    "email": "sidag2020@gmail.com",
+    "root": "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004",
+    "host": "Siddharths-MacBook-Pro.local",
+    "username": "siddharth",
+    "executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "cpu_count": 8,
+    "cpu_count_logical": 8,
+    "cpu_freq": {
+        "current": 3504,
+        "min": 600,
+        "max": 3504
+    },
+    "cpu_freq_per_core": [
+        {
+            "current": 3504,
+            "min": 600,
+            "max": 3504
+        }
+    ],
+    "disk": {
+        "/": {
+            "total": 228.27386474609375,
+            "used": 14.907600402832031
+        }
+    },
+    "gpuapple": {
+        "type": "Apple M2",
+        "vendor": "sppci_vendor_Apple"
+    },
+    "memory": {
+        "total": 8.0
+    }
+}
