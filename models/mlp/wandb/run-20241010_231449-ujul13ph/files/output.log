@@ -1,0 +1,22 @@
+Early stopping at epoch 685
+Accuracy: 0.6026200873362445
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 91, in <module>
+    autoencoder.fit(X)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 32, in fit
+    self.autoencoder.fit(x_train, x_train)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 149, in fit
+    train_loss, train_acc = self.evaluate(x_train, y_train)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 169, in evaluate
+    loss = self.calculate_loss(y, y_pred)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 174, in calculate_loss
+    return log_loss(y_true, y_pred)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/utils/_param_validation.py", line 213, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py", line 2921, in log_loss
+    lb.fit(y_true)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/base.py", line 1473, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/preprocessing/_label.py", line 299, in fit
+    raise ValueError(
+ValueError: Multioutput target data is not supported with label binarization

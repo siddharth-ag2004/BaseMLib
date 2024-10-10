@@ -1,0 +1,12 @@
+MSE Train Loss: 0.1505939910462892
+MSE Validation Loss: 0.14744267890063875
+BCE Train Loss: 8.493032103279662
+BCE Validation Loss: 8.31375975511938
+MSE Accuracy: 0.7532467532467533
+BCE Accuracy: 0.7532467532467533
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 88, in <module>
+    autoencoder = AutoEncoder(
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 22, in __init__
+    self.autoencoder = MLP_regression(
+TypeError: __init__() missing 1 required positional argument: 'epochs'

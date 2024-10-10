@@ -6,7 +6,7 @@ from sklearn.impute import SimpleImputer
 import matplotlib.pyplot as plt
 import wandb
 
-class MLP:
+class MLP_regression:
     def __init__(
         self,
         input_size,
@@ -196,6 +196,9 @@ class MLP:
 
         return train_losses, val_losses
 
+    def get_activations(self, x):
+        return self.forward_propagation(x)
+
     def evaluate(self, x, y):
         y_pred = self.forward_propagation(x)[-1]
         loss = self.compute_loss(y, y_pred)
@@ -227,7 +230,7 @@ def logistic_regression():
     x_test = scaler.transform(x_test)
     x_val = scaler.transform(x_val)
 
-    mlp_mse = MLP(
+    mlp_mse = MLP_regression(
         input_size=x_train.shape[1],
         output_size=1,
         hidden_layers=0,
@@ -242,7 +245,7 @@ def logistic_regression():
     )
     mse_train_losses, mse_val_losses = mlp_mse.fit(x_train, y_train, x_val, y_val)
 
-    mlp_bce = MLP(
+    mlp_bce = MLP_regression(
         input_size=x_train.shape[1],
         output_size=1,
         hidden_layers=0,
@@ -304,13 +307,13 @@ def normal():
     x_test = scaler.transform(x_test)
     x_val = scaler.transform(x_val)
 
-    mlp = MLP(
+    mlp = MLP_regression(
         input_size=x_train.shape[1],
         output_size=1, 
         hidden_layers=2,
         neurons_per_layer=[48, 16],
         learning_rate=0.1,
-        activation_function="tanh", 
+        activation_function="sigmoid", 
         optimizer="mini-batch", 
         batch_size=32, 
         epochs=1000,
@@ -326,5 +329,5 @@ def normal():
     mae = np.mean(np.abs(y_test - y_pred))
     print(f"Mean Absolute Error: {mae}")
 
-logistic_regression()
+# logistic_regression()
 # normal()

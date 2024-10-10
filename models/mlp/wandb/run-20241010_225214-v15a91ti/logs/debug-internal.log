@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:52:14.380481+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:52:14.380544+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241010_225214-v15a91ti/logs/debug-core.log"}
+{"time":"2024-10-10T22:52:14.386044+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:52:14.398211+05:30","level":"INFO","msg":"created new stream","id":"v15a91ti"}
+{"time":"2024-10-10T22:52:14.398251+05:30","level":"INFO","msg":"stream: started","id":"v15a91ti"}
+{"time":"2024-10-10T22:52:14.398265+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"v15a91ti"}}
+{"time":"2024-10-10T22:52:14.398258+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"v15a91ti"}}
+{"time":"2024-10-10T22:52:14.398248+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"v15a91ti"}}
+{"time":"2024-10-10T22:52:14.801387+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:52:14.803546+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:52:17.597704+05:30","level":"INFO","msg":"stream: closing","id":"v15a91ti"}
+{"time":"2024-10-10T22:52:17.598026+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:52:17.598043+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:52:19.204081+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:52:19.590067+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"v15a91ti"}}
+{"time":"2024-10-10T22:52:19.590075+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"v15a91ti"}}
+{"time":"2024-10-10T22:52:19.59011+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"v15a91ti"}}
+{"time":"2024-10-10T22:52:19.590623+05:30","level":"INFO","msg":"stream: closed","id":"v15a91ti"}

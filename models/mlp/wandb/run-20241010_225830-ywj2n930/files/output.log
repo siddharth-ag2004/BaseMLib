@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 6, in <module>
+    from models.mlp.mlp import MLP
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 260, in <module>
+    normal()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 251, in normal
+    model.fit(x_train, y_train, x_val, y_val)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 138, in fit
+    self.update_params(del_weights, del_biases)
+KeyboardInterrupt

@@ -1,0 +1,12 @@
+Early stopping at epoch 264
+Accuracy: 0.6244541484716157
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 101, in <module>
+    autoencoder.fit(x_train, x_val=x_val)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 47, in fit
+    self.encoder.fit(x_train, x_val)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 137, in fit
+    del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 108, in backpropagation
+    del_cost = activations[-1] - y
+ValueError: operands could not be broadcast together with shapes (32,6) (32,11)

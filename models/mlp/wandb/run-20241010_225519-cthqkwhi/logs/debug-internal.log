@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:55:19.979891+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:55:19.979954+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241010_225519-cthqkwhi/logs/debug-core.log"}
+{"time":"2024-10-10T22:55:19.985169+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:55:19.997296+05:30","level":"INFO","msg":"created new stream","id":"cthqkwhi"}
+{"time":"2024-10-10T22:55:19.99733+05:30","level":"INFO","msg":"stream: started","id":"cthqkwhi"}
+{"time":"2024-10-10T22:55:19.997336+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cthqkwhi"}}
+{"time":"2024-10-10T22:55:19.997345+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cthqkwhi"}}
+{"time":"2024-10-10T22:55:19.997354+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cthqkwhi"}}
+{"time":"2024-10-10T22:55:20.380362+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:55:20.382715+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:55:23.815578+05:30","level":"INFO","msg":"stream: closing","id":"cthqkwhi"}
+{"time":"2024-10-10T22:55:23.81582+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:55:23.815841+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:55:25.744637+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:55:26.168187+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cthqkwhi"}}
+{"time":"2024-10-10T22:55:26.168167+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cthqkwhi"}}
+{"time":"2024-10-10T22:55:26.168197+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cthqkwhi"}}
+{"time":"2024-10-10T22:55:26.169438+05:30","level":"INFO","msg":"stream: closed","id":"cthqkwhi"}

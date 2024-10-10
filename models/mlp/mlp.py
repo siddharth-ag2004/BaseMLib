@@ -161,6 +161,9 @@ class MLP:
                     self.early_stop = True
                     break
 
+    # def get_activations(self, x):
+    #     return self.forward_propagation(x)
+
     def evaluate(self, x, y):
         y_pred = self.forward_propagation(x)[-1]
         loss = self.calculate_loss(y, y_pred)
@@ -186,9 +189,44 @@ def custom_one_hot(y):
         one_hot_encoded[i, unique_classes == label] = 1
     return one_hot_encoded
 
-df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
-x = df.drop(columns=["quality", "Id"]).values
-y = df["quality"].values.reshape(-1, 1)
+# df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
+# x = df.drop(columns=["quality", "Id"]).values
+# y = df["quality"].values.reshape(-1, 1)
+
+df = pd.read_csv("../../data/external/spotify.csv", engine="pyarrow")
+df = df.drop_duplicates(subset="track_name", keep="first")
+#  df = df.drop_duplicates(subset="track_name", keep="first")
+
+for col in [
+    "duration_ms",
+    "popularity",
+    "tempo",
+    "loudness",
+    "key",
+    "time_signature",
+]:
+    df[col] = (df[col] - df[col].min()) / (df[col].max() - df[col].min())
+
+numerical_features = [
+    "popularity",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "energy",
+    "danceability",
+    "duration_ms",
+    "tempo",
+    # "time_signature",
+    # "key",
+    # "mode"
+]
+
+x = np.column_stack([df[feature].values for feature in numerical_features])
+y = df["track_genre"].values
+
 
 y_one_hot = custom_one_hot(y)
 x_train, x_test, y_train, y_test = train_test_split(x, y_one_hot, test_size=0.2, random_state=42)
