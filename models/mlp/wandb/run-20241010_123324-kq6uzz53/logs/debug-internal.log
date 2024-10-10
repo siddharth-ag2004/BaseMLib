@@ -1,0 +1,13 @@
+{"time":"2024-10-10T12:33:24.336676+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T12:33:24.336705+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241010_123324-kq6uzz53/logs/debug-core.log"}
+{"time":"2024-10-10T12:33:24.337142+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T12:33:24.343054+05:30","level":"INFO","msg":"created new stream","id":"kq6uzz53"}
+{"time":"2024-10-10T12:33:24.343557+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"kq6uzz53"}}
+{"time":"2024-10-10T12:33:24.343393+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kq6uzz53"}}
+{"time":"2024-10-10T12:33:24.343298+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"kq6uzz53"}}
+{"time":"2024-10-10T12:33:24.34404+05:30","level":"INFO","msg":"stream: started","id":"kq6uzz53"}
+{"time":"2024-10-10T12:33:26.479976+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T12:33:26.480787+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T12:34:48.708213+05:30","level":"INFO","msg":"stream: closing","id":"kq6uzz53"}
+{"time":"2024-10-10T12:34:48.70873+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T12:34:48.70892+05:30","level":"INFO","msg":"Stopped system monitor"}

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 286, in <module>
+    normal()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 211, in normal
+    mlp.fit(x_train, y_train, x_val, y_val)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 136, in fit
+    del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 99, in backpropagation
+    activations = self.forward_propagation(x)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 89, in forward_propagation
+    z = np.dot(activations[-1], self.weights[layer]) + self.biases[layer]
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'

@@ -1,0 +1,18 @@
+{"time":"2024-10-10T12:14:59.455808+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T12:14:59.45589+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241010_121459-a952z562/logs/debug-core.log"}
+{"time":"2024-10-10T12:14:59.46226+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T12:14:59.478476+05:30","level":"INFO","msg":"created new stream","id":"a952z562"}
+{"time":"2024-10-10T12:14:59.478549+05:30","level":"INFO","msg":"stream: started","id":"a952z562"}
+{"time":"2024-10-10T12:14:59.478545+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"a952z562"}}
+{"time":"2024-10-10T12:14:59.47855+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"a952z562"}}
+{"time":"2024-10-10T12:14:59.478611+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"a952z562"}}
+{"time":"2024-10-10T12:15:00.013321+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T12:15:00.01525+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T12:15:00.164991+05:30","level":"INFO","msg":"stream: closing","id":"a952z562"}
+{"time":"2024-10-10T12:15:00.165348+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T12:15:00.165381+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T12:15:02.145633+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T12:15:02.669269+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"a952z562"}}
+{"time":"2024-10-10T12:15:02.669311+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"a952z562"}}
+{"time":"2024-10-10T12:15:02.669291+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"a952z562"}}
+{"time":"2024-10-10T12:15:02.670032+05:30","level":"INFO","msg":"stream: closed","id":"a952z562"}

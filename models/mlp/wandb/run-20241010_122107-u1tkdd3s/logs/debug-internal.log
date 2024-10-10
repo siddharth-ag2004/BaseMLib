@@ -1,0 +1,18 @@
+{"time":"2024-10-10T12:21:07.970025+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T12:21:07.970088+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241010_122107-u1tkdd3s/logs/debug-core.log"}
+{"time":"2024-10-10T12:21:07.972256+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T12:21:07.979905+05:30","level":"INFO","msg":"created new stream","id":"u1tkdd3s"}
+{"time":"2024-10-10T12:21:07.979978+05:30","level":"INFO","msg":"stream: started","id":"u1tkdd3s"}
+{"time":"2024-10-10T12:21:07.980055+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"u1tkdd3s"}}
+{"time":"2024-10-10T12:21:07.979969+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"u1tkdd3s"}}
+{"time":"2024-10-10T12:21:07.979982+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"u1tkdd3s"}}
+{"time":"2024-10-10T12:21:08.783526+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T12:21:08.784042+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T12:21:08.893615+05:30","level":"INFO","msg":"stream: closing","id":"u1tkdd3s"}
+{"time":"2024-10-10T12:21:08.893912+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T12:21:08.894029+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T12:21:10.761197+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T12:21:11.652843+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"u1tkdd3s"}}
+{"time":"2024-10-10T12:21:11.65289+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"u1tkdd3s"}}
+{"time":"2024-10-10T12:21:11.65287+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"u1tkdd3s"}}
+{"time":"2024-10-10T12:21:11.653619+05:30","level":"INFO","msg":"stream: closed","id":"u1tkdd3s"}

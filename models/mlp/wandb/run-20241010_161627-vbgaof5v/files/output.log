@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 324, in <module>
+    logistic_regression()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 239, in logistic_regression
+    mse_train_losses, mse_val_losses = mlp_mse.fit(x_train, y_train, x_val, y_val)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 164, in fit
+    del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 124, in backpropagation
+    activations = self.forward_propagation(x)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 113, in forward_propagation
+    z = np.dot(activations[-1], self.weights[-1]) + self.biases[-1]
+IndexError: list index out of range

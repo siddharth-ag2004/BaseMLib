@@ -1,0 +1,20 @@
+Early stopping at epoch 30
+MSE model accuracy: 0.00%
+Early stopping at epoch 71
+BCE model accuracy: 70.13%
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 285, in <module>
+    logistic_regression()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 283, in logistic_regression
+    plt.show()
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/pyplot.py", line 612, in show
+    return _get_backend_mod().show(*args, **kwargs)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 3553, in show
+    cls.mainloop()
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backends/backend_macosx.py", line 179, in start_main_loop
+    _macosx.show()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 124, in __exit__
+    next(self.gen)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 1672, in _allow_interrupt
+    old_sigint_handler(*handler_args)
+KeyboardInterrupt

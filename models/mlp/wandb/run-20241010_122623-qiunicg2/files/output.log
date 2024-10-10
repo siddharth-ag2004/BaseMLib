@@ -1,0 +1,24 @@
+Early stopping at epoch 72
+MSE model accuracy: 0.00%
+Early stopping at epoch 155
+BCE model accuracy: 73.38%
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 285, in <module>
+    logistic_regression()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py", line 274, in logistic_regression
+    plt.figure(figsize=(12, 6))
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/pyplot.py", line 1027, in figure
+    manager = new_figure_manager(
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/pyplot.py", line 550, in new_figure_manager
+    return _get_backend_mod().new_figure_manager(*args, **kwargs)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 3507, in new_figure_manager
+    return cls.new_figure_manager_given_figure(num, fig)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 3512, in new_figure_manager_given_figure
+    return cls.FigureCanvas.new_manager(figure, num)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 1797, in new_manager
+    return cls.manager_class.create_with_canvas(cls, figure, num)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 2681, in create_with_canvas
+    return cls(canvas_class(figure), num)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/matplotlib/backends/backend_macosx.py", line 42, in __init__
+    def __init__(self, figure):
+KeyboardInterrupt

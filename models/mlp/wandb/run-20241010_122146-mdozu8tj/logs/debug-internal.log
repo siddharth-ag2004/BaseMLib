@@ -1,0 +1,18 @@
+{"time":"2024-10-10T12:21:46.235465+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T12:21:46.235536+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241010_122146-mdozu8tj/logs/debug-core.log"}
+{"time":"2024-10-10T12:21:46.236141+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T12:21:46.244745+05:30","level":"INFO","msg":"created new stream","id":"mdozu8tj"}
+{"time":"2024-10-10T12:21:46.244826+05:30","level":"INFO","msg":"stream: started","id":"mdozu8tj"}
+{"time":"2024-10-10T12:21:46.244836+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mdozu8tj"}}
+{"time":"2024-10-10T12:21:46.244882+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mdozu8tj"}}
+{"time":"2024-10-10T12:21:46.24486+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mdozu8tj"}}
+{"time":"2024-10-10T12:21:46.771794+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T12:21:46.772738+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T12:21:46.857474+05:30","level":"INFO","msg":"stream: closing","id":"mdozu8tj"}
+{"time":"2024-10-10T12:21:46.857493+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T12:21:46.85752+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T12:21:52.224212+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T12:21:52.659863+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mdozu8tj"}}
+{"time":"2024-10-10T12:21:52.659874+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mdozu8tj"}}
+{"time":"2024-10-10T12:21:52.659881+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mdozu8tj"}}
+{"time":"2024-10-10T12:21:52.66002+05:30","level":"INFO","msg":"stream: closed","id":"mdozu8tj"}

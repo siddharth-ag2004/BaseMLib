@@ -1,0 +1,18 @@
+{"time":"2024-10-10T12:48:55.279539+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T12:48:55.279583+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241010_124855-724s1bma/logs/debug-core.log"}
+{"time":"2024-10-10T12:48:55.285532+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T12:48:55.299411+05:30","level":"INFO","msg":"created new stream","id":"724s1bma"}
+{"time":"2024-10-10T12:48:55.299455+05:30","level":"INFO","msg":"stream: started","id":"724s1bma"}
+{"time":"2024-10-10T12:48:55.299458+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"724s1bma"}}
+{"time":"2024-10-10T12:48:55.299475+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"724s1bma"}}
+{"time":"2024-10-10T12:48:55.299504+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"724s1bma"}}
+{"time":"2024-10-10T12:48:55.879469+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T12:48:55.881383+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T12:48:56.620842+05:30","level":"INFO","msg":"stream: closing","id":"724s1bma"}
+{"time":"2024-10-10T12:48:56.622296+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T12:48:56.622369+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T12:48:59.158823+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T12:48:59.77294+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"724s1bma"}}
+{"time":"2024-10-10T12:48:59.772956+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"724s1bma"}}
+{"time":"2024-10-10T12:48:59.77295+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"724s1bma"}}
+{"time":"2024-10-10T12:48:59.773976+05:30","level":"INFO","msg":"stream: closed","id":"724s1bma"}
