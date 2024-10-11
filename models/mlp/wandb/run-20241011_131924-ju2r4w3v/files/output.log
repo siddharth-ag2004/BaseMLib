@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 157, in <module>
+    spotify(y)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 145, in spotify
+    model.fit(x_train, y_train, x_val, y_val)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 137, in fit
+    del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 116, in backpropagation
+    del_cost = np.dot(del_cost, self.weights[layer].T) * self.derivative(activations[layer])
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 66, in derivative
+    return self.sigmoid_derivative(a)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/../../models/mlp/mlp.py", line 34, in sigmoid_derivative
+    return a * (1 - a)
+KeyboardInterrupt

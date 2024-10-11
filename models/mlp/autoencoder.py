@@ -9,6 +9,7 @@ sys.path.append("../../")
 from models.mlp.regression import MLP_regression
 from models.knn.knn_vectorise import kNN
 from performance_measures.knn_metrics import Metrics
+from models.mlp.mlp import MLP
 
 class AutoEncoder:
     def __init__(self, input_size, reduced_dim_number, hidden_layers, neurons_per_layer, learning_rate, activation_function, optimizer, batch_size, epochs):
@@ -84,38 +85,74 @@ y = df["track_genre"].values
 
 # y_one_hot = custom_one_hot(y)
 # X_train, X_test, y_train, y_test = train_test_split(X, y_one_hot, test_size=0.2, random_state=42)
+def reduce_dataset(run_mlp = False):
+    input_size = X.shape[1]
+    reduced_dim_number = 6
+    neurons_per_layer = [6]
+    hidden_layers = len(neurons_per_layer)
+    learning_rate = 0.5
+    activation_function = "relu"
+    optimizer = "mini-batch"
+    batch_size = 32
+    epochs = 200
 
-input_size = X.shape[1]
-reduced_dim_number = 9
-neurons_per_layer = [9]
-hidden_layers = len(neurons_per_layer)
-learning_rate = 0.01
-activation_function = "relu"
-optimizer = "mini-batch"
-batch_size = 32
-epochs = 200
+    autoencoder = AutoEncoder(
+        input_size,
+        reduced_dim_number,
+        hidden_layers,
+        neurons_per_layer,
+        learning_rate,
+        activation_function,
+        optimizer,
+        batch_size,
+        epochs,
+    )
+    autoencoder.fit(X)
+    latent_representation = autoencoder.get_latent(X)
+    print("Latent Representation Shape:", latent_representation.shape)
 
-autoencoder = AutoEncoder(
-    input_size,
-    reduced_dim_number,
-    hidden_layers,
-    neurons_per_layer,
-    learning_rate,
-    activation_function,
-    optimizer,
-    batch_size,
-    epochs,
-)
-autoencoder.fit(X)
-latent_representation = autoencoder.get_latent(X)
-print("Latent Representation Shape:", latent_representation.shape)
+    knn = kNN(k=43, distance_metric="manhattan")
+        
+    knn.split_data(latent_representation, y, train_ratio=0.8, val_ratio=0.1)
 
-knn = kNN(k=43, distance_metric="manhattan")
-    
-knn.split_data(latent_representation, y, train_ratio=0.8, val_ratio=0.1)
+    predictions, accuracy = knn.predict(is_test=True)
 
-predictions, accuracy = knn.predict(is_test=True)
+    print("Own KNN Class:")
+    # for i in range(40):
+    #     print(f"Predicted: {predictions[i]}, Actual: {knn.y_test[i]}")
+    knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
+    knn_metric.compute_metrics()
 
-knn_metric = Metrics(knn.y_test, predictions, df["track_genre"].unique())
-knn_metric.compute_metrics()
 
+
+    def spotify(y):
+        y = custom_one_hot(y)
+        x_train, x_test, y_train, y_test = train_test_split(latent_representation, y, test_size=0.2, random_state=42)
+        x_train, x_val, y_train, y_val = train_test_split(x_train, y_train, test_size=0.2, random_state=42)
+
+        model = MLP(    
+            input_size=x_train.shape[1],
+            output_size=y_train.shape[1],
+            hidden_layers=2,
+            neurons_per_layer=[48, 16],
+            learning_rate=0.1,
+            activation_function="sigmoid",
+            optimizer="mini-batch",
+            batch_size=32,
+            epochs=100,
+        )
+        model.fit(x_train, y_train, x_val, y_val)
+        # model.fit(x_train, y_train)
+
+        y_pred = model.predict(x_test)
+        y_test_int = np.argmax(y_test, axis=1)
+        # accuracy = accuracy_score(y_test_int, y_pred)
+        # print(f"Accuracy: {accuracy}")
+        print("MLP Class:")
+        metrics = Metrics(y_test_int, y_pred, np.unique(y_test_int))
+        metrics.compute_metrics()
+
+    if run_mlp:
+        spotify(y)
+
+# reduce_dataset()

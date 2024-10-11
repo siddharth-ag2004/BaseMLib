@@ -1,5 +1,66 @@
-# Observations
+# Assignment 2
+# 2022101062
+# Siddharth Agarwal
+
+# Report
+
+## 2.1 Observations
 Data is missing sum rows with Id multiples of 11
+
+
+## 2.3
+
+| Metric          | Value      |
+|-----------------|------------|
+| Accuracy        | 0.62882096069869 |
+| Micro Precision | 0.62882096069869 |
+| Micro Recall    | 0.62882096069869 |
+| Macro Precision | 0.3089460784313725 |
+| Macro Recall    | 0.2946267563520724 |
+| F1 Micro        | 0.62882096069869 |
+| F1 Macro        | 0.30161655969353407 |
+
+### Parameters
+
+- Learning Rate: 0.1
+- Hidden Layers: 2
+- Neurons per Layer: [48, 16]
+- Activation Function: Sigmoid
+- Optimizer: Mini-batch
+- Batch Size: 128
+- Epochs: 500
+
+
+
+## 2.4
+
+| Metric          | Value      |
+|-----------------|------------|
+| Accuracy        | 0.6157205240174672 |
+| Micro Precision | 0.6157205240174672 |
+| Micro Recall    | 0.6157205240174672 |
+| Macro Precision | 0.348466819221968  |
+| Macro Recall    | 0.3400641025641026 |
+| F1 Micro        | 0.6157205240174672 |
+| F1 Macro        | 0.3442141882159497 |
+
+
+## 2.5
+
+## 2.6
+
+| Metric          | Value      |
+|-----------------|------------|
+| Exact Match Accuracy | 0.015 |
+| Accuracy        | 0.66875 |
+| Micro Precision | 0.48148148148148145 |
+| Micro Recall    | 0.07400379506641366 |
+| Micro F1 Score  | 0.12828947368421054 |
+| Macro Precision | 0.5365613540647869 |
+| Macro Recall    | 0.07208163136796722 |
+| Macro F1 Score  | 0.12021449980584979 |
+| Hamming Loss    | 0.33125 |
+
 
 
 # Resources

@@ -189,49 +189,49 @@ def custom_one_hot(y):
         one_hot_encoded[i, unique_classes == label] = 1
     return one_hot_encoded
 
-# df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
-# x = df.drop(columns=["quality", "Id"]).values
-# y = df["quality"].values.reshape(-1, 1)
 
-df = pd.read_csv("../../data/external/spotify.csv", engine="pyarrow")
-df = df.drop_duplicates(subset="track_name", keep="first")
-#  df = df.drop_duplicates(subset="track_name", keep="first")
+df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
+x = df.drop(columns=["quality", "Id"]).values
+y = df["quality"].values.reshape(-1, 1)
 
-for col in [
-    "duration_ms",
-    "popularity",
-    "tempo",
-    "loudness",
-    "key",
-    "time_signature",
-]:
-    df[col] = (df[col] - df[col].min()) / (df[col].max() - df[col].min())
+# df = pd.read_csv("../../data/external/spotify.csv", engine="pyarrow")
+# df = df.drop_duplicates(subset="track_name", keep="first")
+# #  df = df.drop_duplicates(subset="track_name", keep="first")
 
-numerical_features = [
-    "popularity",
-    "loudness",
-    "speechiness",
-    "acousticness",
-    "instrumentalness",
-    "liveness",
-    "valence",
-    "energy",
-    "danceability",
-    "duration_ms",
-    "tempo",
-    # "time_signature",
-    # "key",
-    # "mode"
-]
+# for col in [
+#     "duration_ms",
+#     "popularity",
+#     "tempo",
+#     "loudness",
+#     "key",
+#     "time_signature",
+# ]:
+#     df[col] = (df[col] - df[col].min()) / (df[col].max() - df[col].min())
 
-x = np.column_stack([df[feature].values for feature in numerical_features])
-y = df["track_genre"].values
+# numerical_features = [
+#     "popularity",
+#     "loudness",
+#     "speechiness",
+#     "acousticness",
+#     "instrumentalness",
+#     "liveness",
+#     "valence",
+#     "energy",
+#     "danceability",
+#     "duration_ms",
+#     "tempo",
+#     # "time_signature",
+#     # "key",
+#     # "mode"
+# ]
+
+# x = np.column_stack([df[feature].values for feature in numerical_features])
+# y = df["track_genre"].values
 
 
 y_one_hot = custom_one_hot(y)
-x_train, x_test, y_train, y_test = train_test_split(x, y_one_hot, test_size=0.2, random_state=42)
-x_train, x_val, y_train, y_val = train_test_split(x_train, y_train, test_size=0.2, random_state=42)
-
+x_train, x_test, y_train, y_test = train_test_split(x, y_one_hot, test_size=0.2, random_state=43)
+x_train, x_val, y_train, y_val = train_test_split(x_train, y_train, test_size=0.2, random_state=43)
 scaler = StandardScaler()
 x_train = scaler.fit_transform(x_train)
 x_test = scaler.transform(x_test)
@@ -271,16 +271,16 @@ def sweep():
         model.fit(x_train, y_train, x_val=x_val, y_val=y_val)
     wandb.agent(sweep_id, function=sweep_train)
 
-def normal():
+def normal_classification():
     model = MLP(    
         input_size=x_train.shape[1],
         output_size=y_train.shape[1],
         hidden_layers=2,
-        neurons_per_layer=[64, 64],
-        learning_rate=0.01,
+        neurons_per_layer=[48, 16],
+        learning_rate=0.1,
         activation_function="sigmoid",
         optimizer="mini-batch",
-        batch_size=32,
+        batch_size=128,
         epochs=2000
     )
     model.fit(x_train, y_train, x_val, y_val)
@@ -288,9 +288,11 @@ def normal():
 
     y_pred = model.predict(x_test)
     y_test_int = np.argmax(y_test, axis=1)
-    accuracy = accuracy_score(y_test_int, y_pred)
-    print(f"Accuracy: {accuracy}")
+    # accuracy = accuracy_score(y_test_int, y_pred)
+    # print(f"Accuracy: {accuracy}")
+    metrics = Metrics(y_test_int, y_pred, np.unique(y_test_int))
+    metrics.compute_metrics()
 
 
-normal()
+# normal_classification()
 # sweep()

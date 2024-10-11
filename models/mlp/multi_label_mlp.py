@@ -4,7 +4,11 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.preprocessing import MultiLabelBinarizer
 from sklearn.metrics import log_loss
-# import wandb
+import sys
+
+sys.path.append("../../")
+
+from performance_measures.knn_metrics import Metrics
 
 class MLP_MultiLabel:
     def __init__(
@@ -180,67 +184,117 @@ class MLP_MultiLabel:
         activations = self.forward_propagation(x)
         return (activations[-1] > 0.5).astype(int)
 
-df = pd.read_csv("../../data/advertisement.csv")
+def run_multi_label():
 
-print("Columns in the DataFrame:", df.columns)
-print(df.columns)   
+    df = pd.read_csv("../../data/advertisement.csv")
 
-X = df.drop(columns=['labels'])
-y = df['labels'].str.split(' ')
+    print("Columns in the DataFrame:", df.columns)
+    print(df.columns)   
 
-X = pd.get_dummies(X)
+    X = df.drop(columns=['labels'])
+    y = df['labels'].str.split(' ')
 
-mlb = MultiLabelBinarizer()
-y = mlb.fit_transform(y)
+    X = pd.get_dummies(X)
 
-X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.2, random_state=42)
-# X_train = X
-# y_train = y
-# X_val = X
-# y_val = y
+    mlb = MultiLabelBinarizer()
+    y = mlb.fit_transform(y)
 
-scaler = StandardScaler()
-X_train = scaler.fit_transform(X_train)
-X_val = scaler.transform(X_val)
-print("X_train shape:", X_train.shape)
-print("y_train shape:", y_train.shape)
-input_size = X_train.shape[1]  
-output_size = y_train.shape[1]  
-hidden_layers = 4  
-neurons_per_layer = [64, 64, 64, 64] 
-learning_rate = 0.001 
-activation_function = "sigmoid" 
-optimizer = "SGD" 
-batch_size = 32  
-epochs = 100
+    X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.2, random_state=42)
+    # X_train = X
+    # y_train = y
+    # X_val = X
+    # y_val = y
 
-mlp_model = MLP_MultiLabel(
-    input_size=input_size,
-    output_size=output_size,
-    hidden_layers=hidden_layers,
-    neurons_per_layer=neurons_per_layer,
-    learning_rate=learning_rate,
-    activation_function=activation_function,
-    optimizer=optimizer,
-    batch_size=batch_size,
-    epochs=epochs,
-)
+    scaler = StandardScaler()
+    X_train = scaler.fit_transform(X_train)
+    X_val = scaler.transform(X_val)
+    print("X_train shape:", X_train.shape)
+    print("y_train shape:", y_train.shape)
+    input_size = X_train.shape[1]  
+    output_size = y_train.shape[1]  
+    hidden_layers = 2
+    neurons_per_layer = [48, 16]
+    learning_rate = 0.1 
+    activation_function = "sigmoid" 
+    optimizer = "mini-batch" 
+    batch_size = 128
+    epochs = 100
 
-mlp_model.fit(X_train, y_train, x_val=X_val, y_val=y_val)
+    mlp_model = MLP_MultiLabel(
+        input_size=input_size,
+        output_size=output_size,
+        hidden_layers=hidden_layers,
+        neurons_per_layer=neurons_per_layer,
+        learning_rate=learning_rate,
+        activation_function=activation_function,
+        optimizer=optimizer,
+        batch_size=batch_size,
+        epochs=epochs,
+    )
 
-train_loss, train_acc = mlp_model.evaluate(X_train, y_train)
-val_loss, val_acc = mlp_model.evaluate(X_val, y_val)
+    mlp_model.fit(X_train, y_train, x_val=X_val, y_val=y_val)
 
-print(f"Training Loss: {train_loss}, Training Accuracy: {train_acc}")
-print(f"Validation Loss: {val_loss}, Validation Accuracy: {val_acc}")
+    train_loss, train_acc = mlp_model.evaluate(X_train, y_train)
+    val_loss, val_acc = mlp_model.evaluate(X_val, y_val)
 
-y_pred = mlp_model.predict(X_val)
-# print("Predictions:", y_pred)
+    print(f"Training Loss: {train_loss}, Training Accuracy: {train_acc}")
+    print(f"Validation Loss: {val_loss}, Validation Accuracy: {val_acc}")
 
-predicted_labels = mlb.inverse_transform(y_pred)
-# print("Predicted Labels:", predicted_labels)
+    y_pred = mlp_model.predict(X_val)
+    # print("Predictions:", y_pred)
 
-actual_labels = mlb.inverse_transform(y_val)
-# print("Actual Labels:", actual_labels)
+    predicted_labels = mlb.inverse_transform(y_pred)
+    # print("Predicted Labels:", predicted_labels)
 
-print("Accuracy:", mlp_model.calculate_accuracy(y_val, y_pred))
+    actual_labels = mlb.inverse_transform(y_val)
+    # print("Actual Labels:", actual_labels)
+
+    print("Accuracy:", mlp_model.calculate_accuracy(y_val, y_pred))
+
+    def calculate_tp_fp_fn(y_true, y_pred):
+        tp = np.sum(np.logical_and(y_true == 1, y_pred == 1), axis=0)
+        fp = np.sum(np.logical_and(y_true == 0, y_pred == 1), axis=0)
+        fn = np.sum(np.logical_and(y_true == 1, y_pred == 0), axis=0)
+        return tp, fp, fn
+
+    def calculate_metrics(y_true, y_pred):
+        tp, fp, fn = calculate_tp_fp_fn(y_true, y_pred)
+
+        total_tp = np.sum(tp)
+        total_fp = np.sum(fp)
+        total_fn = np.sum(fn)
+        
+        micro_precision = total_tp / (total_tp + total_fp) if (total_tp + total_fp) != 0 else 0
+        micro_recall = total_tp / (total_tp + total_fn) if (total_tp + total_fn) != 0 else 0
+        micro_f1 = (2 * micro_precision * micro_recall) / (micro_precision + micro_recall) if (micro_precision + micro_recall) != 0 else 0
+
+        precision_per_class = tp / (tp + fp + 1e-8)
+        recall_per_class = tp / (tp + fn + 1e-8)
+        f1_per_class = (2 * precision_per_class * recall_per_class) / (precision_per_class + recall_per_class + 1e-8)
+
+        macro_precision = np.mean(precision_per_class)
+        macro_recall = np.mean(recall_per_class)
+        macro_f1 = np.mean(f1_per_class)
+
+        return micro_precision, micro_recall, micro_f1, macro_precision, macro_recall, macro_f1
+
+    def calculate_hamming_loss(y_true, y_pred):
+        incorrect_labels = np.sum(np.not_equal(y_true, y_pred))
+        total_labels = y_true.shape[0] * y_true.shape[1]
+        return incorrect_labels / total_labels
+
+    y_pred = mlp_model.predict(X_val)
+
+    micro_precision, micro_recall, micro_f1, macro_precision, macro_recall, macro_f1 = calculate_metrics(y_val, y_pred)
+
+    hamming_loss_value = calculate_hamming_loss(y_val, y_pred)
+
+    print(f"Micro Precision: {micro_precision}")
+    print(f"Micro Recall: {micro_recall}")
+    print(f"Micro F1 Score: {micro_f1}")
+    print(f"Macro Precision: {macro_precision}")
+    print(f"Macro Recall: {macro_recall}")
+    print(f"Macro F1 Score: {macro_f1}")
+    print(f"Hamming Loss: {hamming_loss_value}")
+
+# run_multi_label()

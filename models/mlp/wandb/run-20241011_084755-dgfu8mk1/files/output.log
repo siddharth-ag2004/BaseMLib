@@ -1,0 +1,79 @@
+Early stopping at epoch 912
+[[ 0.  3.  3.  0.  0.]
+ [ 0. 69. 26.  1.  0.]
+ [ 0. 29. 62.  8.  0.]
+ [ 0.  1. 17.  8.  0.]
+ [ 0.  0.  2.  0.  0.]]
+AAAA: TOTAL CORRECT: 139.0, LEN: 229
+Accuracy: 0.6069868995633187
+Micro Precision: 0.6069868995633187
+Micro Recall: 0.6069868995633187
+Macro Precision: 0.3421390374331551
+Macro Recall: 0.3305409867909868
+F1 Micro: 0.6069868995633187
+F1 Macro: 0.336240027889369
+Latent Representation Shape: (73608, 9)
+58886 7360 7362
+Accuracy: 0.24979625101874492
+Own KNN Class:
+Predicted: acoustic, Actual: psych-rock
+Predicted: indian, Actual: pop
+Predicted: rock-n-roll, Actual: rock-n-roll
+Predicted: heavy-metal, Actual: groove
+Predicted: forro, Actual: alt-rock
+Predicted: alt-rock, Actual: punk
+Predicted: disco, Actual: swedish
+Predicted: tango, Actual: psych-rock
+Predicted: mpb, Actual: mpb
+Predicted: power-pop, Actual: industrial
+Predicted: country, Actual: mpb
+Predicted: trip-hop, Actual: chill
+Predicted: salsa, Actual: samba
+Predicted: rock-n-roll, Actual: samba
+Predicted: mandopop, Actual: british
+Predicted: alt-rock, Actual: goth
+Predicted: bluegrass, Actual: punk
+Predicted: latin, Actual: alt-rock
+Predicted: heavy-metal, Actual: black-metal
+Predicted: acoustic, Actual: german
+Predicted: study, Actual: study
+Predicted: r-n-b, Actual: r-n-b
+Predicted: french, Actual: french
+Predicted: alt-rock, Actual: emo
+Predicted: chill, Actual: cantopop
+Predicted: spanish, Actual: mandopop
+Predicted: sad, Actual: trip-hop
+Predicted: pop-film, Actual: indian
+Predicted: party, Actual: disco
+Predicted: j-dance, Actual: afrobeat
+Predicted: pop-film, Actual: indie-pop
+Predicted: forro, Actual: samba
+Predicted: heavy-metal, Actual: j-idol
+Predicted: forro, Actual: electronic
+Predicted: cantopop, Actual: pop-film
+Predicted: honky-tonk, Actual: kids
+Predicted: hardstyle, Actual: j-dance
+Predicted: heavy-metal, Actual: hard-rock
+Predicted: piano, Actual: ambient
+Predicted: deep-house, Actual: edm
+[[22.  0.  3. ...  0.  1.  1.]
+ [ 2. 24.  1. ...  1.  2.  0.]
+ [ 0.  1. 10. ...  0.  0.  1.]
+ ...
+ [ 2.  3.  0. ...  2.  0.  2.]
+ [ 2.  0.  0. ...  1.  8.  2.]
+ [ 6.  0.  0. ...  0.  0. 27.]]
+AAAA: TOTAL CORRECT: 1839.0, LEN: 7362
+Accuracy: 0.24979625101874492
+Micro Precision: 0.24979625101874492
+Micro Recall: 0.24979625101874492
+Macro Precision: 0.20376201018115664
+Macro Recall: 0.20793896817823365
+F1 Micro: 0.24979625101874492
+F1 Macro: 0.20582930028408108
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 156, in <module>
+    normal()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 135, in normal
+    output_size=y_train.shape[1],
+IndexError: tuple index out of range

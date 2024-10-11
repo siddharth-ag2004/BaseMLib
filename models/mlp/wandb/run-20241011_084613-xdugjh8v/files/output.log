@@ -1,0 +1,39 @@
+Early stopping at epoch 949
+[[ 0.  3.  3.  0.  0.]
+ [ 0. 68. 27.  1.  0.]
+ [ 0. 25. 64. 10.  0.]
+ [ 0.  0. 17.  9.  0.]
+ [ 0.  0.  2.  0.  0.]]
+AAAA: TOTAL CORRECT: 141.0, LEN: 229
+Accuracy: 0.6157205240174672
+Micro Precision: 0.6157205240174672
+Micro Recall: 0.6157205240174672
+Macro Precision: 0.3449410029498525
+Macro Recall: 0.34019036519036516
+F1 Micro: 0.6157205240174672
+F1 Macro: 0.34254921382792514
+Latent Representation Shape: (73608, 9)
+58886 7360 7362
+Accuracy: 0.2421896223852214
+Own KNN Class:
+[[19.  0.  0. ...  0.  2.  0.]
+ [ 1. 16.  0. ...  1.  1.  0.]
+ [ 1.  0.  7. ...  0.  2.  0.]
+ ...
+ [ 0.  2.  1. ...  2.  0.  1.]
+ [ 1.  0.  1. ...  0. 18.  1.]
+ [ 8.  0.  0. ...  0.  0. 15.]]
+AAAA: TOTAL CORRECT: 1783.0, LEN: 7362
+Accuracy: 0.2421896223852214
+Micro Precision: 0.2421896223852214
+Micro Recall: 0.2421896223852214
+Macro Precision: 0.18909676900634464
+Macro Recall: 0.20455728557536867
+F1 Micro: 0.2421896223852214
+F1 Macro: 0.19652342623581984
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 153, in <module>
+    normal()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/autoencoder.py", line 132, in normal
+    output_size=y_train.shape[1],
+IndexError: tuple index out of range

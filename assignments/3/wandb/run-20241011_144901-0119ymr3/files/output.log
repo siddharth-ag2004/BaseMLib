@@ -1,0 +1,14 @@
+Early stopping at epoch 487
+[[ 0.  3.  3.  0.  0.]
+ [ 0. 68. 27.  1.  0.]
+ [ 0. 25. 65.  9.  0.]
+ [ 0.  1. 17.  8.  0.]
+ [ 0.  0.  1.  1.  0.]]
+AAAA: TOTAL CORRECT: 141.0, LEN: 229
+Accuracy: 0.6157205240174672
+Micro Precision: 0.6157205240174672
+Micro Recall: 0.6157205240174672
+Macro Precision: 0.3394609596704104
+Macro Recall: 0.33451825951825953
+F1 Micro: 0.6157205240174672
+F1 Macro: 0.33697148567886503

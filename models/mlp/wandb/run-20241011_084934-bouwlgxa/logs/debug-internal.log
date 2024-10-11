@@ -1,0 +1,13 @@
+{"time":"2024-10-11T08:49:34.713016+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T08:49:34.713072+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_084934-bouwlgxa/logs/debug-core.log"}
+{"time":"2024-10-11T08:49:34.716335+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T08:49:34.724308+05:30","level":"INFO","msg":"created new stream","id":"bouwlgxa"}
+{"time":"2024-10-11T08:49:34.724333+05:30","level":"INFO","msg":"stream: started","id":"bouwlgxa"}
+{"time":"2024-10-11T08:49:34.724338+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bouwlgxa"}}
+{"time":"2024-10-11T08:49:34.724345+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bouwlgxa"}}
+{"time":"2024-10-11T08:49:34.724354+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"bouwlgxa"}}
+{"time":"2024-10-11T08:49:35.135937+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T08:49:35.136824+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T08:49:45.557248+05:30","level":"INFO","msg":"stream: closing","id":"bouwlgxa"}
+{"time":"2024-10-11T08:49:45.559026+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T08:49:45.559068+05:30","level":"INFO","msg":"Stopped system monitor"}
