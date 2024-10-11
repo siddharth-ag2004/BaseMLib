@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:56:55.677864+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:56:55.677903+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_205655-0vgighsa/logs/debug-core.log"}
+{"time":"2024-10-11T20:56:55.678126+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:56:55.683742+05:30","level":"INFO","msg":"created new stream","id":"0vgighsa"}
+{"time":"2024-10-11T20:56:55.683779+05:30","level":"INFO","msg":"stream: started","id":"0vgighsa"}
+{"time":"2024-10-11T20:56:55.683786+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"0vgighsa"}}
+{"time":"2024-10-11T20:56:55.683815+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"0vgighsa"}}
+{"time":"2024-10-11T20:56:55.6838+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"0vgighsa"}}
+{"time":"2024-10-11T20:56:56.053631+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:56:56.054204+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:56:57.521153+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:56:57.521186+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:56:58.642829+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:56:59.990532+05:30","level":"INFO","msg":"stream: closing","id":"0vgighsa"}
+{"time":"2024-10-11T20:56:59.990572+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"0vgighsa"}}
+{"time":"2024-10-11T20:56:59.990602+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"0vgighsa"}}
+{"time":"2024-10-11T20:56:59.990593+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"0vgighsa"}}
+{"time":"2024-10-11T20:56:59.990746+05:30","level":"INFO","msg":"stream: closed","id":"0vgighsa"}

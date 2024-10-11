@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:40:46.99557+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:40:46.995605+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_204046-lfnxggdk/logs/debug-core.log"}
+{"time":"2024-10-11T20:40:46.995875+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:40:47.001046+05:30","level":"INFO","msg":"created new stream","id":"lfnxggdk"}
+{"time":"2024-10-11T20:40:47.00108+05:30","level":"INFO","msg":"stream: started","id":"lfnxggdk"}
+{"time":"2024-10-11T20:40:47.001078+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lfnxggdk"}}
+{"time":"2024-10-11T20:40:47.001085+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lfnxggdk"}}
+{"time":"2024-10-11T20:40:47.001129+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"lfnxggdk"}}
+{"time":"2024-10-11T20:40:47.334671+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:40:47.335125+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:40:47.41264+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:40:47.412709+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:40:49.200752+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:40:50.639131+05:30","level":"INFO","msg":"stream: closing","id":"lfnxggdk"}
+{"time":"2024-10-11T20:40:50.639213+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lfnxggdk"}}
+{"time":"2024-10-11T20:40:50.639243+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lfnxggdk"}}
+{"time":"2024-10-11T20:40:50.6393+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"lfnxggdk"}}
+{"time":"2024-10-11T20:40:50.639374+05:30","level":"INFO","msg":"stream: closed","id":"lfnxggdk"}

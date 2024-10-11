@@ -9,7 +9,7 @@ import sys
 sys.path.append("../../")
 from models.mlp.mlp import MLP, normal_classification, sweep
 from models.mlp.multi_label_mlp import MLP_MultiLabel, run_multi_label
-from models.mlp.regression import MLP_regression
+from models.mlp.regression import MLP_regression, normal,logistic_regression
 from models.knn.knn_vectorise import kNN
 from performance_measures.knn_metrics import Metrics
 from models.mlp.autoencoder import AutoEncoder, reduce_dataset
@@ -83,6 +83,8 @@ print("Enter 4 for MLP regression")
 print("Enter 5 for logistic regression")
 print("Enter 6 for Autoencoder and KNN on spotify data")
 print("Enter 7 for Autoencoder and MLP classification on spotify data")
+print("Enter 8 for sweep in mlp classification")
+print("Enter 9 for sweep in mlp regression")
 
 choice = int(input())
 
@@ -94,7 +96,15 @@ elif choice == 2:
     run_multi_label()
 elif choice == 3:
     preprocess(2)
+elif choice == 4:
+    normal()
+elif choice == 5:
+    logistic_regression()
 elif choice == 6:
     reduce_dataset()
 elif choice == 7:
     reduce_dataset(run_mlp=True)
+elif choice == 8:
+    sweep()
+elif choice == 9:
+    normal(is_sweep=True)

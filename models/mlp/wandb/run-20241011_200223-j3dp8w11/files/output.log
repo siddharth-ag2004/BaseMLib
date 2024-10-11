@@ -1,0 +1,7 @@
+Mean Squared Error: 18.036775049523232
+Mean Absolute Error: 2.832150744786049
+Root Mean Squared Error: 4.246972456883048
+R-squared: 0.7540454852834869
+Create sweep with ID: kjraejgx
+Sweep URL: https://wandb.ai/s1d-iiit-hyderabad/mlp_regression/sweeps/kjraejgx
+[34m[1mwandb[0m: [33mWARNING[0m Calling wandb.login() after wandb.init() has no effect.

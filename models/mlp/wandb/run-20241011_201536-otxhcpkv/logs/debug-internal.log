@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:15:36.752822+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:15:36.752886+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_201536-otxhcpkv/logs/debug-core.log"}
+{"time":"2024-10-11T20:15:36.753628+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:15:36.761432+05:30","level":"INFO","msg":"created new stream","id":"otxhcpkv"}
+{"time":"2024-10-11T20:15:36.76152+05:30","level":"INFO","msg":"stream: started","id":"otxhcpkv"}
+{"time":"2024-10-11T20:15:36.761559+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"otxhcpkv"}}
+{"time":"2024-10-11T20:15:36.761534+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"otxhcpkv"}}
+{"time":"2024-10-11T20:15:36.761521+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"otxhcpkv"}}
+{"time":"2024-10-11T20:15:37.150451+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:15:37.151265+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:15:37.226263+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:15:37.226302+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:15:39.030257+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:15:40.468264+05:30","level":"INFO","msg":"stream: closing","id":"otxhcpkv"}
+{"time":"2024-10-11T20:15:40.468294+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"otxhcpkv"}}
+{"time":"2024-10-11T20:15:40.468318+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"otxhcpkv"}}
+{"time":"2024-10-11T20:15:40.468323+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"otxhcpkv"}}
+{"time":"2024-10-11T20:15:40.468457+05:30","level":"INFO","msg":"stream: closed","id":"otxhcpkv"}

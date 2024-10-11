@@ -1,0 +1,19 @@
+{"time":"2024-10-11T20:07:21.720755+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:07:21.720786+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_200721-fh2k1v8t/logs/debug-core.log"}
+{"time":"2024-10-11T20:07:21.720995+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:07:21.724399+05:30","level":"INFO","msg":"created new stream","id":"fh2k1v8t"}
+{"time":"2024-10-11T20:07:21.724424+05:30","level":"INFO","msg":"stream: started","id":"fh2k1v8t"}
+{"time":"2024-10-11T20:07:21.724451+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"fh2k1v8t"}}
+{"time":"2024-10-11T20:07:21.724433+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"fh2k1v8t"}}
+{"time":"2024-10-11T20:07:21.724476+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"fh2k1v8t"}}
+{"time":"2024-10-11T20:07:22.07729+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:07:22.077651+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:07:22.716999+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:07:22.717019+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:07:24.660387+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:07:25.855522+05:30","level":"INFO","msg":"stream: closing","id":"fh2k1v8t"}
+{"time":"2024-10-11T20:07:25.855578+05:30","level":"ERROR","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2024-10-11T20:07:25.85563+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"fh2k1v8t"}}
+{"time":"2024-10-11T20:07:25.855597+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"fh2k1v8t"}}
+{"time":"2024-10-11T20:07:25.856877+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"fh2k1v8t"}}
+{"time":"2024-10-11T20:07:25.85691+05:30","level":"INFO","msg":"stream: closed","id":"fh2k1v8t"}

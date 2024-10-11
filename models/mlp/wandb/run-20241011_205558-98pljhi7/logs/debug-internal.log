@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:55:58.286301+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:55:58.286361+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_205558-98pljhi7/logs/debug-core.log"}
+{"time":"2024-10-11T20:55:58.294605+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:55:58.304189+05:30","level":"INFO","msg":"created new stream","id":"98pljhi7"}
+{"time":"2024-10-11T20:55:58.304235+05:30","level":"INFO","msg":"stream: started","id":"98pljhi7"}
+{"time":"2024-10-11T20:55:58.304242+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"98pljhi7"}}
+{"time":"2024-10-11T20:55:58.304367+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"98pljhi7"}}
+{"time":"2024-10-11T20:55:58.304286+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"98pljhi7"}}
+{"time":"2024-10-11T20:55:58.696422+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:55:58.697337+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:55:58.778749+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:55:58.778791+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:56:00.571301+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:56:01.91974+05:30","level":"INFO","msg":"stream: closing","id":"98pljhi7"}
+{"time":"2024-10-11T20:56:01.919771+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"98pljhi7"}}
+{"time":"2024-10-11T20:56:01.919795+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"98pljhi7"}}
+{"time":"2024-10-11T20:56:01.919788+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"98pljhi7"}}
+{"time":"2024-10-11T20:56:01.919922+05:30","level":"INFO","msg":"stream: closed","id":"98pljhi7"}

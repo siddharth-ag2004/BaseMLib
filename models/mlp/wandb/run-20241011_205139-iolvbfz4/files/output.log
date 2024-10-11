@@ -1,0 +1,3 @@
+/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py:142: RuntimeWarning: invalid value encountered in multiply
+  del_cost = np.dot(del_cost, self.weights[layer].T) * self.derivative(activations[layer])
+Early stopping at epoch 118

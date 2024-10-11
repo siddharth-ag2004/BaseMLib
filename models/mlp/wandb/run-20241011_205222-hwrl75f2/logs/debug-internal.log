@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:52:22.105558+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:52:22.105798+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_205222-hwrl75f2/logs/debug-core.log"}
+{"time":"2024-10-11T20:52:22.105954+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:52:22.112121+05:30","level":"INFO","msg":"created new stream","id":"hwrl75f2"}
+{"time":"2024-10-11T20:52:22.112226+05:30","level":"INFO","msg":"stream: started","id":"hwrl75f2"}
+{"time":"2024-10-11T20:52:22.112221+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hwrl75f2"}}
+{"time":"2024-10-11T20:52:22.112277+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hwrl75f2"}}
+{"time":"2024-10-11T20:52:22.11223+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hwrl75f2"}}
+{"time":"2024-10-11T20:52:22.480725+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:52:22.481342+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:52:23.123471+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:52:23.12354+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:52:24.288626+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:52:25.663563+05:30","level":"INFO","msg":"stream: closing","id":"hwrl75f2"}
+{"time":"2024-10-11T20:52:25.663595+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hwrl75f2"}}
+{"time":"2024-10-11T20:52:25.663625+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hwrl75f2"}}
+{"time":"2024-10-11T20:52:25.663633+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hwrl75f2"}}
+{"time":"2024-10-11T20:52:25.664188+05:30","level":"INFO","msg":"stream: closed","id":"hwrl75f2"}

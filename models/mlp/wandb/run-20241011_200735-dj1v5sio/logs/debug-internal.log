@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:07:35.634122+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:07:35.634169+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_200735-dj1v5sio/logs/debug-core.log"}
+{"time":"2024-10-11T20:07:35.636005+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:07:35.642699+05:30","level":"INFO","msg":"created new stream","id":"dj1v5sio"}
+{"time":"2024-10-11T20:07:35.642783+05:30","level":"INFO","msg":"stream: started","id":"dj1v5sio"}
+{"time":"2024-10-11T20:07:35.6428+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"dj1v5sio"}}
+{"time":"2024-10-11T20:07:35.642792+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"dj1v5sio"}}
+{"time":"2024-10-11T20:07:35.642815+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"dj1v5sio"}}
+{"time":"2024-10-11T20:07:36.108534+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:07:36.109182+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:07:36.347575+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:07:36.34762+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:07:38.83141+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:07:40.196448+05:30","level":"INFO","msg":"stream: closing","id":"dj1v5sio"}
+{"time":"2024-10-11T20:07:40.196528+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"dj1v5sio"}}
+{"time":"2024-10-11T20:07:40.19656+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"dj1v5sio"}}
+{"time":"2024-10-11T20:07:40.196571+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"dj1v5sio"}}
+{"time":"2024-10-11T20:07:40.196692+05:30","level":"INFO","msg":"stream: closed","id":"dj1v5sio"}

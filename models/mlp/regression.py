@@ -5,6 +5,11 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.impute import SimpleImputer
 import matplotlib.pyplot as plt
 import wandb
+import sys
+
+sys.path.append("../../")
+# from models.mlp.mlp import MLP
+
 
 class MLP_regression:
     def __init__(
@@ -182,19 +187,20 @@ class MLP_regression:
             if x_val is not None and y_val is not None:
                 val_loss = self.evaluate(x_val, y_val)
                 val_losses.append(val_loss)
-                wandb.log({"Epoch": epoch+1, "Train Loss": train_loss, "Validation Loss": val_loss})
-                # if val_loss < self.best_val_loss - self.min_delta:
-                #     self.best_val_loss = val_loss
-                #     self.no_improvement_count = 0
-                # else:
-                #     self.no_improvement_count += 1
+                if(val_loss < 1e5):
+                    wandb.log({"Epoch": epoch+1, "Train Loss": train_loss, "val_loss": val_loss})
+                if val_loss < self.best_val_loss - self.min_delta:
+                    self.best_val_loss = val_loss
+                    self.no_improvement_count = 0
+                else:
+                    self.no_improvement_count += 1
 
-                # if self.no_improvement_count >= self.patience:
-                #     print(f"Early stopping at epoch {epoch + 1}")
-                #     self.early_stop = True
-                #     break
-
-        return train_losses, val_losses
+                if self.no_improvement_count >= self.patience:
+                    print(f"Early stopping at epoch {epoch + 1}")
+                    self.early_stop = True
+                    break
+        if self.logistic_regression == True:
+            return train_losses, val_losses
 
     def get_activations(self, x):
         return self.forward_propagation(x)
@@ -239,7 +245,7 @@ def logistic_regression():
         activation_function="relu",
         optimizer="mini-batch",
         batch_size=32,
-        epochs=400,
+        epochs=500,
         loss_function="mse",
         logistic_regression=True
     )
@@ -289,9 +295,20 @@ def logistic_regression():
     print(f"BCE Accuracy: {bce_accuracy}")
 
 
+# wandb.login() 
+sweep_config = {
+    "method": "grid",
+    "metric": {"name": "val_loss", "goal": "minimize"},
+    "parameters": {
+        "learning_rate": {"values": [0.01, 0.1]},
+        "activation_function": {"values": ["sigmoid","relu", "tanh"]},
+        "optimizer": {"values": ["batch", "mini-batch", "SGD"]},
+        "neurons_per_layer": {"values": [[48, 16], [64, 32]]},
+        "batch_size": {"values": [32, 128]},
+    }
+}
 
-
-def normal():
+def normal(is_sweep=False):
 
     df = pd.read_csv("../../data/HousingData.csv")
     df = handle_missing_data(df)
@@ -306,28 +323,62 @@ def normal():
     x_train = scaler.fit_transform(x_train)
     x_test = scaler.transform(x_test)
     x_val = scaler.transform(x_val)
+    if is_sweep == False:
+        # wandb.init(project="mlp_regression", name="MLP_training_run")
+        mlp = MLP_regression(
+            input_size=x_train.shape[1],
+            output_size=1, 
+            hidden_layers=2,
+            neurons_per_layer=[48, 16],
+            learning_rate=0.1,
+            activation_function="sigmoid", 
+            optimizer="mini-batch", 
+            batch_size=32, 
+            epochs=1000,
+        )
 
-    mlp = MLP_regression(
-        input_size=x_train.shape[1],
-        output_size=1, 
-        hidden_layers=2,
-        neurons_per_layer=[48, 16],
-        learning_rate=0.1,
-        activation_function="sigmoid", 
-        optimizer="mini-batch", 
-        batch_size=32, 
-        epochs=1000,
-    )
+        mlp.fit(x_train, y_train, x_val, y_val)
 
-    mlp.fit(x_train, y_train, x_val, y_val)
+        y_pred = mlp.predict(x_test)
 
-    y_pred = mlp.predict(x_test)
+        mse = np.mean((y_test - y_pred) ** 2)
+        print(f"Mean Squared Error: {mse}")
 
-    mse = np.mean((y_test - y_pred) ** 2)
-    print(f"Mean Squared Error: {mse}")
+        mae = np.mean(np.abs(y_test - y_pred))
+        print(f"Mean Absolute Error: {mae}")
 
-    mae = np.mean(np.abs(y_test - y_pred))
-    print(f"Mean Absolute Error: {mae}")
+        rmse = np.sqrt(mse)
+        print(f"Root Mean Squared Error: {rmse}")
+
+        ss_res = np.sum((y_test - y_pred) ** 2)
+        ss_tot = np.sum((y_test - np.mean(y_test)) ** 2)
+        r2 = 1 - (ss_res / ss_tot)
+        print(f"R-squared: {r2}")
+
+    if is_sweep:
+        def sweep():
+            sweep_id = wandb.sweep(sweep_config, project="mlp_regression")
+
+            def sweep_train(config=None):
+                with wandb.init(config=config):
+                    config = wandb.config
+                    mlp = MLP_regression(
+                        input_size=x_train.shape[1],
+                        output_size=1, 
+                        hidden_layers=2,
+                        neurons_per_layer=config.neurons_per_layer,
+                        learning_rate=config.learning_rate,
+                        activation_function=config.activation_function, 
+                        optimizer=config.optimizer, 
+                        batch_size=config.batch_size, 
+                        epochs=400,
+
+                    )
+                mlp.fit(x_train, y_train, x_val, y_val)
+            wandb.agent(sweep_id, function=sweep_train)
+
+        sweep()
 
 # logistic_regression()
+# normal(is_sweep=True)
 # normal()

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T19:43:58.643608+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T19:43:58.643692+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_194358-yps2epgl/logs/debug-core.log"}
+{"time":"2024-10-11T19:43:58.648479+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T19:43:58.660988+05:30","level":"INFO","msg":"created new stream","id":"yps2epgl"}
+{"time":"2024-10-11T19:43:58.661072+05:30","level":"INFO","msg":"stream: started","id":"yps2epgl"}
+{"time":"2024-10-11T19:43:58.661081+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"yps2epgl"}}
+{"time":"2024-10-11T19:43:58.6611+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"yps2epgl"}}
+{"time":"2024-10-11T19:43:58.661231+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"yps2epgl"}}
+{"time":"2024-10-11T19:43:59.054024+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T19:43:59.079443+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T19:44:00.929704+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T19:44:00.929729+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T19:44:00.929493+05:30","level":"INFO","msg":"stream: closing","id":"yps2epgl"}
+{"time":"2024-10-11T19:44:02.097303+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T19:44:02.460366+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"yps2epgl"}}
+{"time":"2024-10-11T19:44:02.460386+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"yps2epgl"}}
+{"time":"2024-10-11T19:44:02.460382+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"yps2epgl"}}
+{"time":"2024-10-11T19:44:02.460527+05:30","level":"INFO","msg":"stream: closed","id":"yps2epgl"}

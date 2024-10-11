@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:50:08.397337+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:50:08.397381+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_205008-jri2dl08/logs/debug-core.log"}
+{"time":"2024-10-11T20:50:08.397512+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:50:08.403007+05:30","level":"INFO","msg":"created new stream","id":"jri2dl08"}
+{"time":"2024-10-11T20:50:08.403053+05:30","level":"INFO","msg":"stream: started","id":"jri2dl08"}
+{"time":"2024-10-11T20:50:08.40307+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"jri2dl08"}}
+{"time":"2024-10-11T20:50:08.4031+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"jri2dl08"}}
+{"time":"2024-10-11T20:50:08.40306+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"jri2dl08"}}
+{"time":"2024-10-11T20:50:08.743415+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:50:08.743873+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:50:09.462961+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:50:09.463003+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:50:10.648574+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:50:12.526207+05:30","level":"INFO","msg":"stream: closing","id":"jri2dl08"}
+{"time":"2024-10-11T20:50:12.52624+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"jri2dl08"}}
+{"time":"2024-10-11T20:50:12.526269+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"jri2dl08"}}
+{"time":"2024-10-11T20:50:12.526286+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"jri2dl08"}}
+{"time":"2024-10-11T20:50:12.527122+05:30","level":"INFO","msg":"stream: closed","id":"jri2dl08"}

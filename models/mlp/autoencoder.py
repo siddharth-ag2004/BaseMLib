@@ -110,13 +110,14 @@ def reduce_dataset(run_mlp = False):
     autoencoder.fit(X)
     latent_representation = autoencoder.get_latent(X)
     print("Latent Representation Shape:", latent_representation.shape)
+    mse = np.mean((X - autoencoder.autoencoder.predict(X)) ** 2)
+    print(f"Mean Squared Error: {mse}")
 
     knn = kNN(k=43, distance_metric="manhattan")
-        
+
     knn.split_data(latent_representation, y, train_ratio=0.8, val_ratio=0.1)
 
     predictions, accuracy = knn.predict(is_test=True)
-
     print("Own KNN Class:")
     # for i in range(40):
     #     print(f"Predicted: {predictions[i]}, Actual: {knn.y_test[i]}")

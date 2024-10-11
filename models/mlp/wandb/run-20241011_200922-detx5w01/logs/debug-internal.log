@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:09:22.058234+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:09:22.058315+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_200922-detx5w01/logs/debug-core.log"}
+{"time":"2024-10-11T20:09:22.060481+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:09:22.068489+05:30","level":"INFO","msg":"created new stream","id":"detx5w01"}
+{"time":"2024-10-11T20:09:22.068558+05:30","level":"INFO","msg":"stream: started","id":"detx5w01"}
+{"time":"2024-10-11T20:09:22.068567+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"detx5w01"}}
+{"time":"2024-10-11T20:09:22.068556+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"detx5w01"}}
+{"time":"2024-10-11T20:09:22.068712+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"detx5w01"}}
+{"time":"2024-10-11T20:09:22.549977+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:09:22.551026+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:09:22.618164+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:09:22.618206+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:09:25.126641+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:09:26.495709+05:30","level":"INFO","msg":"stream: closing","id":"detx5w01"}
+{"time":"2024-10-11T20:09:26.495746+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"detx5w01"}}
+{"time":"2024-10-11T20:09:26.495782+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"detx5w01"}}
+{"time":"2024-10-11T20:09:26.495773+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"detx5w01"}}
+{"time":"2024-10-11T20:09:26.495946+05:30","level":"INFO","msg":"stream: closed","id":"detx5w01"}

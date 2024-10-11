@@ -118,3 +118,11 @@ if self.no_improvement_count >= self.patience:
         self.early_stop = True
         break
 ```
+
+- ChatGPT generated below code:
+```python
+ss_res = np.sum((y_test - y_pred) ** 2)
+ss_tot = np.sum((y_test - np.mean(y_test)) ** 2)
+r2 = 1 - (ss_res / ss_tot)
+print(f"R-squared: {r2}")
+```

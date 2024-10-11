@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:15:29.551805+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:15:29.551865+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_201529-teb3l4sq/logs/debug-core.log"}
+{"time":"2024-10-11T20:15:29.55201+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:15:29.557712+05:30","level":"INFO","msg":"created new stream","id":"teb3l4sq"}
+{"time":"2024-10-11T20:15:29.557755+05:30","level":"INFO","msg":"stream: started","id":"teb3l4sq"}
+{"time":"2024-10-11T20:15:29.557754+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"teb3l4sq"}}
+{"time":"2024-10-11T20:15:29.557766+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"teb3l4sq"}}
+{"time":"2024-10-11T20:15:29.557787+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"teb3l4sq"}}
+{"time":"2024-10-11T20:15:29.952205+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:15:29.952718+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:15:30.578139+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:15:30.578226+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:15:31.753824+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:15:33.273619+05:30","level":"INFO","msg":"stream: closing","id":"teb3l4sq"}
+{"time":"2024-10-11T20:15:33.273651+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"teb3l4sq"}}
+{"time":"2024-10-11T20:15:33.273689+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"teb3l4sq"}}
+{"time":"2024-10-11T20:15:33.273678+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"teb3l4sq"}}
+{"time":"2024-10-11T20:15:33.273853+05:30","level":"INFO","msg":"stream: closed","id":"teb3l4sq"}

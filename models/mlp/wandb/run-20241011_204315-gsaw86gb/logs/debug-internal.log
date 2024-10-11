@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:43:15.256471+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:43:15.256555+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_204315-gsaw86gb/logs/debug-core.log"}
+{"time":"2024-10-11T20:43:15.258942+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:43:15.268954+05:30","level":"INFO","msg":"created new stream","id":"gsaw86gb"}
+{"time":"2024-10-11T20:43:15.269018+05:30","level":"INFO","msg":"stream: started","id":"gsaw86gb"}
+{"time":"2024-10-11T20:43:15.269034+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"gsaw86gb"}}
+{"time":"2024-10-11T20:43:15.269049+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"gsaw86gb"}}
+{"time":"2024-10-11T20:43:15.269041+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"gsaw86gb"}}
+{"time":"2024-10-11T20:43:15.668477+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:43:15.668949+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:43:15.749016+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:43:15.74905+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:43:17.567929+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:43:18.896671+05:30","level":"INFO","msg":"stream: closing","id":"gsaw86gb"}
+{"time":"2024-10-11T20:43:18.896714+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"gsaw86gb"}}
+{"time":"2024-10-11T20:43:18.896754+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"gsaw86gb"}}
+{"time":"2024-10-11T20:43:18.896744+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"gsaw86gb"}}
+{"time":"2024-10-11T20:43:18.89696+05:30","level":"INFO","msg":"stream: closed","id":"gsaw86gb"}

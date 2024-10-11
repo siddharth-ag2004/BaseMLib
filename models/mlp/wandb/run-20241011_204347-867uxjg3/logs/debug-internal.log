@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:43:47.232678+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:43:47.232762+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_204347-867uxjg3/logs/debug-core.log"}
+{"time":"2024-10-11T20:43:47.235226+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:43:47.24275+05:30","level":"INFO","msg":"created new stream","id":"867uxjg3"}
+{"time":"2024-10-11T20:43:47.242799+05:30","level":"INFO","msg":"stream: started","id":"867uxjg3"}
+{"time":"2024-10-11T20:43:47.242805+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"867uxjg3"}}
+{"time":"2024-10-11T20:43:47.242812+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"867uxjg3"}}
+{"time":"2024-10-11T20:43:47.242849+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"867uxjg3"}}
+{"time":"2024-10-11T20:43:47.778905+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:43:47.78012+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:43:47.865465+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:43:47.8655+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:43:49.671038+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:43:51.018749+05:30","level":"INFO","msg":"stream: closing","id":"867uxjg3"}
+{"time":"2024-10-11T20:43:51.018793+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"867uxjg3"}}
+{"time":"2024-10-11T20:43:51.018832+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"867uxjg3"}}
+{"time":"2024-10-11T20:43:51.018822+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"867uxjg3"}}
+{"time":"2024-10-11T20:43:51.01905+05:30","level":"INFO","msg":"stream: closed","id":"867uxjg3"}

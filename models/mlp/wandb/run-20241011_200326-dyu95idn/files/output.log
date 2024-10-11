@@ -1,0 +1,7 @@
+Mean Squared Error: 21.14878351524777
+Mean Absolute Error: 3.39265553878526
+Root Mean Squared Error: 4.59878065526589
+R-squared: 0.7116092665093778
+Create sweep with ID: ern64pua
+Sweep URL: https://wandb.ai/s1d-iiit-hyderabad/mlp_regression/sweeps/ern64pua
+[34m[1mwandb[0m: [33mWARNING[0m Calling wandb.login() after wandb.init() has no effect.

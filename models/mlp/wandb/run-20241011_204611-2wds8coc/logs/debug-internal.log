@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:46:11.350842+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:46:11.350885+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_204611-2wds8coc/logs/debug-core.log"}
+{"time":"2024-10-11T20:46:11.351026+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:46:11.356846+05:30","level":"INFO","msg":"created new stream","id":"2wds8coc"}
+{"time":"2024-10-11T20:46:11.356893+05:30","level":"INFO","msg":"stream: started","id":"2wds8coc"}
+{"time":"2024-10-11T20:46:11.356908+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"2wds8coc"}}
+{"time":"2024-10-11T20:46:11.356934+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"2wds8coc"}}
+{"time":"2024-10-11T20:46:11.356925+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"2wds8coc"}}
+{"time":"2024-10-11T20:46:11.740931+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:46:11.741568+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:46:12.410873+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:46:12.410949+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:46:13.651655+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:46:15.053922+05:30","level":"INFO","msg":"stream: closing","id":"2wds8coc"}
+{"time":"2024-10-11T20:46:15.053985+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"2wds8coc"}}
+{"time":"2024-10-11T20:46:15.05402+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"2wds8coc"}}
+{"time":"2024-10-11T20:46:15.054034+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"2wds8coc"}}
+{"time":"2024-10-11T20:46:15.054954+05:30","level":"INFO","msg":"stream: closed","id":"2wds8coc"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:16:07.44338+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:16:07.44341+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_201607-kimc4ovr/logs/debug-core.log"}
+{"time":"2024-10-11T20:16:07.443503+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:16:07.446682+05:30","level":"INFO","msg":"created new stream","id":"kimc4ovr"}
+{"time":"2024-10-11T20:16:07.446705+05:30","level":"INFO","msg":"stream: started","id":"kimc4ovr"}
+{"time":"2024-10-11T20:16:07.44673+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"kimc4ovr"}}
+{"time":"2024-10-11T20:16:07.446716+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kimc4ovr"}}
+{"time":"2024-10-11T20:16:07.446729+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"kimc4ovr"}}
+{"time":"2024-10-11T20:16:07.80244+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:16:07.803277+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:16:08.465456+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:16:08.465519+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:16:10.140613+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:16:11.513589+05:30","level":"INFO","msg":"stream: closing","id":"kimc4ovr"}
+{"time":"2024-10-11T20:16:11.513615+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"kimc4ovr"}}
+{"time":"2024-10-11T20:16:11.513646+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"kimc4ovr"}}
+{"time":"2024-10-11T20:16:11.513642+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"kimc4ovr"}}
+{"time":"2024-10-11T20:16:11.513758+05:30","level":"INFO","msg":"stream: closed","id":"kimc4ovr"}

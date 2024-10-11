@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:44:30.320397+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:44:30.320433+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_204430-etuixv2f/logs/debug-core.log"}
+{"time":"2024-10-11T20:44:30.322348+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:44:30.329327+05:30","level":"INFO","msg":"created new stream","id":"etuixv2f"}
+{"time":"2024-10-11T20:44:30.329415+05:30","level":"INFO","msg":"stream: started","id":"etuixv2f"}
+{"time":"2024-10-11T20:44:30.329449+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"etuixv2f"}}
+{"time":"2024-10-11T20:44:30.329481+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"etuixv2f"}}
+{"time":"2024-10-11T20:44:30.329529+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"etuixv2f"}}
+{"time":"2024-10-11T20:44:30.688739+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:44:30.689332+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:44:30.7707+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:44:30.770735+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:44:32.574119+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:44:33.91772+05:30","level":"INFO","msg":"stream: closing","id":"etuixv2f"}
+{"time":"2024-10-11T20:44:33.917752+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"etuixv2f"}}
+{"time":"2024-10-11T20:44:33.917806+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"etuixv2f"}}
+{"time":"2024-10-11T20:44:33.917783+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"etuixv2f"}}
+{"time":"2024-10-11T20:44:33.918189+05:30","level":"INFO","msg":"stream: closed","id":"etuixv2f"}

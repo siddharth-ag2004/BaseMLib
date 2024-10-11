@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:46:22.105868+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:46:22.105912+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_204622-epv071x3/logs/debug-core.log"}
+{"time":"2024-10-11T20:46:22.106089+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:46:22.113147+05:30","level":"INFO","msg":"created new stream","id":"epv071x3"}
+{"time":"2024-10-11T20:46:22.113177+05:30","level":"INFO","msg":"stream: started","id":"epv071x3"}
+{"time":"2024-10-11T20:46:22.113179+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"epv071x3"}}
+{"time":"2024-10-11T20:46:22.11321+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"epv071x3"}}
+{"time":"2024-10-11T20:46:22.113196+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"epv071x3"}}
+{"time":"2024-10-11T20:46:22.478011+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:46:22.478694+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:46:25.74134+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:46:25.741361+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:46:26.942541+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:46:28.316434+05:30","level":"INFO","msg":"stream: closing","id":"epv071x3"}
+{"time":"2024-10-11T20:46:28.316523+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"epv071x3"}}
+{"time":"2024-10-11T20:46:28.316547+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"epv071x3"}}
+{"time":"2024-10-11T20:46:28.316561+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"epv071x3"}}
+{"time":"2024-10-11T20:46:28.317121+05:30","level":"INFO","msg":"stream: closed","id":"epv071x3"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:13:06.796101+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:13:06.796164+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241011_201306-xelma3g9/logs/debug-core.log"}
+{"time":"2024-10-11T20:13:06.798205+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:13:06.80551+05:30","level":"INFO","msg":"created new stream","id":"xelma3g9"}
+{"time":"2024-10-11T20:13:06.805578+05:30","level":"INFO","msg":"stream: started","id":"xelma3g9"}
+{"time":"2024-10-11T20:13:06.805574+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"xelma3g9"}}
+{"time":"2024-10-11T20:13:06.805585+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"xelma3g9"}}
+{"time":"2024-10-11T20:13:06.80564+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"xelma3g9"}}
+{"time":"2024-10-11T20:13:07.369527+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:13:07.370377+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:13:07.43576+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:13:07.435815+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:13:09.150536+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:13:10.540699+05:30","level":"INFO","msg":"stream: closing","id":"xelma3g9"}
+{"time":"2024-10-11T20:13:10.540743+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"xelma3g9"}}
+{"time":"2024-10-11T20:13:10.540772+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"xelma3g9"}}
+{"time":"2024-10-11T20:13:10.540796+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"xelma3g9"}}
+{"time":"2024-10-11T20:13:10.540942+05:30","level":"INFO","msg":"stream: closed","id":"xelma3g9"}
