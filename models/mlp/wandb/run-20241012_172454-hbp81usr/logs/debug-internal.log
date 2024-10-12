@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:24:54.042061+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:24:54.042112+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_172454-hbp81usr/logs/debug-core.log"}
+{"time":"2024-10-12T17:24:54.044717+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:24:54.051575+05:30","level":"INFO","msg":"created new stream","id":"hbp81usr"}
+{"time":"2024-10-12T17:24:54.051638+05:30","level":"INFO","msg":"stream: started","id":"hbp81usr"}
+{"time":"2024-10-12T17:24:54.051748+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hbp81usr"}}
+{"time":"2024-10-12T17:24:54.05163+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hbp81usr"}}
+{"time":"2024-10-12T17:24:54.051642+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hbp81usr"}}
+{"time":"2024-10-12T17:24:54.574624+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:24:54.57564+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:24:54.637642+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:24:54.637687+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:24:57.16795+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:24:58.708847+05:30","level":"INFO","msg":"stream: closing","id":"hbp81usr"}
+{"time":"2024-10-12T17:24:58.708883+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hbp81usr"}}
+{"time":"2024-10-12T17:24:58.708927+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hbp81usr"}}
+{"time":"2024-10-12T17:24:58.708918+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hbp81usr"}}
+{"time":"2024-10-12T17:24:58.709086+05:30","level":"INFO","msg":"stream: closed","id":"hbp81usr"}

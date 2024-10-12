@@ -1,0 +1,1 @@
+{"train_accuracy":0.6757865937072504,"val_loss":1.0776772645610562,"val_accuracy":0.546448087431694,"_timestamp":1.728733601847873e+09,"_runtime":1.327231,"_step":175,"_wandb":{"runtime":1},"train_loss":0.8283449057561003}

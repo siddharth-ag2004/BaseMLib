@@ -1,0 +1,6 @@
+Early stopping at epoch 248
+Mean Squared Error: 16.247082541144707
+Mean Absolute Error: 2.5668649860781794
+Root Mean Squared Error: 4.030766991671028
+R-squared: 0.7784502334261797
+Gradient check passed!

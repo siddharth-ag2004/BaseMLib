@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:11:16.226694+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:11:16.22672+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_171116-6zle2gds/logs/debug-core.log"}
+{"time":"2024-10-12T17:11:16.226814+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:11:16.230977+05:30","level":"INFO","msg":"created new stream","id":"6zle2gds"}
+{"time":"2024-10-12T17:11:16.23101+05:30","level":"INFO","msg":"stream: started","id":"6zle2gds"}
+{"time":"2024-10-12T17:11:16.231012+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"6zle2gds"}}
+{"time":"2024-10-12T17:11:16.231023+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"6zle2gds"}}
+{"time":"2024-10-12T17:11:16.231039+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"6zle2gds"}}
+{"time":"2024-10-12T17:11:16.737766+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:11:16.738321+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:11:17.450793+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:11:17.45087+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:11:18.878776+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:11:20.468162+05:30","level":"INFO","msg":"stream: closing","id":"6zle2gds"}
+{"time":"2024-10-12T17:11:20.468202+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"6zle2gds"}}
+{"time":"2024-10-12T17:11:20.46824+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"6zle2gds"}}
+{"time":"2024-10-12T17:11:20.468251+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"6zle2gds"}}
+{"time":"2024-10-12T17:11:20.468381+05:30","level":"INFO","msg":"stream: closed","id":"6zle2gds"}

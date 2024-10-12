@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:11:34.706837+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:11:34.706886+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_171134-l8ofylth/logs/debug-core.log"}
+{"time":"2024-10-12T17:11:34.707409+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:11:34.713128+05:30","level":"INFO","msg":"created new stream","id":"l8ofylth"}
+{"time":"2024-10-12T17:11:34.71318+05:30","level":"INFO","msg":"stream: started","id":"l8ofylth"}
+{"time":"2024-10-12T17:11:34.713186+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"l8ofylth"}}
+{"time":"2024-10-12T17:11:34.713213+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"l8ofylth"}}
+{"time":"2024-10-12T17:11:34.7132+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"l8ofylth"}}
+{"time":"2024-10-12T17:11:35.240952+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:11:35.241877+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:11:35.301254+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:11:35.301296+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:11:37.257842+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:11:39.009866+05:30","level":"INFO","msg":"stream: closing","id":"l8ofylth"}
+{"time":"2024-10-12T17:11:39.009916+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"l8ofylth"}}
+{"time":"2024-10-12T17:11:39.009973+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"l8ofylth"}}
+{"time":"2024-10-12T17:11:39.00995+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"l8ofylth"}}
+{"time":"2024-10-12T17:11:39.010351+05:30","level":"INFO","msg":"stream: closed","id":"l8ofylth"}

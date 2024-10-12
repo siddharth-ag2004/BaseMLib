@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:13:29.518748+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:13:29.518786+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_171329-1mnfxbhb/logs/debug-core.log"}
+{"time":"2024-10-12T17:13:29.518953+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:13:29.524415+05:30","level":"INFO","msg":"created new stream","id":"1mnfxbhb"}
+{"time":"2024-10-12T17:13:29.524448+05:30","level":"INFO","msg":"stream: started","id":"1mnfxbhb"}
+{"time":"2024-10-12T17:13:29.524451+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"1mnfxbhb"}}
+{"time":"2024-10-12T17:13:29.524482+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"1mnfxbhb"}}
+{"time":"2024-10-12T17:13:29.524457+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"1mnfxbhb"}}
+{"time":"2024-10-12T17:13:30.041185+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:13:30.04176+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:13:31.130858+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:13:31.130875+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:13:32.53695+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:13:34.399663+05:30","level":"INFO","msg":"stream: closing","id":"1mnfxbhb"}
+{"time":"2024-10-12T17:13:34.3997+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"1mnfxbhb"}}
+{"time":"2024-10-12T17:13:34.39974+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"1mnfxbhb"}}
+{"time":"2024-10-12T17:13:34.399727+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"1mnfxbhb"}}
+{"time":"2024-10-12T17:13:34.400167+05:30","level":"INFO","msg":"stream: closed","id":"1mnfxbhb"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:21:59.465309+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:21:59.465366+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_172159-niwad7gw/logs/debug-core.log"}
+{"time":"2024-10-12T17:21:59.467871+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:21:59.475228+05:30","level":"INFO","msg":"created new stream","id":"niwad7gw"}
+{"time":"2024-10-12T17:21:59.47527+05:30","level":"INFO","msg":"stream: started","id":"niwad7gw"}
+{"time":"2024-10-12T17:21:59.475304+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"niwad7gw"}}
+{"time":"2024-10-12T17:21:59.475282+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"niwad7gw"}}
+{"time":"2024-10-12T17:21:59.475287+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"niwad7gw"}}
+{"time":"2024-10-12T17:22:00.000447+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:22:00.001469+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:22:00.058352+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:22:00.058378+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:22:02.674003+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:22:04.149737+05:30","level":"INFO","msg":"stream: closing","id":"niwad7gw"}
+{"time":"2024-10-12T17:22:04.149767+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"niwad7gw"}}
+{"time":"2024-10-12T17:22:04.149812+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"niwad7gw"}}
+{"time":"2024-10-12T17:22:04.149802+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"niwad7gw"}}
+{"time":"2024-10-12T17:22:04.149986+05:30","level":"INFO","msg":"stream: closed","id":"niwad7gw"}

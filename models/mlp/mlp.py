@@ -182,6 +182,51 @@ class MLP:
         activations = self.forward_propagation(x)
         return np.argmax(activations[-1], axis=1)
 
+    def gradient_check(self, x, y, epsilon=1e-7):
+        num_samples = x.shape[0]
+        del_weights_analytical, del_biases_analytical = self.backpropagation(x, y)
+        original_weights = [np.copy(w) for w in self.weights]
+        original_biases = [np.copy(b) for b in self.biases]
+
+        for layer in range(len(self.weights)):
+            for i in range(self.weights[layer].shape[0]):
+                for j in range(self.weights[layer].shape[1]):
+                    self.weights[layer][i, j] = original_weights[layer][i, j] + epsilon
+                    loss_pos = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                    self.weights[layer][i, j] = original_weights[layer][i, j] - epsilon
+                    loss_neg = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                    numerical_gradient = (loss_pos - loss_neg) / (2 * epsilon)
+
+                    self.weights[layer][i, j] = original_weights[layer][i, j]
+
+                    analytical_gradient = del_weights_analytical[layer][i, j]
+                    if not np.isclose(numerical_gradient, analytical_gradient, atol=1e-5):
+                        print(f"Gradient check failed at layer {layer}, weight ({i}, {j}): "
+                              f"analytical {analytical_gradient}, numerical {numerical_gradient}")
+                        return False
+
+        for layer in range(len(self.biases)):
+            for i in range(self.biases[layer].shape[0]):
+                self.biases[layer][i] = original_biases[layer][i] + epsilon
+                loss_pos = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                self.biases[layer][i] = original_biases[layer][i] - epsilon
+                loss_neg = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                numerical_gradient = (loss_pos - loss_neg) / (2 * epsilon)
+
+                self.biases[layer][i] = original_biases[layer][i]
+
+                analytical_gradient = del_biases_analytical[layer][i]
+                if not np.isclose(numerical_gradient, analytical_gradient, atol=1e-5):
+                    print(f"Gradient check failed at layer {layer}, bias {i}: "
+                          f"analytical {analytical_gradient}, numerical {numerical_gradient}")
+                    return False
+        print("Gradient check passed!")
+        return True
+
 def custom_one_hot(y):
     unique_classes = np.unique(y)
     one_hot_encoded = np.zeros((len(y), len(unique_classes)))
@@ -269,6 +314,8 @@ def sweep():
                 epochs=500
             )
         model.fit(x_train, y_train, x_val=x_val, y_val=y_val)
+        metrics = Metrics(np.argmax(y_test, axis=1), model.predict(x_test), np.unique(np.argmax(y_test, axis=1)))
+        metrics.compute_metrics()
     wandb.agent(sweep_id, function=sweep_train)
 
 def normal_classification():
@@ -277,11 +324,11 @@ def normal_classification():
         output_size=y_train.shape[1],
         hidden_layers=2,
         neurons_per_layer=[48, 16],
-        learning_rate=0.1,
+        learning_rate=0.01,
         activation_function="sigmoid",
         optimizer="mini-batch",
-        batch_size=128,
-        epochs=2000
+        batch_size=32,
+        epochs=500
     )
     model.fit(x_train, y_train, x_val, y_val)
     # model.fit(x_train, y_train)
@@ -292,6 +339,8 @@ def normal_classification():
     # print(f"Accuracy: {accuracy}")
     metrics = Metrics(y_test_int, y_pred, np.unique(y_test_int))
     metrics.compute_metrics()
+    # check gradient
+    model.gradient_check(x_train, y_train)
 
 
 # normal_classification()

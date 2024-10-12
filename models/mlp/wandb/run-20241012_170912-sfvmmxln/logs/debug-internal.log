@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:09:12.596232+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:09:12.596266+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_170912-sfvmmxln/logs/debug-core.log"}
+{"time":"2024-10-12T17:09:12.596401+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:09:12.602781+05:30","level":"INFO","msg":"created new stream","id":"sfvmmxln"}
+{"time":"2024-10-12T17:09:12.602814+05:30","level":"INFO","msg":"stream: started","id":"sfvmmxln"}
+{"time":"2024-10-12T17:09:12.602839+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"sfvmmxln"}}
+{"time":"2024-10-12T17:09:12.602873+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"sfvmmxln"}}
+{"time":"2024-10-12T17:09:12.602885+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"sfvmmxln"}}
+{"time":"2024-10-12T17:09:13.206021+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:09:13.206438+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:09:14.509902+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:09:14.509928+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:09:15.824811+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:09:17.680017+05:30","level":"INFO","msg":"stream: closing","id":"sfvmmxln"}
+{"time":"2024-10-12T17:09:17.680049+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"sfvmmxln"}}
+{"time":"2024-10-12T17:09:17.680098+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"sfvmmxln"}}
+{"time":"2024-10-12T17:09:17.680078+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"sfvmmxln"}}
+{"time":"2024-10-12T17:09:17.680964+05:30","level":"INFO","msg":"stream: closed","id":"sfvmmxln"}

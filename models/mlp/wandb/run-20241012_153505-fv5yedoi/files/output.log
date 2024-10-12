@@ -1,0 +1,16 @@
+Early stopping at epoch 652
+[[ 0.  0.  1.  0.  0.  0.]
+ [ 0.  0.  5.  1.  0.  0.]
+ [ 0.  0. 85. 25.  3.  0.]
+ [ 0.  0. 32. 48.  3.  0.]
+ [ 0.  0.  0. 15.  8.  0.]
+ [ 0.  0.  0.  2.  1.  0.]]
+AAAA: TOTAL CORRECT: 141.0, LEN: 229
+Accuracy: 0.6157205240174672
+Micro Precision: 0.6157205240174672
+Micro Recall: 0.6157205240174672
+Macro Precision: 0.2919771285624944
+Macro Recall: 0.27972528822485015
+F1 Micro: 0.6157205240174672
+F1 Macro: 0.2857199271647922
+Gradient check passed!

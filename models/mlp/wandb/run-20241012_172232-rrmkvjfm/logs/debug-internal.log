@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:22:32.442441+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:22:32.442489+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_172232-rrmkvjfm/logs/debug-core.log"}
+{"time":"2024-10-12T17:22:32.451644+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:22:32.458455+05:30","level":"INFO","msg":"created new stream","id":"rrmkvjfm"}
+{"time":"2024-10-12T17:22:32.458511+05:30","level":"INFO","msg":"stream: started","id":"rrmkvjfm"}
+{"time":"2024-10-12T17:22:32.458615+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"rrmkvjfm"}}
+{"time":"2024-10-12T17:22:32.458518+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"rrmkvjfm"}}
+{"time":"2024-10-12T17:22:32.458581+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"rrmkvjfm"}}
+{"time":"2024-10-12T17:22:33.038781+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:22:33.039733+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:22:33.097786+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:22:33.097825+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:22:35.131191+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:22:36.810028+05:30","level":"INFO","msg":"stream: closing","id":"rrmkvjfm"}
+{"time":"2024-10-12T17:22:36.810058+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"rrmkvjfm"}}
+{"time":"2024-10-12T17:22:36.810083+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"rrmkvjfm"}}
+{"time":"2024-10-12T17:22:36.810095+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"rrmkvjfm"}}
+{"time":"2024-10-12T17:22:36.810241+05:30","level":"INFO","msg":"stream: closed","id":"rrmkvjfm"}

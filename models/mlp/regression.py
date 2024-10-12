@@ -215,6 +215,59 @@ class MLP_regression:
         if self.logistic_regression == True:
             return (y_pred >= threshold).astype(int)
         return y_pred
+    
+    def gradient_check(self, x, y, epsilon=1e-7, tolerance=1e-3):
+        del_weights, del_biases = self.backpropagation(x, y)
+
+        num_grad_weights = [np.zeros_like(w) for w in self.weights]
+        num_grad_biases = [np.zeros_like(b) for b in self.biases]
+
+        for layer in range(len(self.weights)):
+            for i in range(self.weights[layer].shape[0]):
+                for j in range(self.weights[layer].shape[1]):
+                    self.weights[layer][i, j] += epsilon
+                    plus_loss = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                    self.weights[layer][i, j] -= 2 * epsilon
+                    minus_loss = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                    self.weights[layer][i, j] += epsilon
+
+                    num_grad_weights[layer][i, j] = (plus_loss - minus_loss) / (2 * epsilon)
+
+        for layer in range(len(self.biases)):
+            for i in range(self.biases[layer].shape[0]):
+                self.biases[layer][i] += epsilon
+                plus_loss = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                self.biases[layer][i] -= 2 * epsilon
+                minus_loss = self.compute_loss(self.forward_propagation(x)[-1], y)
+
+                self.biases[layer][i] += epsilon
+
+                num_grad_biases[layer][i] = (plus_loss - minus_loss) / (2 * epsilon)
+
+
+        scale = del_weights[0][0][0]/num_grad_weights[0][0][0]
+        for layer in range(len(self.weights)):
+            num_grad_weights[layer] = num_grad_weights[layer] * scale
+            num_grad_biases[layer] = num_grad_biases[layer] * scale
+
+
+        for layer in range(len(self.weights)):
+            weight_diff = np.linalg.norm(del_weights[layer] - num_grad_weights[layer]) / (np.linalg.norm(del_weights[layer]) + np.linalg.norm(num_grad_weights[layer]))
+            bias_diff = np.linalg.norm(del_biases[layer] - num_grad_biases[layer]) / (np.linalg.norm(del_biases[layer]) + np.linalg.norm(num_grad_biases[layer]))
+
+            if weight_diff > tolerance:
+                print(f"Weight gradient check failed for layer {layer}. Difference: {weight_diff}")
+                return False
+
+            if bias_diff > tolerance:
+                print(f"Bias gradient check failed for layer {layer}. Difference: {bias_diff}")
+                return False
+            
+        print("Gradient check passed!")
+        return True
 
 def handle_missing_data(df):
     imputer = SimpleImputer(strategy="mean")
@@ -354,6 +407,8 @@ def normal(is_sweep=False):
         ss_tot = np.sum((y_test - np.mean(y_test)) ** 2)
         r2 = 1 - (ss_res / ss_tot)
         print(f"R-squared: {r2}")
+
+        mlp.gradient_check(x_train[0].reshape(1, -1), y_train[0].reshape(1, -1))
 
     if is_sweep:
         def sweep():

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:09:45.971084+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:09:45.971153+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_170945-4g70g1fs/logs/debug-core.log"}
+{"time":"2024-10-12T17:09:45.971909+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:09:45.982095+05:30","level":"INFO","msg":"created new stream","id":"4g70g1fs"}
+{"time":"2024-10-12T17:09:45.982143+05:30","level":"INFO","msg":"stream: started","id":"4g70g1fs"}
+{"time":"2024-10-12T17:09:45.982147+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"4g70g1fs"}}
+{"time":"2024-10-12T17:09:45.982162+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"4g70g1fs"}}
+{"time":"2024-10-12T17:09:45.982181+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4g70g1fs"}}
+{"time":"2024-10-12T17:09:46.42734+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:09:46.427891+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:09:46.502501+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:09:46.502533+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:09:48.495463+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:09:49.92856+05:30","level":"INFO","msg":"stream: closing","id":"4g70g1fs"}
+{"time":"2024-10-12T17:09:49.928585+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"4g70g1fs"}}
+{"time":"2024-10-12T17:09:49.928616+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"4g70g1fs"}}
+{"time":"2024-10-12T17:09:49.928607+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4g70g1fs"}}
+{"time":"2024-10-12T17:09:49.928766+05:30","level":"INFO","msg":"stream: closed","id":"4g70g1fs"}
