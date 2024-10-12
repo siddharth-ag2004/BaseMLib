@@ -26,6 +26,8 @@ class MLP:
         self.min_delta = 1e-6
         self.patience = 5
         self.best_val_loss = np.inf
+        if self.optimizer == "SGD":
+            self.batch_size = 1
         self.assign_params()
 
     def sigmoid(self, z):

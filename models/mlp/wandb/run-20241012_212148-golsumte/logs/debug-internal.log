@@ -1,0 +1,18 @@
+{"time":"2024-10-12T21:21:48.624229+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T21:21:48.62428+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_212148-golsumte/logs/debug-core.log"}
+{"time":"2024-10-12T21:21:48.624971+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T21:21:48.630486+05:30","level":"INFO","msg":"created new stream","id":"golsumte"}
+{"time":"2024-10-12T21:21:48.630519+05:30","level":"INFO","msg":"stream: started","id":"golsumte"}
+{"time":"2024-10-12T21:21:48.630515+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"golsumte"}}
+{"time":"2024-10-12T21:21:48.630543+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"golsumte"}}
+{"time":"2024-10-12T21:21:48.630549+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"golsumte"}}
+{"time":"2024-10-12T21:21:48.995837+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T21:21:48.99623+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T21:21:49.716525+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T21:21:49.716567+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T21:21:50.881655+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T21:21:52.298524+05:30","level":"INFO","msg":"stream: closing","id":"golsumte"}
+{"time":"2024-10-12T21:21:52.299958+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"golsumte"}}
+{"time":"2024-10-12T21:21:52.299143+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"golsumte"}}
+{"time":"2024-10-12T21:21:52.300017+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"golsumte"}}
+{"time":"2024-10-12T21:21:52.300882+05:30","level":"INFO","msg":"stream: closed","id":"golsumte"}

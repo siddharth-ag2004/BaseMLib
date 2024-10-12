@@ -188,7 +188,11 @@ class MLP_regression:
                 val_loss = self.evaluate(x_val, y_val)
                 val_losses.append(val_loss)
                 if(val_loss < 1e5):
-                    wandb.log({"Epoch": epoch+1, "Train Loss": train_loss, "val_loss": val_loss})
+                    val_mse = val_loss
+                    val_rmse = np.sqrt(val_mse)
+                    val_r2 = 1 - (val_mse / np.var(y_val))
+                    wandb.log({"Epoch": epoch+1, "Train Loss": train_loss, "val_loss": val_loss, "val_rmse": val_rmse, "val_r2": val_r2})
+                    # wandb.log({"Epoch": epoch+1, "Train Loss": train_loss, "val_loss": val_loss})
                 if val_loss < self.best_val_loss - self.min_delta:
                     self.best_val_loss = val_loss
                     self.no_improvement_count = 0
@@ -328,7 +332,7 @@ def logistic_regression():
         # plt.xticks(np.arange(0, len(train_losses), step=10))
         plt.legend()
         plt.title(f"Loss vs. Epochs ({loss_type})")
-        plt.savefig(f"./figures/logistic_regression_{loss_type}.png")
+        plt.savefig(f"../../assignments/3/figures/logistic_regression_{loss_type}.png")
         plt.show()
     
     plot_losses(mse_train_losses, mse_val_losses, "MSE")
@@ -383,10 +387,10 @@ def normal(is_sweep=False):
             input_size=x_train.shape[1],
             output_size=1, 
             hidden_layers=2,
-            neurons_per_layer=[48, 16],
-            learning_rate=0.1,
-            activation_function="sigmoid", 
-            optimizer="mini-batch", 
+            neurons_per_layer=[64, 32],
+            learning_rate=0.01,
+            activation_function="relu",
+            optimizer="batch", 
             batch_size=32, 
             epochs=1000,
         )

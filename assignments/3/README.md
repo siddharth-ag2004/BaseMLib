@@ -29,6 +29,8 @@ Data is missing sum rows with Id multiples of 11
 
 ## 2.3
 
+![Classification-Sweep](./figures/classification_single_label_sweep.png)        
+
 Sweep link: <br>
 https://wandb.ai/s1d-iiit-hyderabad/mlp_wine_quality/sweeps/1o315v77?nw=nwusers1d 
 <br>
@@ -51,6 +53,14 @@ https://wandb.ai/s1d-iiit-hyderabad/mlp_wine_quality/sweeps/1o315v77?nw=nwusers1
 Sweep table: <br>
 https://wandb.ai/s1d-iiit-hyderabad/mlp_wine_quality/sweeps/1o315v77/table
 <br>
+
+Below Code can be run during eval to show table in markdown format:
+```python
+import pandas as pd
+df = pd.read_csv('./table_regression.csv')
+markdown_table = df.to_markdown(index=False)
+print(markdown_table)
+```
 
 
 ### Parameters for best model:
@@ -170,7 +180,41 @@ Above runs have not been early stopped.
 
 ## 3.3
 
+![Regression-Sweep](./figures/regression_sweep.png)
+
+Sweep link: <br>
+https://wandb.ai/s1d-iiit-hyderabad/mlp_regression/sweeps/i1tlpysq
+<br>
+
+| Parameters     | Values      |
+|-----------------|------------|
+| Learning Rate   |  0.01 |
+| Activation Function | RelU |
+| Optimizer | Batch |
+| Neurons per Layer | [64, 32] |
+| Batch Size | 32 |     
+| Epochs | 500 |
+
+Sweep table: <br>
+https://wandb.ai/s1d-iiit-hyderabad/mlp_regression/sweeps/i1tlpysq/table
+
+Below Code can be run during eval to show table in markdown format:
+```python
+import pandas as pd
+df = pd.read_csv('./table_regression.csv')
+markdown_table = df.to_markdown(index=False)
+print(markdown_table)
+```
+
+
 ## 3.4
+
+| Metric          | Value      |
+|-----------------|------------|
+| Mean Squared Error | 14.66271759460181 |
+| Mean Absolute Error | 2.6067825064540906 |
+| Root Mean Squared Error | 3.8291928124086163 |
+| R-squared | 0.8000550774457381 |
 
 ## 3.5
 

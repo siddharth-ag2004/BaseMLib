@@ -1,0 +1,37 @@
+{
+  "os":  "macOS-14.6.1-arm64-arm-64bit",
+  "python":  "3.9.6",
+  "startedAt":  "2024-10-12T15:54:31.048411Z",
+  "program":  "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py",
+  "codePath":  "models/mlp/regression.py",
+  "git":  {
+    "remote":  "https://github.com/smai-monsoon-24/smai-m24-assignments-siddharth-ag2004.git",
+    "commit":  "a1cd9e127c7d5438ce9c3fb03ee03e4eeea5d200"
+  },
+  "email":  "sidag2020@gmail.com",
+  "root":  "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp",
+  "host":  "Siddharths-MacBook-Pro.local",
+  "username":  "siddharth",
+  "executable":  "/Library/Developer/CommandLineTools/usr/bin/python3",
+  "codePathLocal":  "regression.py",
+  "cpu_count":  8,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "245107195904",
+      "used":  "98420170752"
+    }
+  },
+  "memory":  {
+    "total":  "8589934592"
+  },
+  "cpu":  {
+    "count":  8,
+    "countLogical":  8
+  },
+  "gpuapple":  {
+    "gpuType":  "Apple M2",
+    "vendor":  "sppci_vendor_Apple",
+    "cores":  10
+  }
+}

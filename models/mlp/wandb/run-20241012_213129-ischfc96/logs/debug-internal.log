@@ -1,0 +1,18 @@
+{"time":"2024-10-12T21:31:29.543246+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T21:31:29.543365+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_213129-ischfc96/logs/debug-core.log"}
+{"time":"2024-10-12T21:31:29.543485+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T21:31:29.547534+05:30","level":"INFO","msg":"created new stream","id":"ischfc96"}
+{"time":"2024-10-12T21:31:29.547564+05:30","level":"INFO","msg":"stream: started","id":"ischfc96"}
+{"time":"2024-10-12T21:31:29.547569+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ischfc96"}}
+{"time":"2024-10-12T21:31:29.547583+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ischfc96"}}
+{"time":"2024-10-12T21:31:29.547603+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ischfc96"}}
+{"time":"2024-10-12T21:31:29.916739+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T21:31:29.919164+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T21:31:30.596035+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T21:31:30.596847+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T21:31:31.742439+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T21:31:33.208623+05:30","level":"INFO","msg":"stream: closing","id":"ischfc96"}
+{"time":"2024-10-12T21:31:33.208659+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ischfc96"}}
+{"time":"2024-10-12T21:31:33.208687+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ischfc96"}}
+{"time":"2024-10-12T21:31:33.208679+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ischfc96"}}
+{"time":"2024-10-12T21:31:33.208851+05:30","level":"INFO","msg":"stream: closed","id":"ischfc96"}

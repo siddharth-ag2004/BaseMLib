@@ -1,0 +1,18 @@
+{"time":"2024-10-12T21:23:44.918952+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T21:23:44.91903+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_212344-dv5pvcx2/logs/debug-core.log"}
+{"time":"2024-10-12T21:23:44.921438+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T21:23:44.928028+05:30","level":"INFO","msg":"created new stream","id":"dv5pvcx2"}
+{"time":"2024-10-12T21:23:44.92809+05:30","level":"INFO","msg":"stream: started","id":"dv5pvcx2"}
+{"time":"2024-10-12T21:23:44.928085+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"dv5pvcx2"}}
+{"time":"2024-10-12T21:23:44.928097+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"dv5pvcx2"}}
+{"time":"2024-10-12T21:23:44.928135+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"dv5pvcx2"}}
+{"time":"2024-10-12T21:23:45.278956+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T21:23:45.27996+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T21:23:45.339721+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T21:23:45.339753+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T21:23:47.194008+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T21:23:48.521635+05:30","level":"INFO","msg":"stream: closing","id":"dv5pvcx2"}
+{"time":"2024-10-12T21:23:48.521682+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"dv5pvcx2"}}
+{"time":"2024-10-12T21:23:48.521721+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"dv5pvcx2"}}
+{"time":"2024-10-12T21:23:48.521701+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"dv5pvcx2"}}
+{"time":"2024-10-12T21:23:48.52193+05:30","level":"INFO","msg":"stream: closed","id":"dv5pvcx2"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T21:28:05.997444+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T21:28:05.997481+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_212805-smkahvus/logs/debug-core.log"}
+{"time":"2024-10-12T21:28:05.997604+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T21:28:06.001831+05:30","level":"INFO","msg":"created new stream","id":"smkahvus"}
+{"time":"2024-10-12T21:28:06.001861+05:30","level":"INFO","msg":"stream: started","id":"smkahvus"}
+{"time":"2024-10-12T21:28:06.001863+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"smkahvus"}}
+{"time":"2024-10-12T21:28:06.00189+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"smkahvus"}}
+{"time":"2024-10-12T21:28:06.001888+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"smkahvus"}}
+{"time":"2024-10-12T21:28:06.348342+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T21:28:06.348879+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T21:28:07.370755+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T21:28:07.370785+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T21:28:08.569271+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T21:28:09.938666+05:30","level":"INFO","msg":"stream: closing","id":"smkahvus"}
+{"time":"2024-10-12T21:28:09.938735+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"smkahvus"}}
+{"time":"2024-10-12T21:28:09.938765+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"smkahvus"}}
+{"time":"2024-10-12T21:28:09.938777+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"smkahvus"}}
+{"time":"2024-10-12T21:28:09.938938+05:30","level":"INFO","msg":"stream: closed","id":"smkahvus"}

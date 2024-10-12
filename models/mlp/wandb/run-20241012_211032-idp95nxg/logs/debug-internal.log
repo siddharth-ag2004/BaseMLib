@@ -1,0 +1,18 @@
+{"time":"2024-10-12T21:10:32.034637+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T21:10:32.034674+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_211032-idp95nxg/logs/debug-core.log"}
+{"time":"2024-10-12T21:10:32.039572+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T21:10:32.051316+05:30","level":"INFO","msg":"created new stream","id":"idp95nxg"}
+{"time":"2024-10-12T21:10:32.051346+05:30","level":"INFO","msg":"stream: started","id":"idp95nxg"}
+{"time":"2024-10-12T21:10:32.051377+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"idp95nxg"}}
+{"time":"2024-10-12T21:10:32.051358+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"idp95nxg"}}
+{"time":"2024-10-12T21:10:32.051365+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"idp95nxg"}}
+{"time":"2024-10-12T21:10:32.553543+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T21:10:32.555103+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T21:10:37.560632+05:30","level":"INFO","msg":"stream: closing","id":"idp95nxg"}
+{"time":"2024-10-12T21:10:37.561013+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T21:10:37.561031+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T21:10:39.004531+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T21:10:39.696986+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"idp95nxg"}}
+{"time":"2024-10-12T21:10:39.697001+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"idp95nxg"}}
+{"time":"2024-10-12T21:10:39.697009+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"idp95nxg"}}
+{"time":"2024-10-12T21:10:39.697068+05:30","level":"INFO","msg":"stream: closed","id":"idp95nxg"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T21:27:55.216478+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T21:27:55.216516+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_212755-25t52gs7/logs/debug-core.log"}
+{"time":"2024-10-12T21:27:55.216624+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T21:27:55.221773+05:30","level":"INFO","msg":"created new stream","id":"25t52gs7"}
+{"time":"2024-10-12T21:27:55.2218+05:30","level":"INFO","msg":"stream: started","id":"25t52gs7"}
+{"time":"2024-10-12T21:27:55.221811+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"25t52gs7"}}
+{"time":"2024-10-12T21:27:55.221819+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"25t52gs7"}}
+{"time":"2024-10-12T21:27:55.22185+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"25t52gs7"}}
+{"time":"2024-10-12T21:27:55.579739+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T21:27:55.580376+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T21:27:56.21356+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T21:27:56.213641+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T21:27:58.249222+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T21:27:59.765508+05:30","level":"INFO","msg":"stream: closing","id":"25t52gs7"}
+{"time":"2024-10-12T21:27:59.76554+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"25t52gs7"}}
+{"time":"2024-10-12T21:27:59.765567+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"25t52gs7"}}
+{"time":"2024-10-12T21:27:59.765587+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"25t52gs7"}}
+{"time":"2024-10-12T21:27:59.76603+05:30","level":"INFO","msg":"stream: closed","id":"25t52gs7"}

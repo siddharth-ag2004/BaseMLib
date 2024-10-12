@@ -1,0 +1,16 @@
+Early stopping at epoch 43
+[[ 0.  0.  1.  0.  0.  0.]
+ [ 0.  0.  5.  1.  0.  0.]
+ [ 0.  0. 94. 17.  2.  0.]
+ [ 0.  0. 41. 38.  4.  0.]
+ [ 0.  0.  1. 13.  9.  0.]
+ [ 0.  0.  0.  2.  1.  0.]]
+AAAA: TOTAL CORRECT: 141.0, LEN: 229
+Accuracy: 0.6157205240174672
+Micro Precision: 0.6157205240174672
+Micro Recall: 0.6157205240174672
+Macro Precision: 0.2932805164319249
+Macro Recall: 0.2801656800344896
+F1 Micro: 0.6157205240174672
+F1 Macro: 0.28657312868524326
+Gradient check passed!
