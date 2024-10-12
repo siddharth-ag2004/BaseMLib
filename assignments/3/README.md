@@ -156,10 +156,22 @@ Above runs have not been early stopped.
 
 ## 2.7
 
+### Observations and Analysis
+The model predicts labels of the wine quality 5 with highest accuracy, followed by 6 and then 7. \
+Accuracy of class 5 = 0.7522123893805309 \
+Accuracy of class 6 = 0.5421686746987951 \      
+Accuracy of class 7 = 0.30434782608695654 \
+This can be reasoned by looking at the distribution of MEDV in the dataset(2.1) \
+It can be seen that frequency of class 5 is highest, followed by 6 and then 7. \
+Thus the model learns the patterns in the data well for class 5, followed by 6 and then 7. 
+
 # 3
 
 ## 3.1
 
+![Data](./figures/dataset_distribution_housing.png)
+<br>
+<br>
 | Feature | Mean | Std | Min | Max |
 |---------|------|-----|-----|-----|
 | CRIM | 3.611874 | 8.720192 | 0.006320 | 88.976200 |
@@ -232,9 +244,17 @@ print(markdown_table)
 - Loss in MSE is 0.14553735853020758 and in BCE is 8.00868952592971.
 - Accuracy in both cases is 0.7142857142857143.
 
+- Thus, both loss functions are able to learn the patterns in the data well, however, MSE converges quicker and results in lower loss compared to BCE.  
+
 ## 3.6
 
+![Regression-True-Predicted](./figures/regression_true_vs_pred.png)
 
+<br>
+It can be observed that the model performs well for values between 10-25.
+A reason for this is that through the histogram distribution of MEDV we can observe that most of the values lie between 10-25. /
+Thus the model learns well for these values. /
+For values outside this range, the model does not perform as well. /
 
 # 4
 

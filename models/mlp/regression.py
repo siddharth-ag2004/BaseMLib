@@ -415,6 +415,17 @@ def normal(is_sweep=False):
 
         mlp.gradient_check(x_train[0].reshape(1, -1), y_train[0].reshape(1, -1))
 
+        plt.figure(figsize=(12, 6))
+        plt.scatter(range(len(y_test)), y_test, label="True Values")
+        plt.scatter(range(len(y_pred)), y_pred, label="Predicted Values")
+        plt.xlabel("Data Points")
+        plt.ylabel("MEDV")
+        plt.legend()
+        plt.title("True vs. Predicted Values")
+        plt.savefig("../../assignments/3/figures/regression_true_vs_pred.png")
+        plt.show()
+
+
     if is_sweep:
         def sweep():
             sweep_id = wandb.sweep(sweep_config, project="mlp_regression")

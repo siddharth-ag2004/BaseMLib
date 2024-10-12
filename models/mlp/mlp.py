@@ -342,12 +342,16 @@ def normal_classification():
 
     y_pred = model.predict(x_test)
     y_test_int = np.argmax(y_test, axis=1)
-    # accuracy = accuracy_score(y_test_int, y_pred)
-    # print(f"Accuracy: {accuracy}")
+
+    # for i in range(6):
+    #     print(f"Class {i} accuracy: {np.mean(y_test_int[y_test_int == i] == y_pred[y_test_int == i])}")
     metrics = Metrics(y_test_int, y_pred, np.unique(y_test_int))
     metrics.compute_metrics()
     # check gradient
     model.gradient_check(x_train, y_train)
+
+
+
 
 def run_2_5():
     activation_functions = ["sigmoid", "relu", "tanh", "linear"]

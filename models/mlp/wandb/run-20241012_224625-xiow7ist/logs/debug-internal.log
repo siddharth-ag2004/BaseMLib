@@ -1,0 +1,18 @@
+{"time":"2024-10-12T22:46:25.320568+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T22:46:25.32065+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_224625-xiow7ist/logs/debug-core.log"}
+{"time":"2024-10-12T22:46:25.326341+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T22:46:25.340018+05:30","level":"INFO","msg":"created new stream","id":"xiow7ist"}
+{"time":"2024-10-12T22:46:25.340056+05:30","level":"INFO","msg":"stream: started","id":"xiow7ist"}
+{"time":"2024-10-12T22:46:25.340061+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"xiow7ist"}}
+{"time":"2024-10-12T22:46:25.34007+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"xiow7ist"}}
+{"time":"2024-10-12T22:46:25.340091+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"xiow7ist"}}
+{"time":"2024-10-12T22:46:25.878174+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T22:46:25.879874+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T22:46:25.973973+05:30","level":"INFO","msg":"stream: closing","id":"xiow7ist"}
+{"time":"2024-10-12T22:46:25.97424+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T22:46:25.974262+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T22:46:30.839829+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T22:46:31.329801+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"xiow7ist"}}
+{"time":"2024-10-12T22:46:31.329817+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"xiow7ist"}}
+{"time":"2024-10-12T22:46:31.329813+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"xiow7ist"}}
+{"time":"2024-10-12T22:46:31.329979+05:30","level":"INFO","msg":"stream: closed","id":"xiow7ist"}

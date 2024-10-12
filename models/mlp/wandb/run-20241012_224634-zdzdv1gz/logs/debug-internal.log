@@ -1,0 +1,18 @@
+{"time":"2024-10-12T22:46:34.954191+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T22:46:34.954262+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_224634-zdzdv1gz/logs/debug-core.log"}
+{"time":"2024-10-12T22:46:34.954657+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T22:46:34.962964+05:30","level":"INFO","msg":"created new stream","id":"zdzdv1gz"}
+{"time":"2024-10-12T22:46:34.963013+05:30","level":"INFO","msg":"stream: started","id":"zdzdv1gz"}
+{"time":"2024-10-12T22:46:34.963015+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zdzdv1gz"}}
+{"time":"2024-10-12T22:46:34.963017+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zdzdv1gz"}}
+{"time":"2024-10-12T22:46:34.963022+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zdzdv1gz"}}
+{"time":"2024-10-12T22:46:35.517891+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T22:46:35.518532+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T22:46:40.223405+05:30","level":"INFO","msg":"stream: closing","id":"zdzdv1gz"}
+{"time":"2024-10-12T22:46:40.223427+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T22:46:40.22345+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T22:46:42.40912+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T22:46:43.59133+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zdzdv1gz"}}
+{"time":"2024-10-12T22:46:43.591357+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zdzdv1gz"}}
+{"time":"2024-10-12T22:46:43.59135+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zdzdv1gz"}}
+{"time":"2024-10-12T22:46:43.591471+05:30","level":"INFO","msg":"stream: closed","id":"zdzdv1gz"}
