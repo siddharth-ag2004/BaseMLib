@@ -1,0 +1,945 @@
+2024-10-12 18:19:10,931 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:10,931 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:10,931 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:10,931 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:10,931 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:10,932 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:10,932 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,932 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,932 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-yql831el/logs/debug.log
+2024-10-12 18:19:10,932 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-yql831el/logs/debug-internal.log
+2024-10-12 18:19:10,933 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:10,933 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:10,933 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:10,942 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:10,942 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:10,942 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:10,942 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:10,942 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:10,942 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:10,943 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,943 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,943 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-iwydexqw/logs/debug.log
+2024-10-12 18:19:10,943 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-iwydexqw/logs/debug-internal.log
+2024-10-12 18:19:10,943 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:10,944 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:10,944 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:10,953 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:10,953 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:10,953 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:10,953 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:10,954 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:10,954 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:10,954 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,955 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,955 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-auocg8ep/logs/debug.log
+2024-10-12 18:19:10,955 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-auocg8ep/logs/debug-internal.log
+2024-10-12 18:19:10,955 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:10,956 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:10,956 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:10,964 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:10,964 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:10,964 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:10,965 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:10,965 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:10,965 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:10,965 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,965 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,966 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-x7rziye8/logs/debug.log
+2024-10-12 18:19:10,966 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-x7rziye8/logs/debug-internal.log
+2024-10-12 18:19:10,966 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:10,966 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:10,966 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:10,975 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:10,975 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:10,976 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:10,976 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:10,976 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:10,976 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:10,976 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,977 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,977 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-ufbnifcl/logs/debug.log
+2024-10-12 18:19:10,977 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-ufbnifcl/logs/debug-internal.log
+2024-10-12 18:19:10,977 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:10,977 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:10,978 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:10,986 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:10,986 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:10,986 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:10,987 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:10,987 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:10,987 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:10,987 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,988 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:10,988 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-py9fkiev/logs/debug.log
+2024-10-12 18:19:10,988 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-py9fkiev/logs/debug-internal.log
+2024-10-12 18:19:10,989 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:10,989 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:10,990 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:10,998 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:10,998 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:10,998 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:10,999 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:10,999 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:10,999 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:10,999 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,000 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,000 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-ylidejv9/logs/debug.log
+2024-10-12 18:19:11,000 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181910-ylidejv9/logs/debug-internal.log
+2024-10-12 18:19:11,000 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,001 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,001 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,010 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,010 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,010 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,010 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,011 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,011 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,011 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,011 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,012 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-0ixhf6ym/logs/debug.log
+2024-10-12 18:19:11,012 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-0ixhf6ym/logs/debug-internal.log
+2024-10-12 18:19:11,012 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,012 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,013 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,021 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,021 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,022 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,022 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,022 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,022 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,023 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,023 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,023 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-eb8t7lhq/logs/debug.log
+2024-10-12 18:19:11,023 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-eb8t7lhq/logs/debug-internal.log
+2024-10-12 18:19:11,024 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,024 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,024 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,033 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,033 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,034 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,034 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,034 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,035 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,035 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,035 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,035 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-lwtf818h/logs/debug.log
+2024-10-12 18:19:11,036 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-lwtf818h/logs/debug-internal.log
+2024-10-12 18:19:11,036 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,036 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,036 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,044 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,045 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,045 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,045 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,045 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,046 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,046 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,046 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,046 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-5tyxvwgh/logs/debug.log
+2024-10-12 18:19:11,047 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-5tyxvwgh/logs/debug-internal.log
+2024-10-12 18:19:11,047 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,047 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,047 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,056 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,056 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,056 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,056 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,057 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,057 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,057 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,057 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,058 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-aaotk6u1/logs/debug.log
+2024-10-12 18:19:11,058 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-aaotk6u1/logs/debug-internal.log
+2024-10-12 18:19:11,058 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,058 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,059 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,068 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,069 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,069 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,069 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,069 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,070 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,070 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,070 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,070 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-skavwi4h/logs/debug.log
+2024-10-12 18:19:11,071 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-skavwi4h/logs/debug-internal.log
+2024-10-12 18:19:11,071 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,071 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,071 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,079 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,080 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,080 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,080 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,080 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,081 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,081 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,081 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,082 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-iwih6hoa/logs/debug.log
+2024-10-12 18:19:11,082 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-iwih6hoa/logs/debug-internal.log
+2024-10-12 18:19:11,082 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,082 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,083 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,091 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,091 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,092 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,092 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,092 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,093 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,093 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,093 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,094 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-d2j3eq7h/logs/debug.log
+2024-10-12 18:19:11,094 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-d2j3eq7h/logs/debug-internal.log
+2024-10-12 18:19:11,094 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,095 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,095 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,104 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,104 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,104 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,105 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,105 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,105 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,106 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,106 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,106 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-i9iamepc/logs/debug.log
+2024-10-12 18:19:11,106 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-i9iamepc/logs/debug-internal.log
+2024-10-12 18:19:11,107 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,107 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,107 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,117 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,117 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,117 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,118 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,118 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,118 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,119 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,119 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,119 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-29no4ss0/logs/debug.log
+2024-10-12 18:19:11,120 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-29no4ss0/logs/debug-internal.log
+2024-10-12 18:19:11,120 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,120 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,120 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,131 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,133 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,133 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,133 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,134 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,134 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,134 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,140 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,140 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-q3jpvppb/logs/debug.log
+2024-10-12 18:19:11,141 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-q3jpvppb/logs/debug-internal.log
+2024-10-12 18:19:11,141 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,141 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,142 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,151 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,151 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,152 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,152 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,152 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,153 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,153 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,153 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,154 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-dx2coxmg/logs/debug.log
+2024-10-12 18:19:11,154 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-dx2coxmg/logs/debug-internal.log
+2024-10-12 18:19:11,155 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,155 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,155 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,164 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,165 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,165 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,165 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,166 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,166 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,166 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,167 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,167 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-8j7vctg9/logs/debug.log
+2024-10-12 18:19:11,167 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-8j7vctg9/logs/debug-internal.log
+2024-10-12 18:19:11,168 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,168 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,168 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,177 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,177 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,177 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,178 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,178 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,178 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,179 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,179 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,179 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-ba4y50fs/logs/debug.log
+2024-10-12 18:19:11,180 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-ba4y50fs/logs/debug-internal.log
+2024-10-12 18:19:11,180 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,180 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,181 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,189 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,190 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,190 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,191 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,191 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,192 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,192 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,193 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,193 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-31aag3xa/logs/debug.log
+2024-10-12 18:19:11,193 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-31aag3xa/logs/debug-internal.log
+2024-10-12 18:19:11,194 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,194 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,194 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,203 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,204 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,204 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,204 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,205 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,206 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,206 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,207 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,207 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-imu9avxl/logs/debug.log
+2024-10-12 18:19:11,207 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-imu9avxl/logs/debug-internal.log
+2024-10-12 18:19:11,208 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,208 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,208 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,218 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,219 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,219 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,219 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,220 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,220 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,221 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,221 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,222 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-6z34ung9/logs/debug.log
+2024-10-12 18:19:11,222 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-6z34ung9/logs/debug-internal.log
+2024-10-12 18:19:11,222 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,223 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,223 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,233 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,233 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,234 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,234 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,234 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,235 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,235 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,236 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,236 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-wgoz8w1e/logs/debug.log
+2024-10-12 18:19:11,236 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-wgoz8w1e/logs/debug-internal.log
+2024-10-12 18:19:11,237 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,238 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,238 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,247 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,247 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,248 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,248 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,248 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,249 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,249 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,250 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,250 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-xitzqfc4/logs/debug.log
+2024-10-12 18:19:11,250 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-xitzqfc4/logs/debug-internal.log
+2024-10-12 18:19:11,251 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,251 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,251 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,260 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,261 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,261 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,262 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,262 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,263 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,263 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,263 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,264 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-zpdy3pp6/logs/debug.log
+2024-10-12 18:19:11,264 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-zpdy3pp6/logs/debug-internal.log
+2024-10-12 18:19:11,265 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,265 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,265 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,275 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,276 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,276 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,276 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,277 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,277 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,278 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,278 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,278 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-lta0u51k/logs/debug.log
+2024-10-12 18:19:11,279 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-lta0u51k/logs/debug-internal.log
+2024-10-12 18:19:11,279 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,279 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,280 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,288 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,289 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,289 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,289 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,290 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,290 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,290 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,291 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,291 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-mfn871q2/logs/debug.log
+2024-10-12 18:19:11,291 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-mfn871q2/logs/debug-internal.log
+2024-10-12 18:19:11,292 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,292 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,293 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,301 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,302 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,302 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,302 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,303 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,303 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,304 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,304 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,305 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-1kvroglz/logs/debug.log
+2024-10-12 18:19:11,305 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-1kvroglz/logs/debug-internal.log
+2024-10-12 18:19:11,306 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,306 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,307 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,315 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,315 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,316 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,316 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,316 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,317 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,317 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,318 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,318 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-9tjwy17o/logs/debug.log
+2024-10-12 18:19:11,319 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-9tjwy17o/logs/debug-internal.log
+2024-10-12 18:19:11,319 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,319 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,320 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,328 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,328 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,329 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,329 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,330 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,330 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,330 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,331 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,331 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-li2kib4j/logs/debug.log
+2024-10-12 18:19:11,331 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-li2kib4j/logs/debug-internal.log
+2024-10-12 18:19:11,332 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,332 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,333 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,342 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,342 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,343 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,343 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,343 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,344 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,345 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,345 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,346 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-dm5ak7hc/logs/debug.log
+2024-10-12 18:19:11,346 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-dm5ak7hc/logs/debug-internal.log
+2024-10-12 18:19:11,347 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,347 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,348 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,357 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,357 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,358 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,358 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,359 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,359 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,360 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,361 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,361 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-t3j4pw26/logs/debug.log
+2024-10-12 18:19:11,362 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-t3j4pw26/logs/debug-internal.log
+2024-10-12 18:19:11,362 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,362 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,363 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,371 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,372 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,372 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,372 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,373 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,373 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,374 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,375 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,375 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-hji0wrsc/logs/debug.log
+2024-10-12 18:19:11,375 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-hji0wrsc/logs/debug-internal.log
+2024-10-12 18:19:11,376 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,376 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,377 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,386 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,386 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,386 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,387 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,387 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,388 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,388 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,389 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,389 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-hyvuqdaz/logs/debug.log
+2024-10-12 18:19:11,389 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-hyvuqdaz/logs/debug-internal.log
+2024-10-12 18:19:11,390 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,390 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,391 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,399 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,400 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,400 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,401 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,401 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,401 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,402 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,402 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,403 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-ii1jcm8z/logs/debug.log
+2024-10-12 18:19:11,404 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-ii1jcm8z/logs/debug-internal.log
+2024-10-12 18:19:11,404 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,404 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,405 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,413 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,414 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,414 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,414 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,415 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,415 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,416 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,416 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,416 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-5aw65x6m/logs/debug.log
+2024-10-12 18:19:11,417 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-5aw65x6m/logs/debug-internal.log
+2024-10-12 18:19:11,417 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,418 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,418 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,427 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,427 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,428 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,428 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,429 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,429 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,430 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,430 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,431 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-s6jb3zee/logs/debug.log
+2024-10-12 18:19:11,431 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-s6jb3zee/logs/debug-internal.log
+2024-10-12 18:19:11,431 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,432 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,432 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,441 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,442 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,443 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,443 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,444 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,444 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,445 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,445 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,445 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-o3v7rmxy/logs/debug.log
+2024-10-12 18:19:11,446 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-o3v7rmxy/logs/debug-internal.log
+2024-10-12 18:19:11,446 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,447 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,447 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,455 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,456 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,457 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,457 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,458 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,458 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,459 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,459 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,460 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-09w57jvk/logs/debug.log
+2024-10-12 18:19:11,460 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-09w57jvk/logs/debug-internal.log
+2024-10-12 18:19:11,460 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,461 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,462 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,470 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,471 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,471 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,472 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,472 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,472 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,473 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,473 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,474 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-wngexpc3/logs/debug.log
+2024-10-12 18:19:11,474 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-wngexpc3/logs/debug-internal.log
+2024-10-12 18:19:11,475 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,475 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,476 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,484 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,484 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,485 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,485 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,486 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,486 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,486 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,487 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,487 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-hu7b7egx/logs/debug.log
+2024-10-12 18:19:11,488 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-hu7b7egx/logs/debug-internal.log
+2024-10-12 18:19:11,488 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,489 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,489 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,497 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,498 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,498 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,499 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,499 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,499 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,500 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,501 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,501 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-ydnyuk4m/logs/debug.log
+2024-10-12 18:19:11,502 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-ydnyuk4m/logs/debug-internal.log
+2024-10-12 18:19:11,502 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,502 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,503 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,511 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,512 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,512 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,513 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,513 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,514 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,514 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,515 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,515 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-4bexuphc/logs/debug.log
+2024-10-12 18:19:11,516 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-4bexuphc/logs/debug-internal.log
+2024-10-12 18:19:11,517 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,517 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,518 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,526 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,526 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,527 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,527 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,528 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,528 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,529 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,529 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,530 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-vqzpvrtq/logs/debug.log
+2024-10-12 18:19:11,530 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-vqzpvrtq/logs/debug-internal.log
+2024-10-12 18:19:11,531 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,531 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,532 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,541 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,542 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,542 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,543 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,543 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,544 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,544 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,545 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,545 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-licvoikk/logs/debug.log
+2024-10-12 18:19:11,546 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-licvoikk/logs/debug-internal.log
+2024-10-12 18:19:11,546 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,547 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,547 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,556 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,557 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,557 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,558 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,558 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,559 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,559 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,560 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,560 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-61bp976j/logs/debug.log
+2024-10-12 18:19:11,561 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-61bp976j/logs/debug-internal.log
+2024-10-12 18:19:11,561 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,562 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,562 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,570 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,571 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,571 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,572 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,572 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,573 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,573 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,574 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,575 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-idplj11m/logs/debug.log
+2024-10-12 18:19:11,575 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-idplj11m/logs/debug-internal.log
+2024-10-12 18:19:11,576 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,576 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,576 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,585 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,585 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,586 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,586 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,587 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,587 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,587 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,588 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,588 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-etj9671n/logs/debug.log
+2024-10-12 18:19:11,589 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-etj9671n/logs/debug-internal.log
+2024-10-12 18:19:11,589 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,590 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,590 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,599 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,599 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,600 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,601 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,601 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,602 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,602 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,603 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,603 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-tmlubk5c/logs/debug.log
+2024-10-12 18:19:11,604 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-tmlubk5c/logs/debug-internal.log
+2024-10-12 18:19:11,604 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,605 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,605 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,613 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,614 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,614 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,615 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,615 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,616 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,617 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,617 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,618 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-rtozuqyt/logs/debug.log
+2024-10-12 18:19:11,618 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-rtozuqyt/logs/debug-internal.log
+2024-10-12 18:19:11,619 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,619 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,620 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,628 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,629 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,630 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,630 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,631 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,631 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,632 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,632 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,633 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-n8veci8m/logs/debug.log
+2024-10-12 18:19:11,633 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-n8veci8m/logs/debug-internal.log
+2024-10-12 18:19:11,634 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,634 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,635 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,644 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,644 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,645 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,645 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,646 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,646 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,647 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,647 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,648 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-zeaddbvj/logs/debug.log
+2024-10-12 18:19:11,648 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-zeaddbvj/logs/debug-internal.log
+2024-10-12 18:19:11,649 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,649 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,650 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,661 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,662 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,663 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,663 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,664 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,665 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,665 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,666 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,666 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-b17ena7v/logs/debug.log
+2024-10-12 18:19:11,667 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-b17ena7v/logs/debug-internal.log
+2024-10-12 18:19:11,667 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,668 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,669 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,678 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,679 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,680 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,680 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,681 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,681 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,682 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,683 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,683 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-o5mm7tm2/logs/debug.log
+2024-10-12 18:19:11,684 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-o5mm7tm2/logs/debug-internal.log
+2024-10-12 18:19:11,685 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,685 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,686 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,705 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,708 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,709 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,712 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,715 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,716 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,716 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,718 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,720 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-4w3k9qxk/logs/debug.log
+2024-10-12 18:19:11,721 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-4w3k9qxk/logs/debug-internal.log
+2024-10-12 18:19:11,722 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,723 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,723 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,734 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,735 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,736 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,737 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,738 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,739 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,739 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,740 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,740 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-0m86wspc/logs/debug.log
+2024-10-12 18:19:11,741 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-0m86wspc/logs/debug-internal.log
+2024-10-12 18:19:11,742 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,742 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,743 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,757 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,758 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,758 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,759 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,760 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,761 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,761 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,762 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,763 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-cedxe99w/logs/debug.log
+2024-10-12 18:19:11,764 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-cedxe99w/logs/debug-internal.log
+2024-10-12 18:19:11,764 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,765 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,765 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,775 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,776 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,776 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,777 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,778 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,778 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,779 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,779 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,780 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-87o7ei5j/logs/debug.log
+2024-10-12 18:19:11,780 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-87o7ei5j/logs/debug-internal.log
+2024-10-12 18:19:11,781 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,781 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,782 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,791 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,792 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,793 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,794 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,794 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,795 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,796 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,796 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,797 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-tik0upul/logs/debug.log
+2024-10-12 18:19:11,798 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-tik0upul/logs/debug-internal.log
+2024-10-12 18:19:11,799 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,799 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,800 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,809 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,810 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,810 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,811 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,811 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,812 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,813 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,813 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,814 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-xt1q3yt4/logs/debug.log
+2024-10-12 18:19:11,815 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-xt1q3yt4/logs/debug-internal.log
+2024-10-12 18:19:11,815 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,816 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,816 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,826 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,827 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,828 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,828 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,829 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,829 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,830 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,831 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,831 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-gjzchga9/logs/debug.log
+2024-10-12 18:19:11,832 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-gjzchga9/logs/debug-internal.log
+2024-10-12 18:19:11,832 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,833 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,834 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,843 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,844 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,844 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,845 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,845 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,846 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,847 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,847 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,848 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-nkl9xguf/logs/debug.log
+2024-10-12 18:19:11,848 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-nkl9xguf/logs/debug-internal.log
+2024-10-12 18:19:11,849 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,850 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,850 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,859 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,860 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,861 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,861 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,862 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,863 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/mlp/mlp.py', 'program_abspath': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py', 'program': '/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py'}
+2024-10-12 18:19:11,863 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,864 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-12 18:19:11,865 INFO    MainThread:77444 [wandb_init.py:_log_setup():532] Logging user logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-09zrhvck/logs/debug.log
+2024-10-12 18:19:11,865 INFO    MainThread:77444 [wandb_init.py:_log_setup():533] Logging internal logs to /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_181911-09zrhvck/logs/debug-internal.log
+2024-10-12 18:19:11,866 INFO    MainThread:77444 [wandb_init.py:init():617] calling init triggers
+2024-10-12 18:19:11,866 INFO    MainThread:77444 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-12 18:19:11,867 INFO    MainThread:77444 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-12 18:19:11,877 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-12 18:19:11,878 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Configure stats pid to 77444
+2024-10-12 18:19:11,879 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/.config/wandb/settings
+2024-10-12 18:19:11,880 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from /Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/settings
+2024-10-12 18:19:11,881 INFO    MainThread:77444 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-12 18:19:11,882 WARNING MainThread:77444 [wandb_init.py:init():1256] interrupted
+Traceback (most recent call last):
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_init.py", line 1251, in init
+    wi.setup(kwargs)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_init.py", line 342, in setup
+    self._log_setup(settings)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_init.py", line 531, in _log_setup
+    self._wl._early_logger_flush(logger)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_setup.py", line 173, in _early_logger_flush
+    self._early_logger._flush()
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/wandb/sdk/wandb_setup.py", line 79, in _flush
+    logger.log(level, msg, *args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 1512, in log
+    self._log(level, msg, args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 1589, in _log
+    self.handle(record)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 1599, in handle
+    self.callHandlers(record)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 1661, in callHandlers
+    hdlr.handle(record)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 952, in handle
+    self.emit(record)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 1187, in emit
+    StreamHandler.emit(self, record)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 1083, in emit
+    msg = self.format(record)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/logging/__init__.py", line 927, in format
+    return fmt.format(record)
+KeyboardInterrupt
+2024-10-12 18:19:11,896 WARNING MsgRouterThr:77444 [router.py:message_loop():77] message_loop has been closed

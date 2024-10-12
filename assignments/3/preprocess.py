@@ -6,8 +6,9 @@ from sklearn.preprocessing import StandardScaler, MinMaxScaler
 def preprocess(choice):
     if(choice == 1):
         df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
-
+        pd.set_option('display.max_columns', None)
         print(df.describe())
+        # pd.reset_option('display.max_columns')
 
         fig, axs = plt.subplots(5, 3, figsize=(12, 8))
         fig.suptitle('Distribution of Wine Dataset Features', fontsize=16)

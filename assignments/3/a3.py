@@ -17,8 +17,9 @@ from models.mlp.autoencoder import AutoEncoder, reduce_dataset
 def preprocess(choice):
     if(choice == 1):
         df = pd.read_csv("../../data/WineQT.csv", engine="pyarrow")
-
+        pd.set_option('display.max_columns', None)
         print(df.describe())
+        pd.reset_option('display.max_columns')
 
         fig, axs = plt.subplots(5, 3, figsize=(12, 8))
         fig.suptitle('Distribution of Wine Dataset Features', fontsize=16)
@@ -46,7 +47,9 @@ def preprocess(choice):
     else:
         df = pd.read_csv("../../data/HousingData.csv", engine="pyarrow")
 
+        pd.set_option('display.max_columns', None)
         print(df.describe())
+        pd.reset_option('display.max_columns')
 
         fig, axs = plt.subplots(5, 3, figsize=(12, 8))
         fig.suptitle('Distribution of Housing Data Features', fontsize=16)

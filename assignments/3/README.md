@@ -7,6 +7,23 @@
 ## 2.1 Observations
 Data is missing sum rows with Id multiples of 11
 
+![Data](./figures/dataset_distribution_wine.png)
+
+| Feature | Mean | Std | Min | Max |
+|---------|------|-----|-----|-----|
+| fixed acidity | 8.311111 | 1.747595 | 4.6 | 15.9 |
+| volatile acidity | 0.531339 | 0.179633 | 0.12 | 1.58 |
+| citric acid | 0.268364 | 0.196686 | 0 | 1 |
+| residual sugar | 2.532152 | 1.355917 | 0.9 | 15.5 |
+| chlorides | 0.086933 | 0.047267 | 0.012 | 0.611 |
+| free sulfur dioxide | 15.615486 | 10.250486 | 1 | 68 |
+| total sulfur dioxide | 45.914698 | 32.782130 | 6 | 289 |
+| density | 0.996730 | 0.001925 | 0.99007 | 1.00369 |
+| pH | 3.311015 | 0.156664 | 2.74 | 4.01 |
+| sulphates | 0.657708 | 0.170399 | 0.33 | 2 |
+| alcohol | 10.442111 | 1.082196 | 8.4 | 14.9 |
+| quality | 5.657043 | 0.805824 | 3 | 8 |
+
 
 ## 2.3
 
@@ -61,6 +78,56 @@ https://wandb.ai/s1d-iiit-hyderabad/mlp_wine_quality/sweeps/1o315v77/table
 
 ## 2.5
 
+### Effect of Non-linearity
+Activation functions:
+- Sigmoid
+- ReLU
+- Tanh
+- Linear
+
+#### Plot of Loss vs Epochs
+![Loss vs Epochs](./figures/non_linearity.png)
+
+### Effect of Learning Rate
+Learning rates:
+- 0.001
+- 0.01
+- 0.1
+- 2
+
+#### Plot of Loss vs Epochs
+![Loss vs Epochs](./figures/learning_rate.png)
+
+### Effect of Batch Size
+Batch sizes:
+- 32
+- 64
+- 128
+- 731
+
+
+#### Plot of Loss vs Epochs
+![Loss vs Epochs](./figures/batch_size.png)
+
+### Observations from graphs
+Note: I had kept epochs as 500 for all runs in sweep due to it taking a lot of time to run. 
+The above graphs have been plotted for 1000 epochs to get better idea of the trends.
+Above runs have not been early stopped.
+
+- Non-linearity: 
+    - Sigmoid and Linear activation functions are not able to learn well as compared to ReLU and Tanh.
+    - Sigmoid and Linear converge quicker compared to ReLU and Tanh. So early stopping was commented out.
+
+- Learning Rate:
+        - Learning rate of 1 results in lowest loss, however, due to its high value oscillations are observed resulting in sharp peeks.
+        - Learning rate of 0.01 converges quicker compared to others.
+        - Lesser learning rates take more time to converge but have smoother loss curves.
+
+- Batch Size:
+        - A very large batch size (731) results in slower convergence and to a higher loss.
+        - Larger batch size also results in higher initial loss.
+        - Lesser batch size (32) results in quicker convergence.
+
 ## 2.6
 
 | Metric          | Value      |
@@ -74,6 +141,28 @@ https://wandb.ai/s1d-iiit-hyderabad/mlp_wine_quality/sweeps/1o315v77/table
 | Macro Recall    | 0.07208163136796722 |
 | Macro F1 Score  | 0.12021449980584979 |
 | Hamming Loss    | 0.33125 |
+
+## 2.7
+
+
+## 3.1
+
+| Feature | Mean | Std | Min | Max |
+|---------|------|-----|-----|-----|
+| CRIM | 3.611874 | 8.720192 | 0.006320 | 88.976200 |
+| ZN | 11.211934 | 23.388876 | 0.000000 | 100.000000 |
+| INDUS | 11.083992 | 6.835896 | 0.460000 | 27.740000 |
+| CHAS | 0.069959 | 0.255340 | 0.000000 | 1.000000 |
+| NOX | 0.554695 | 0.115878 | 0.385000 | 0.871000 |
+| RM | 6.284634 | 0.702617 | 3.561000 | 8.780000 |
+| AGE | 68.518519 | 27.999513 | 2.900000 | 100.000000 |
+| DIS | 3.795043 | 2.105710 | 1.129600 | 12.126500 |
+| RAD | 9.549407 | 8.707259 | 1.000000 | 24.000000 |
+| TAX | 408.237154 | 168.537116 | 187.000000 | 711.000000 |
+| PTRATIO | 18.455534 | 2.164946 | 12.600000 | 22.000000 |
+| B | 356.674032 | 91.294864 | 0.320000 | 396.900000 |
+| LSTAT | 12.715432 | 7.155871 | 1.730000 | 37.970000 |
+| MEDV | 22.532806 | 9.197104 | 5.000000 | 50.000000 |
 
 
 

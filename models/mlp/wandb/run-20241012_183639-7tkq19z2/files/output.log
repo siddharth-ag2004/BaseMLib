@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 414, in <module>
+    run_2_5()
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 371, in run_2_5
+    history[activation] = model.fit(x_train, y_train, x_val, y_val, is_2_5=True)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 152, in fit
+    train_loss, train_acc = self.evaluate(x_train, y_train)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 174, in evaluate
+    loss = self.calculate_loss(y, y_pred)
+  File "/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/mlp.py", line 179, in calculate_loss
+    return log_loss(y_true, y_pred)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/utils/_param_validation.py", line 213, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/metrics/_classification.py", line 2937, in log_loss
+    transformed_labels = lb.transform(y_true)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/preprocessing/_label.py", line 357, in transform
+    return label_binarize(
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/utils/_param_validation.py", line 186, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/preprocessing/_label.py", line 493, in label_binarize
+    y = check_array(
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/sklearn/utils/validation.py", line 969, in check_array
+    if sp.issparse(array):
+  File "/Users/siddharth/Library/Python/3.9/lib/python/site-packages/scipy/sparse/_base.py", line 1513, in issparse
+    def issparse(x):
+KeyboardInterrupt

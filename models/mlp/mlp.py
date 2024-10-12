@@ -3,6 +3,7 @@ import numpy as np
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import accuracy_score, log_loss
+import matplotlib.pyplot as plt
 import wandb
 import sys
 
@@ -126,9 +127,11 @@ class MLP:
     def compute_loss(self, y_pred, y_true):
         return log_loss(y_true, y_pred)
 
-    def fit(self, x_train, y_train, x_val=None, y_val=None):
+    def fit(self, x_train, y_train, x_val=None, y_val=None, is_2_5 = False):
         if x_val is not None and y_val is not None:
             wandb.init(project="mlp_wine_quality", name="MLP_training_run")
+        
+        loss_list = []
         for epoch in range(self.epochs):
             if self.optimizer == "mini-batch":
                 for i in range(0, x_train.shape[0], self.batch_size):
@@ -147,6 +150,7 @@ class MLP:
                     self.update_params(del_weights, del_biases)
 
             train_loss, train_acc = self.evaluate(x_train, y_train)
+            loss_list.append(train_loss)
             if x_val is not None and y_val is not None:
                 val_loss, val_acc = self.evaluate(x_val, y_val)
                 wandb.log({"train_loss": train_loss, "train_accuracy": train_acc, "val_loss": val_loss, "val_accuracy": val_acc})
@@ -156,11 +160,12 @@ class MLP:
                 else:
                     self.no_improvement_count += 1
 
-                if self.no_improvement_count >= self.patience:
+                if self.no_improvement_count >= self.patience and is_2_5 == False:
                     print(f"Early stopping at epoch {epoch + 1}")
                     self.early_stop = True
                     break
-
+        if is_2_5:
+            return loss_list
     # def get_activations(self, x):
     #     return self.forward_propagation(x)
 
@@ -342,6 +347,100 @@ def normal_classification():
     # check gradient
     model.gradient_check(x_train, y_train)
 
+def run_2_5():
+    activation_functions = ["sigmoid", "relu", "tanh", "linear"]
+    learning_rate = 0.01
+    neurons_per_layer = [48, 16]
+    optimizer = "mini-batch"
+    batch_size = 32
+    epochs = 1000
+    history = {}
+
+    for activation in activation_functions:
+        model = MLP(
+            input_size=x_train.shape[1],
+            output_size=y_train.shape[1],
+            hidden_layers=2,
+            neurons_per_layer=neurons_per_layer,
+            learning_rate=learning_rate,
+            activation_function=activation,
+            optimizer=optimizer,
+            batch_size=batch_size,
+            epochs=epochs
+        )
+        history[activation] = model.fit(x_train, y_train, x_val, y_val, is_2_5=True)
+
+    plt.figure(figsize=(10, 6))
+    for activation in activation_functions:
+        plt.plot(history[activation], label=f'{activation} Loss')
+    plt.title('Loss vs Epochs for Different Activation Functions')
+    plt.xlabel('Epochs')
+    plt.ylabel('Loss')
+    plt.legend()
+    plt.grid(True)
+    plt.savefig("../../assignments/3/figures/non_linearity.png")
+    plt.show()
+
+    history = {}
+    activation = "sigmoid"
+    learning_rates = [0.001, 0.01, 0.1, 2]
+    for learning_rate in learning_rates:
+        model = MLP(
+            input_size=x_train.shape[1],
+            output_size=y_train.shape[1],
+            hidden_layers=2,
+            neurons_per_layer=neurons_per_layer,
+            learning_rate=learning_rate,
+            activation_function=activation,
+            optimizer=optimizer,
+            batch_size=batch_size,
+            epochs=epochs
+        )
+        history[learning_rate] = model.fit(x_train, y_train, x_val, y_val, is_2_5=True)
+
+    plt.figure(figsize=(10, 6))
+    for learning_rate in learning_rates:
+        plt.plot(history[learning_rate], label=f'{learning_rate} Loss')
+
+    plt.title('Loss vs Epochs for Different Learning Rates')
+    plt.xlabel('Epochs')
+    plt.ylabel('Loss')
+    plt.legend()
+    plt.grid(True)
+    plt.savefig("../../assignments/3/figures/learning_rate.png")
+    plt.show()
+
+    history = {}
+    learning_rate = 0.01
+    batch_sizes = [32, 64, 128, x_train.shape[0]]
+
+    for batch_size in batch_sizes:
+        model = MLP(
+            input_size=x_train.shape[1],
+            output_size=y_train.shape[1],
+            hidden_layers=2,
+            neurons_per_layer=neurons_per_layer,
+            learning_rate=learning_rate,
+            activation_function=activation,
+            optimizer=optimizer,
+            batch_size=batch_size,
+            epochs=epochs
+        )
+        history[batch_size] = model.fit(x_train, y_train, x_val, y_val, is_2_5=True)
+
+    plt.figure(figsize=(10, 6))
+    for batch_size in batch_sizes:
+        plt.plot(history[batch_size], label=f'{batch_size} Loss')
+
+    plt.title('Loss vs Epochs for Different Batch Sizes')
+    plt.xlabel('Epochs')
+    plt.ylabel('Loss')
+    plt.legend()
+    plt.grid(True)
+    plt.savefig("../../assignments/3/figures/batch_size.png")
+    plt.show()
+
+# run_2_5()
 
 # normal_classification()
 # sweep()
