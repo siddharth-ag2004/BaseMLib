@@ -1,0 +1,18 @@
+{"time":"2024-10-12T22:57:04.669174+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T22:57:04.669266+05:30","level":"INFO","msg":"created symlink","path":"/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/wandb/run-20241012_225704-kwkzsrul/logs/debug-core.log"}
+{"time":"2024-10-12T22:57:04.675103+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T22:57:04.689944+05:30","level":"INFO","msg":"created new stream","id":"kwkzsrul"}
+{"time":"2024-10-12T22:57:04.689989+05:30","level":"INFO","msg":"stream: started","id":"kwkzsrul"}
+{"time":"2024-10-12T22:57:04.689987+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"kwkzsrul"}}
+{"time":"2024-10-12T22:57:04.690007+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kwkzsrul"}}
+{"time":"2024-10-12T22:57:04.689998+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"kwkzsrul"}}
+{"time":"2024-10-12T22:57:05.191106+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T22:57:05.192801+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T22:57:05.281571+05:30","level":"INFO","msg":"stream: closing","id":"kwkzsrul"}
+{"time":"2024-10-12T22:57:05.281889+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T22:57:05.281912+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T22:57:10.741069+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T22:57:11.219126+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"kwkzsrul"}}
+{"time":"2024-10-12T22:57:11.219163+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"kwkzsrul"}}
+{"time":"2024-10-12T22:57:11.219153+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"kwkzsrul"}}
+{"time":"2024-10-12T22:57:11.219751+05:30","level":"INFO","msg":"stream: closed","id":"kwkzsrul"}

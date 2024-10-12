@@ -252,7 +252,7 @@ class MLP_regression:
                 num_grad_biases[layer][i] = (plus_loss - minus_loss) / (2 * epsilon)
 
 
-        scale = del_weights[0][0][0]/num_grad_weights[0][0][0]
+        scale = del_weights[0][0][0]/(num_grad_weights[0][0][0]+1e-8)
         for layer in range(len(self.weights)):
             num_grad_weights[layer] = num_grad_weights[layer] * scale
             num_grad_biases[layer] = num_grad_biases[layer] * scale

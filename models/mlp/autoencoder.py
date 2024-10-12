@@ -156,4 +156,4 @@ def reduce_dataset(run_mlp = False):
     if run_mlp:
         spotify(y)
 
-reduce_dataset()
+# reduce_dataset()

@@ -154,6 +154,22 @@ Above runs have not been early stopped.
 | Macro F1 Score  | 0.12021449980584979 |
 | Hamming Loss    | 0.33125 |
 
+
+
+Best observed model:
+
+| Parameters     | Values      |
+|-----------------|------------|
+| Hidden Layers   | 2 |
+| Neurons per Layer | [48, 16] |
+| Learning Rate   | 0.1 |
+| Activation Function | Sigmoid |
+| Optimizer | Mini-batch |
+| Batch Size | 128 |
+| Epochs | 100 |
+
+
+
 ## 2.7
 
 ### Observations and Analysis
@@ -238,20 +254,18 @@ print(markdown_table)
 
 ### Observations
 
-- MSE converges quicker compared to BCE.
-- Early stopping in BCE is at epoch 248, while in MSE it is at epoch 115.
-- MSE results int lower loss compared to BCE.
+- MSE results in lower loss compared to BCE.
 - Loss in MSE is 0.14553735853020758 and in BCE is 8.00868952592971.
 - Accuracy in both cases is 0.7142857142857143.
-
-- Thus, both loss functions are able to learn the patterns in the data well, however, MSE converges quicker and results in lower loss compared to BCE.  
+- Thus, both loss functions are able to learn the patterns in the data well, however, loss comparison is not a good metric to compare the performance of the models as the scales of the loss functions are different. 
+- BCE is a better loss function for binary classification problems compared to MSE, as it converges quicker.
 
 ## 3.6
 
 ![Regression-True-Predicted](./figures/regression_true_vs_pred.png)
 
 <br>
-It can be observed that the model performs well for values between 10-25.
+It can be observed that the model performs well for values between 10 - 25.
 A reason for this is that through the histogram distribution of MEDV we can observe that most of the values lie between 10-25. /
 Thus the model learns well for these values. /
 For values outside this range, the model does not perform as well. /
@@ -405,3 +419,22 @@ print(f"R-squared: {r2}")
 ```
 
 - ChatGPT generated gradient check codes in regression and classification
+
+- Chatgpt generated below code for mini-batch:
+```python
+if self.optimizer == "mini-batch":
+        for i in range(0, x_train.shape[0], self.batch_size):
+                x_batch = x_train[i : i + self.batch_size]
+                y_batch = y_train[i : i + self.batch_size]
+                del_weights, del_biases = self.backpropagation(x_batch, y_batch)
+                self.update_params(del_weights, del_biases)
+```
+
+- ChatGPT generated below code for bce
+```python
+elif self.loss_function == "bce":
+        epsilon = 1e-12 
+        y_pred = np.clip(y_pred, epsilon, 1 - epsilon)
+        return -np.mean(y_true * np.log(y_pred) + (1 - y_true) * np.log(1 - y_pred))
+```
+

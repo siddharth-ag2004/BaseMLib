@@ -210,6 +210,14 @@ def run_multi_label():
     X_val = scaler.transform(X_val)
     print("X_train shape:", X_train.shape)
     print("y_train shape:", y_train.shape)
+    
+    # hidden_layers = [2]
+    # neurons_per_layer = [[48, 16],[32,32]]
+    # learning_rate = [0.1, 0.01]
+    # activation_function = ["sigmoid", "relu"]
+    # optimizer = ["mini-batch", "batch", "SGD"]
+    # batch_size = [128, 256]
+
     input_size = X_train.shape[1]  
     output_size = y_train.shape[1]  
     hidden_layers = 2
