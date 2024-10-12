@@ -328,6 +328,7 @@ def logistic_regression():
         # plt.xticks(np.arange(0, len(train_losses), step=10))
         plt.legend()
         plt.title(f"Loss vs. Epochs ({loss_type})")
+        plt.savefig(f"./figures/logistic_regression_{loss_type}.png")
         plt.show()
     
     plot_losses(mse_train_losses, mse_val_losses, "MSE")

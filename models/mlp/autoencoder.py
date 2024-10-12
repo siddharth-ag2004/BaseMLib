@@ -115,8 +115,8 @@ def reduce_dataset(run_mlp = False):
 
     knn = kNN(k=43, distance_metric="manhattan")
 
-    knn.split_data(latent_representation, y, train_ratio=0.8, val_ratio=0.1)
-
+    # knn.split_data(latent_representation, y, train_ratio=0.8, val_ratio=0.1)
+    knn.split_data(X, y, train_ratio=0.8, val_ratio=0.1)
     predictions, accuracy = knn.predict(is_test=True)
     print("Own KNN Class:")
     # for i in range(40):
@@ -156,4 +156,4 @@ def reduce_dataset(run_mlp = False):
     if run_mlp:
         spotify(y)
 
-# reduce_dataset()
+reduce_dataset()

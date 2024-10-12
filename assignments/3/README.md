@@ -4,6 +4,8 @@
 
 # Report
 
+# 2
+
 ## 2.1 Observations
 Data is missing sum rows with Id multiples of 11
 
@@ -144,6 +146,7 @@ Above runs have not been early stopped.
 
 ## 2.7
 
+# 3
 
 ## 3.1
 
@@ -163,6 +166,112 @@ Above runs have not been early stopped.
 | B | 356.674032 | 91.294864 | 0.320000 | 396.900000 |
 | LSTAT | 12.715432 | 7.155871 | 1.730000 | 37.970000 |
 | MEDV | 22.532806 | 9.197104 | 5.000000 | 50.000000 |
+
+
+## 3.3
+
+## 3.4
+
+## 3.5
+
+### Loss vs Epochs (MSE)
+![Loss vs Epochs](./figures/logistic_regression_MSE.png)
+
+### Loss vs Epochs (Cross Entropy)
+![Loss vs Epochs](./figures/logistic_regression_BCE.png)
+
+### Observations
+
+- MSE converges quicker compared to BCE.
+- Early stopping in BCE is at epoch 248, while in MSE it is at epoch 115.
+- MSE results int lower loss compared to BCE.
+- Loss in MSE is 0.14553735853020758 and in BCE is 8.00868952592971.
+- Accuracy in both cases is 0.7142857142857143.
+
+## 3.6
+
+
+
+# 4
+
+## 4.1
+Optimal number of dimesions = 6 (Captures 90% of data)
+
+## 4.2
+Autoencoder architecture:
+
+- Input size = Output size = 11
+- Reduced dimension: 6
+- Hidden layers: 1
+- Neurons per Hidden layer: [6]
+- Learning rate: 0.5
+- Activation function: ReLU
+- Optimizer: Mini-batch
+- Batch size: 32
+- Epochs: 200
+
+MSE: 0.008320459776596524
+
+## 4.3
+
+### KNN on Original Dataset
+
+| Metric          | Value      |
+|-----------------|------------|
+| Accuracy        | 0.30100516164085844 |
+| Micro Precision | 0.30100516164085844 |
+| Micro Recall    | 0.30100516164085844 |
+| Macro Precision | 0.24074101625643107 |
+| Macro Recall    | 0.2537047787764587 |
+| F1 Micro        | 0.30100516164085844 |
+| F1 Macro        | 0.24705295053705506 |
+
+### KNN on Reduced Dataset
+| Metric          | Value      |
+|-----------------|------------|
+| Accuracy        | 0.21882640586797067 |
+| Micro Precision | 0.21882640586797067 |
+| Micro Recall    | 0.21882640586797067 |
+| Macro Precision | 0.173683114032803 |
+| Macro Recall    | 0.18140842400321375 |
+| F1 Micro        | 0.21882640586797067 |
+| F1 Macro        | 0.17746173376548022 |
+
+### Comparison
+The accuracy of KNN on original dataset is higher than on reduced dataset. \
+This is because the reduced dataset has less information compared to the original dataset. \
+The reduced dataset has only 6 dimensions compared to 11 in the original dataset. \
+The reduced dataset captures 90% of the data, but still has less information compared to the original dataset. \
+Moreover, the numerical (non-categorical) features are reduced to 6 dimensions, had I included deatures like mode, time, etc., the reduced dataset would have captured more information, and difference in accuracy would have been less. \
+Hence, the accuracy of KNN on the reduced dataset is lower than on the original dataset.
+Also capturing higher percent of data (example 95%), would still result in reduced size but with more information, and hence, higher accuracy. /
+For example with $reduced_dimensions$=9 around 23% accuracy is achieved.
+
+
+
+
+## 4.4
+
+Sweep link: <br>
+https://wandb.ai/s1d-iiit-hyderabad/mlp_wine_quality/runs/zotl2auk?nw=nwusers1d
+
+
+| Metric          | Value      |
+|-----------------|------------|
+| Accuracy        | 0.24093193859529954 |
+| Micro Precision | 0.24093193859529954 |
+| Micro Recall    | 0.24093193859529954 |
+| Macro Precision | 0.1781521089681697 |
+| Macro Recall    | 0.20356210616232503 |
+| F1 Micro        | 0.24093193859529954 |
+| F1 Macro        | 0.19001135971015862 |
+
+Comparing the above metrics with KNN on reduced dataset, we can see that MLP has higher accuracy, precision, recall and F1 score compared to KNN on the same dataset. \
+MLP is able to learn the patterns in the data better than KNN due to its higher complexity. \
+MLP can model non-linear relationships better between the features and the target variable because of its activation functions (RelU in this case). \
+KNN is a simple algorithm that uses distance metric to classify the data, and hence, is not able to learn the patterns as well as MLP. \
+Hence, MLP has higher accuracy compared to KNN on the reduced dataset.
+
 
 
 
