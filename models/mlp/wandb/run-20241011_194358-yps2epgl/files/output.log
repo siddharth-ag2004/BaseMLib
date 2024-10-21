@@ -1,9 +1,0 @@
-Early stopping at epoch 272
-Mean Squared Error: 15.054910708002849
-Mean Absolute Error: 2.4714496281296308
-Root Mean Squared Error: 3.8800658123288128
-R-squared: 0.7947070223407176
-[34m[1mwandb[0m: [33mWARNING[0m Calling wandb.login() after wandb.init() has no effect.
-Create sweep with ID: 1j58tf80
-Sweep URL: https://wandb.ai/s1d-iiit-hyderabad/mlp_regression/sweeps/1j58tf80
-[34m[1mwandb[0m: [33mWARNING[0m Calling wandb.login() after wandb.init() has no effect.

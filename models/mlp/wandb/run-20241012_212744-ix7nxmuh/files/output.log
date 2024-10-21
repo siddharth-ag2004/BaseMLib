@@ -1,7 +1,0 @@
-/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py:161: RuntimeWarning: overflow encountered in square
-  return np.mean((y_true - y_pred) ** 2)
-/Users/siddharth/Library/Python/3.9/lib/python/site-packages/numpy/_core/fromnumeric.py:86: RuntimeWarning: overflow encountered in reduce
-  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
-/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py:142: RuntimeWarning: invalid value encountered in multiply
-  del_cost = np.dot(del_cost, self.weights[layer].T) * self.derivative(activations[layer])
-Early stopping at epoch 103

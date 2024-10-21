@@ -1,8 +1,0 @@
-Early stopping at epoch 491
-Mean Squared Error: 14.18009583086603
-Mean Absolute Error: 2.4480457351478004
-Root Mean Squared Error: 3.7656468011307207
-R-squared: 0.8066362429459641
-/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py:255: RuntimeWarning: invalid value encountered in scalar divide
-  scale = del_weights[0][0][0]/num_grad_weights[0][0][0]
-Gradient check passed!

@@ -1,8 +1,0 @@
-/Users/siddharth/Desktop/Sem5/SMAI/Assignment1/smai-m24-assignments-siddharth-ag2004/models/mlp/regression.py:146: RuntimeWarning: divide by zero encountered in log
-  return -np.mean(y_true * np.log(y_pred) + (1 - y_true) * np.log(1 - y_pred))
-MSE Train Loss: 0.0221008417106789
-MSE Validation Loss: 0.2786691136511894
-BCE Train Loss: inf
-BCE Validation Loss: inf
-MSE Accuracy: 0.5463821892393321
-BCE Accuracy: 0.5612244897959183

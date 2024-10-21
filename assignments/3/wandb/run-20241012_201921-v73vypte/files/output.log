@@ -1,8 +1,0 @@
-Early stopping at epoch 124
-Early stopping at epoch 237
-MSE Train Loss: 0.1588045422684197
-MSE Validation Loss: 0.13888396385705082
-BCE Train Loss: 8.744839501343435
-BCE Validation Loss: 8.267359327730462
-MSE Accuracy: 0.7727272727272727
-BCE Accuracy: 0.7727272727272727

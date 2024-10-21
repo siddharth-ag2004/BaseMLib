@@ -1,6 +1,0 @@
-Early stopping at epoch 850
-Mean Squared Error: 24.81543904091128
-Mean Absolute Error: 3.2120238101285037
-Root Mean Squared Error: 4.981509715027291
-R-squared: 0.6616097251295552
-Weight gradient check failed for layer 0. Difference: 0.00038477785587242273
