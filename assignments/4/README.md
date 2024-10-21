@@ -26,3 +26,16 @@ def load_mnist_data(data_dir='../../data/external/double_mnist'):
 
     return dataframes['train'], dataframes['val'], dataframes['test']
 ```
+
+- Used copilot and stackoverflow to generate below code:
+```python
+def __getitem__(self, idx):
+    row = self.df.iloc[idx]
+    image = row['Image']
+    label = row['Label']
+    
+    image = torch.tensor(image, dtype=torch.float32).unsqueeze(0)
+    label = torch.tensor(label, dtype=torch.long) 
+    
+    return image, label
+```
