@@ -28,6 +28,7 @@ def load_mnist_data(data_dir='../../data/external/double_mnist'):
 ```
 
 - Used copilot and stackoverflow to generate below code:
+https://stackoverflow.com/questions/65138643/examples-or-explanations-of-pytorch-dataloaders
 ```python
 def __getitem__(self, idx):
     row = self.df.iloc[idx]
