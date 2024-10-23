@@ -40,3 +40,4 @@ def __getitem__(self, idx):
     
     return image, label
 ```
+- https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html
