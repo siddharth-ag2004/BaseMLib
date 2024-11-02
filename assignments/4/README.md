@@ -1,3 +1,19 @@
+# 2022101062
+
+# Assignment 4
+
+## 2.3 Hyperparameter Tuning
+
+<!-- {'lr': 0.001, 'optimiser': 'Adam', 'dropoutrate': 0.5},
+        {'lr': 0.01, 'optimiser': 'SGD', 'dropoutrate': 0.5},
+        {'lr': 0.001, 'optimiser': 'Adadelta', 'dropoutrate': 0.1},
+        {'lr': 0.01, 'optimiser': 'RMSprop', 'dropoutrate': 0.1},
+        {'lr': 0.001, 'optimiser': 'SGD', 'dropoutrate': 0.5},
+        {'lr': 0.01, 'optimiser': 'Adam', 'dropoutrate': 0.1} -->
+
+<!-- Best hyperparameters: (0.001, 0.1, 'Adam'), Validation Loss: 0.00020918368844495165 -->
+
+
 # Resources
 
 - Used Chatgpt to generate  below code:
