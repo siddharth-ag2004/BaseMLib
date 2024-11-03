@@ -19,6 +19,20 @@
 
 ![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.1_optimizer_Adam_layers_2_classification.png)
 
+#### Best Model
+The best model was found to be the one with the following hyperparameters:
+
+| Hyperparameter | Value |
+|----------------|-------|
+| Learning Rate  | 0.001 |
+| Dropout        | 0.1   |
+| Optimizer      | Adam  |
+| Layers         | 2     |
+| Batch Size     | 64    |
+
+Accuracy: : 1.0 on both validation and test set
+
+
 ### Regression
 ![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.5_optimizer_Adam_layers_2_regression.png)
 
@@ -29,6 +43,21 @@
 ![Loss Curve](./figures/loss_curves_lr_0.01_dropout_0.1_optimizer_RMSprop_layers_2_regression.png)
 
 ![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.1_optimizer_Adam_layers_2_regression.png)
+
+#### Best Model
+The best model was found to be the one with the following hyperparameters:
+
+| Hyperparameter | Value |
+|----------------|-------|
+| Learning Rate  | 0.001 |
+| Dropout        | 0.5   |
+| Optimizer      | Adam  |
+| Layers         | 2     |
+| Batch Size     | 64    |
+
+Accuracy: : 0.9926 on test set and 0.9923 on validation set
+
+
 
 
 ## 3.3 Multilabel Hyperparameter Tuning       
