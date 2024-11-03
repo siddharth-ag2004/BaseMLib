@@ -59,7 +59,6 @@ Accuracy: : 0.9926 on test set and 0.9923 on validation set
 
 
 
-
 ## 3.3 Multilabel Hyperparameter Tuning       
 ![Loss Curve](./figures/multilabel_loss_curves_lr_0.001_dropout_0.5_optimizer_Adam.png)
 
@@ -73,6 +72,20 @@ Accuracy: : 0.9926 on test set and 0.9923 on validation set
 
 ![Loss Curve](./figures/multilabel_loss_curves_lr_0.001_dropout_0.1_optimizer_Adam.png)
 
+#### Best Model
+The best model was found to be the one with the following hyperparameters:
+
+
+| Hyperparameter | Value |
+|----------------|-------|
+| Learning Rate  | 0.001 |
+| Dropout        | 0.1   |
+| Optimizer      | Adadelta  |
+| Layers         | 3     |
+| Batch Size     | 64    |
+
+Accuracy: 
+
 
 ## 4.2.4 CNN Autoencoder Hyperparameter Tuning
 
@@ -81,6 +94,18 @@ Accuracy: : 0.9926 on test set and 0.9923 on validation set
 ![Loss Curve](./figures/a2.png)
 
 ![Loss Curve](./figures/a3.png)
+
+#### Best Model
+The best model was found to be the one with the following hyperparameters:
+
+| Hyperparameter | Value |
+|----------------|-------|
+| Learning Rate  | 0.01  |
+| Kernel Sizes   | 3, 3, 3  |
+| Filters        | 8, 16, 32  |
+
+Loss : 0.037
+
 
 
 # Resources
