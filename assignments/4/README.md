@@ -84,8 +84,12 @@ The best model was found to be the one with the following hyperparameters:
 | Layers         | 3     |
 | Batch Size     | 64    |
 
-Accuracy: 
+Training Accuracy: 0.6920
+Validation Accuracy: 0.1574
+Test Accuracy: 0.1602
 
+##### Note
+Due to slow convergence and laptop issues, the model was trained for 50 epochs only.
 
 ## 4.2.4 CNN Autoencoder Hyperparameter Tuning
 
