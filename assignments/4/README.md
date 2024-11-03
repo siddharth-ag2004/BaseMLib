@@ -46,20 +46,13 @@
 
 
 ## 4.2.4 CNN Autoencoder Hyperparameter Tuning
-<!-- hyperparams = [
-    {'learning_rate': 0.001, 'kernel_sizes': [3, 3, 5], 'num_filters': [16, 32, 64]},
-    {'learning_rate': 0.0001, 'kernel_sizes': [3, 3, 5], 'num_filters': [32, 64, 128]},
-    {'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]},
-] -->
- <!-- plt.savefig(f'./figures/autoencoder_{param}.png') -->
 
-<!-- autoencoder_{'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]}.png -->
+![Loss Curve](./figures/a1.png)
 
-![Loss Curve](./figures/autoencoder_{'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]}.png)
+![Loss Curve](./figures/a2.png)
 
-![Loss Curve](./figures/autoencoder_{'learning_rate': 0.0001, 'kernel_sizes': [3, 3, 5], 'num_filters': [32, 64, 128]}.png)
+![Loss Curve](./figures/a3.png)
 
-![Loss Curve](./figures/autoencoder_{'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]}.png)
 
 # Resources
 
