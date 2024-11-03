@@ -97,3 +97,5 @@ def __getitem__(self, idx):
     return image, label
 ```
 - https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html
+
+- CNN code both multilabel, autoencoder classification is helped to be written by Copilot
