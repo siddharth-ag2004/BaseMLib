@@ -4,15 +4,62 @@
 
 ## 2.3 Hyperparameter Tuning
 
-<!-- {'lr': 0.001, 'optimiser': 'Adam', 'dropoutrate': 0.5},
-        {'lr': 0.01, 'optimiser': 'SGD', 'dropoutrate': 0.5},
-        {'lr': 0.001, 'optimiser': 'Adadelta', 'dropoutrate': 0.1},
-        {'lr': 0.01, 'optimiser': 'RMSprop', 'dropoutrate': 0.1},
-        {'lr': 0.001, 'optimiser': 'SGD', 'dropoutrate': 0.5},
-        {'lr': 0.01, 'optimiser': 'Adam', 'dropoutrate': 0.1} -->
 
-<!-- Best hyperparameters: (0.001, 0.1, 'Adam'), Validation Loss: 0.00020918368844495165 -->
 
+### Classification
+![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.5_optimizer_Adam_layers_2_classification.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.01_dropout_0.5_optimizer_SGD_layers_2_classification.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.1_optimizer_Adadelta_layers_2_classification.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.01_dropout_0.1_optimizer_RMSprop_layers_2_classification.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.5_optimizer_SGD_layers_2_classification.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.1_optimizer_Adam_layers_2_classification.png)
+
+### Regression
+![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.5_optimizer_Adam_layers_2_regression.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.1_optimizer_Adadelta_layers_2_regression.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.01_dropout_0.5_optimizer_Adadelta_layers_2_regression.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.01_dropout_0.1_optimizer_RMSprop_layers_2_regression.png)
+
+![Loss Curve](./figures/loss_curves_lr_0.001_dropout_0.1_optimizer_Adam_layers_2_regression.png)
+
+
+## 3.3 Multilabel Hyperparameter Tuning       
+![Loss Curve](./figures/multilabel_loss_curves_lr_0.001_dropout_0.5_optimizer_Adam.png)
+
+![Loss Curve](./figures/multilabel_loss_curves_lr_0.01_dropout_0.5_optimizer_SGD.png)
+
+![Loss Curve](./figures/multilabel_loss_curves_lr_0.001_dropout_0.1_optimizer_Adadelta.png)
+
+![Loss Curve](./figures/multilabel_loss_curves_lr_0.01_dropout_0.1_optimizer_RMSprop.png)
+
+![Loss Curve](./figures/multilabel_loss_curves_lr_0.001_dropout_0.5_optimizer_SGD.png)
+
+![Loss Curve](./figures/multilabel_loss_curves_lr_0.001_dropout_0.1_optimizer_Adam.png)
+
+
+## 4.2.4 CNN Autoencoder Hyperparameter Tuning
+<!-- hyperparams = [
+    {'learning_rate': 0.001, 'kernel_sizes': [3, 3, 5], 'num_filters': [16, 32, 64]},
+    {'learning_rate': 0.0001, 'kernel_sizes': [3, 3, 5], 'num_filters': [32, 64, 128]},
+    {'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]},
+] -->
+ <!-- plt.savefig(f'./figures/autoencoder_{param}.png') -->
+
+<!-- autoencoder_{'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]}.png -->
+
+![Loss Curve](./figures/autoencoder_{'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]}.png)
+
+![Loss Curve](./figures/autoencoder_{'learning_rate': 0.0001, 'kernel_sizes': [3, 3, 5], 'num_filters': [32, 64, 128]}.png)
+
+![Loss Curve](./figures/autoencoder_{'learning_rate': 0.01, 'kernel_sizes': [3, 3, 3], 'num_filters': [8, 16, 32]}.png)
 
 # Resources
 
