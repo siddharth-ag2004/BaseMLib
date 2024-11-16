@@ -122,13 +122,13 @@ The model has a lower mae than the random baseline model, indicating that the mo
 
 ## 4.2.3
 
-| Epoch | Validation Loss | Avg Char Accuracy | Predicted(Example) | True(Example) |
-|-------|-----------------|-------------------|--------------------|---------------|
-| 1     | 0.0075          | 0.1260            | pneeoooiiii        | epithetically |
-| 2     | 0.0059          | 0.2520            | saaattlltllly      | epithetically |
-| 3     | 0.0035          | 0.5368            | eulieettially      | epithetically |
-| 4     | 0.0017          | 0.7986            | erfthetically      | epithetically |
-| 5     | 0.0011          | 0.8788            | epttheticclly      | epithetically |
+| Epoch | Validation Loss | Avg Char Accuracy | Predicted(Example) | True(Example) | Predicted(Example) | True(Example) |
+|-------|-----------------|-------------------|--------------------|---------------|--------------------|---------------|
+| 1     | 0.0075          | 0.1260            | pneeoooiiii        | epithetically |      iieeee        |    stance     |
+| 2     | 0.0059          | 0.2520            | saaattlltllly      | epithetically |      steeee        |    stance     |
+| 3     | 0.0035          | 0.5368            | eulieettially      | epithetically |      stenee        |    stance     |
+| 4     | 0.0017          | 0.7986            | erfthetically      | epithetically |      stanee        |    stance     |
+| 5     | 0.0011          | 0.8788            | epttheticclly      | epithetically |      stance        |    stance     |
 
 
 #### Random Baseline Accuracy
@@ -171,6 +171,22 @@ def render_text_image(word, image_size=(256, 64), font_size=32):
         position = ((image_size[0] - text_width) // 2, (image_size[1] - text_height) // 2)
         draw.text(position, word, fill="black", font=font)
         return image
+```
+
+- Below hmm code written by Copilot
+```python
+train_features = {i: [] for i in range(num_digits)}
+test_features = {i: [] for i in range(num_digits)}
+
+for digit in range(num_digits):
+    train_idx, test_idx = train_test_split(range(len(digit_features[digit])),test_size=0.2,random_state=42)
+
+    train_features[digit] = [digit_features[digit][i] for i in range(len(digit_features[digit])) if i in train_idx]
+    test_features[digit] = [digit_features[digit][i] for i in range(len(digit_features[digit])) if i in test_idx]
+
+for digit in range(num_digits):
+    features = [mfcc for mfcc in train_features[digit]]
+    digit_models[digit] = train_hmm_for_digit(features)
 ```
 
 - Below code written by Chatgpt
