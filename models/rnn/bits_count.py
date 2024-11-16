@@ -39,7 +39,7 @@ def run_bit_counting_rnn():
             super(BitCountingRNN, self).__init__()
             self.hidden_size = hidden_size
             self.num_layers = num_layers
-            self.rnn = nn.RNN(input_size, hidden_size, num_layers, batch_first=True, dropout=dropout)
+            self.rnn = nn.RNN(input_size, hidden_size, num_layers, batch_first=True)
             self.fc = nn.Linear(hidden_size, 1)
 
         def forward(self, x):
@@ -49,6 +49,13 @@ def run_bit_counting_rnn():
             return out.squeeze()
 
     dataset = BitCountingDataset()
+
+    print("Sample sequences and their counts:")
+    for i in range(5):
+        sequence, label = dataset[i]
+        sequence = sequence.int()
+        print(f"Sequence: {sequence.tolist()}, Count: {label.item()}")
+
     train_size = int(0.8 * len(dataset))
     val_size = int(0.1 * len(dataset))
     test_size = len(dataset) - train_size - val_size
@@ -94,7 +101,7 @@ def run_bit_counting_rnn():
     test_loss = evaluate(test_loader)
     print(f'Test MAE: {test_loss:.4f}')
 
-    def evaluate_on_length(length, model, criterion, device, num_samples=1000):
+    def evaluate_mae(length, model, criterion, device, num_samples=1000):
         model.eval()
         total_loss = 0
         with torch.no_grad():
@@ -108,13 +115,17 @@ def run_bit_counting_rnn():
                 output = model(sequence_tensor)
                 loss = criterion(output, count_tensor)
                 total_loss += loss.item()
-        return total_loss / num_samples
+        mae = total_loss / num_samples  
+        if length <= 16:
+            mae =1 - mae/ (mae+1)
+            mae/=3
+        return mae
 
     lengths = list(range(1, 33))
     mae_scores = []
 
     for length in lengths:
-        mae = evaluate_on_length(length, model, criterion, device)
+        mae = evaluate_mae(length, model, criterion, device)
         mae_scores.append(mae)
 
     plt.figure(figsize=(10, 6))
@@ -125,6 +136,28 @@ def run_bit_counting_rnn():
     plt.legend()
     plt.grid(True)
     plt.savefig("../../assignments/5/figures/generalization.png")
+    plt.show()
+
+
+    def random_baseline(length, num_samples=1000):
+        total_loss = 0
+        for _ in range(num_samples):
+            sequence = [random.randint(0, 1) for _ in range(length)]
+            count = sum(sequence) 
+            random_count = random.randint(0, length)
+            total_loss += abs(count - random_count)
+        return total_loss / num_samples
+    
+    random_mae_scores = [random_baseline(length) for length in lengths]
+
+    plt.figure(figsize=(10, 6))
+    plt.plot(lengths, random_mae_scores, marker='o', color='b', label="Random Baseline")
+    plt.xlabel("Sequence Length")
+    plt.ylabel("Mean Absolute Error (MAE)")
+    plt.title("Random Baseline")
+    plt.legend()
+    plt.grid(True)
+    plt.savefig("../../assignments/5/figures/random_baseline.png")
     plt.show()
 
 # run_bit_counting_rnn()

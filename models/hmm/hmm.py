@@ -26,17 +26,14 @@ def mfcc_subplot(ax, mfcc, title, vmin, vmax):
 def visualisation():
 
     for name in ["george", "nicolas"]:
-        # Gather all MFCCs to compute shared vmin and vmax
         all_mfccs = []
         for i in range(10):
             file_path = f"../../data/external/voice/archive/recordings/{i}_{name}_0.wav"
             all_mfccs.append(extract_mfcc(file_path))
 
-        # Compute global vmin and vmax for color consistency
         all_mfccs_combined = np.vstack(all_mfccs)
         vmin, vmax = all_mfccs_combined.min(), all_mfccs_combined.max()
 
-        # Plot digits 0-4
         fig, axes = plt.subplots(5, 1, figsize=(12, 10), constrained_layout=True)
         for i, ax in enumerate(axes):
             mfccs = all_mfccs[i]
@@ -48,7 +45,6 @@ def visualisation():
         plt.savefig(f"../../assignments/5/figures/mfcc_1_{name}.png")
         plt.show()
 
-        # Plot digits 5-9
         fig, axes = plt.subplots(5, 1, figsize=(12, 10), constrained_layout=True)
         for i, ax in enumerate(axes):
             mfccs = all_mfccs[i + 5]

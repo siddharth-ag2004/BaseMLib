@@ -3,7 +3,9 @@ import matplotlib.pyplot as plt
 from sklearn.mixture import GaussianMixture
 from PIL import Image, ImageDraw, ImageFont
 import nltk
+from torch.nn.utils.rnn import pad_sequence, pack_padded_sequence, pad_packed_sequence
 from nltk.corpus import words
+import torch.optim as optim
 
 import os
 import sys
@@ -50,11 +52,15 @@ def kde_gmm(data):
     kde = KDE(kernel='gaussian', bandwidth=1.5)
     kde.fit(data)
     kde.visualize(grid_points=100)
-
+    # from sklearn.mixture import GaussianMixture
     gmm = GMM(k=2, x=data, y=None)
+    # gmm = GaussianMixture(n_components=2, covariance_type='full')
     gmm.fit()
+    # gmm.fit(data)
     gmm_labels = np.argmax(gmm.getMembership(), axis=1)
+    # gmm_labels = gmm.predict(data)
     means = gmm.getParams()[1]
+    # means = gmm.means_
 
     plt.figure(figsize=(8, 6))
     plt.scatter(data[:, 0], data[:, 1], c=gmm_labels, s=5, cmap='viridis', label="Data")
@@ -62,7 +68,7 @@ def kde_gmm(data):
     plt.xlabel("X")
     plt.ylabel("Y")
     plt.axis('equal')
-    plt.title('Gaussian Mixture Model Clustering')
+    plt.title('GMM Clustering')
     plt.legend()
     plt.savefig("../../assignments/5/figures/2_gmm_custom_2.png")
     plt.show()
@@ -73,6 +79,7 @@ def kde_gmm(data):
     means = gmm.getParams()[1]
 
     plt.figure(figsize=(8, 6))
+    # plt.scatter(data[:, 0], data[:, 1], c=gmm_labels, s=5, cmap='viridis', label="Data")
     plt.scatter(data[:, 0], data[:, 1], c=gmm_labels, s=5, cmap='viridis', label="Data")
     plt.scatter(means[:, 0], means[:, 1], color='red', marker='x', s=100, label="GMM Means")
     plt.xlabel("X")

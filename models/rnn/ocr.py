@@ -159,5 +159,18 @@ def train_model():
         avg_correct_chars = correct_chars / total_chars
         print(f"Epoch {epoch+1}/{num_epochs}, Train Loss: {train_loss}, Val Loss: {val_loss}, Avg Char Accuracy: {avg_correct_chars}")
 
+    def random_baseline():
+        correct_chars = 0
+        total_chars = 0
+        for i in range(1000):
+            true_label = val_labels[i]
+            # predicted_label = ''.join(np.random.choice(list(string.ascii_lowercase) + list(string.ascii_uppercase) + ['-'], len(true_label)))
+            predicted_label = ''.join(np.random.choice(list(string.ascii_lowercase) + list(string.ascii_uppercase) + ['-'], len(true_label)))
+            ignore = ['-', ' ']
+            correct_chars += sum(p == t for p, t in zip(predicted_label, true_label) if p not in ignore and t not in ignore)
+            total_chars += sum(1 for t in true_label if t not in ignore)
+        return correct_chars / total_chars
+
+    print(f"Random Baseline Accuracy: {random_baseline()}")
 # train_model()
 
