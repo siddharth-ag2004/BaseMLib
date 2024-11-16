@@ -48,7 +48,6 @@ def run_bit_counting_rnn():
             out = self.fc(out[:, -1, :])
             return out.squeeze()
 
-    # Dataset and DataLoader setup
     dataset = BitCountingDataset()
     train_size = int(0.8 * len(dataset))
     val_size = int(0.1 * len(dataset))
@@ -59,7 +58,6 @@ def run_bit_counting_rnn():
     val_loader = DataLoader(val_dataset, batch_size=32, collate_fn=collate_fn)
     test_loader = DataLoader(test_dataset, batch_size=32, collate_fn=collate_fn)
 
-    # Model setup
     model = BitCountingRNN(input_size=1, hidden_size=32, num_layers=1)
     optimizer = Adam(model.parameters(), lr=0.001)
     criterion = L1Loss()

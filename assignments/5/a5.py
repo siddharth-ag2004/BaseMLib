@@ -20,15 +20,10 @@ from models.rnn.ocr import train_model
 def genereate_dataset_ocr():
     nltk.download("words")
 
-    # Load words from NLTK
     word_list = words.words()
     np.random.seed(0)
     selected_words = np.random.choice(word_list, 100000, replace=False)
 
-    # Directory to save images
-    # os.makedirs("ocr_dataset", exist_ok=True)
-
-    # Function to render text onto a blank image
     def render_text_image(word, image_size=(256, 64), font_size=32):
         image = Image.new("RGB", image_size, "white")
         draw = ImageDraw.Draw(image)
@@ -41,11 +36,10 @@ def genereate_dataset_ocr():
         draw.text(position, word, fill="black", font=font)
         return image
 
-    # Generate images and save them
     for i, word in enumerate(selected_words):
         image = render_text_image(word)
-        # image.save(f"ocr_dataset/{i}_{word}.png")
-        image.save(f"../../data/external/ocr_new/{i}_{word}.png")
+        # image.save(f"ocr_dataset/{i}_{word}.png") 
+        image.save(f"../../data/external/ocr_new/{i}_{word}.png") # for testing
         if i < 5:  
             plt.imshow(image)
             plt.title(word)

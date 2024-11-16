@@ -9,10 +9,9 @@ from tqdm import tqdm
 import string
 
 class OCRDataset(Dataset):
-    def __init__(self, image_paths, labels, max_length=20, num_classes=63):
+    def __init__(self, image_paths, labels, num_classes=63):
         self.image_paths = image_paths
         self.labels = labels
-        self.max_length = max_length
         self.num_classes = num_classes
         self.char2idx = self.create_char_map()
     
@@ -21,8 +20,8 @@ class OCRDataset(Dataset):
         return dict(zip(chars, range(len(chars))))
     
     def encode_label(self, label):
-        cur_label = label + '-' * (self.max_length - len(label))  
-        encoded_label = torch.tensor([self.char2idx[char] for char in cur_label[:self.max_length]])
+        cur_label = label + '-' * (24 - len(label))  
+        encoded_label = torch.tensor([self.char2idx[char] for char in cur_label[:24]])
         return encoded_label
 
     def __len__(self):
@@ -36,9 +35,8 @@ class OCRDataset(Dataset):
 
 
 class OCRModel(nn.Module):
-    def __init__(self, num_classes=53, max_length=20, hidden_dim=256):
+    def __init__(self, num_classes=53, hidden_dim=256):
         super(OCRModel, self).__init__()
-        self.max_length = max_length
         self.encoder = nn.Sequential(
             nn.Conv2d(1, 32, kernel_size=3, stride=1, padding=1),
             nn.ReLU(),
@@ -52,15 +50,13 @@ class OCRModel(nn.Module):
         )
         self.flatten = nn.Flatten(start_dim=1)
         self.fc = nn.Linear(128 * 32 * 8, hidden_dim)
-        # self.rnn = nn.GRU(hidden_dim, hidden_dim, batch_first=True)
         self.rnn = nn.RNN(hidden_dim, hidden_dim, batch_first=True, dropout=0.2)
         self.layer_norm = nn.LayerNorm(hidden_dim)
         self.fc_out = nn.Linear(hidden_dim, num_classes)
 
     def forward(self, x):
-        x = self.encoder(x)
-        x = self.flatten(x)
-        x = self.fc(x).unsqueeze(1).repeat(1, self.max_length, 1)
+        x = self.flatten(self.encoder(x))
+        x = self.fc(x).unsqueeze(1).repeat(1, 24, 1)
         rnn_out, _ = self.rnn(x)
         rnn_out = self.layer_norm(rnn_out)
         logits = self.fc_out(rnn_out)  
@@ -70,8 +66,8 @@ def decode_label(indices, char_map):
     idx_to_char = {v: k for k, v in char_map.items()}
     decoded = ""
     for idx in indices:
-        idx = idx.item()  # Ensure idx is a scalar
-        # if idx == 0:  # Stop decoding at padding character '-'
+        idx = idx.item() 
+        # if idx == 0: 
         #     break
         decoded += idx_to_char[idx]
     return decoded
@@ -104,15 +100,15 @@ def train_model():
         labels[train_size + val_size:]
     )
 
-    train_dataset = OCRDataset(train_paths, train_labels, max_length=max_len)
-    val_dataset = OCRDataset(val_paths, val_labels, max_length=max_len)
-    test_dataset = OCRDataset(test_paths, test_labels, max_length=max_len)
+    train_dataset = OCRDataset(train_paths, train_labels)
+    val_dataset = OCRDataset(val_paths, val_labels)
+    test_dataset = OCRDataset(test_paths, test_labels)
 
     train_loader = DataLoader(train_dataset, batch_size=64, shuffle=True)
     val_loader = DataLoader(val_dataset, batch_size=64, shuffle=False)
     test_loader = DataLoader(test_dataset, batch_size=64, shuffle=False)
 
-    model = OCRModel(num_classes=53, max_length=max_len)
+    model = OCRModel(num_classes=53)
     criterion = nn.CrossEntropyLoss()
     optimizer = optim.Adam(model.parameters(), lr=0.001)
     device = torch.device("cuda" if torch.cuda.is_available() else "mps")
